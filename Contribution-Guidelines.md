@@ -1,144 +1,103 @@
-# Contribute to wallet
-
-This document describes how to contribute to wallet.
-
-We encourage everyone with knowledge of IOTA technology to contribute.
-
-Thanks! :heart:
-
-<details>
-<summary>Do you have a question :question:</summary>
-<br>
+Learn how to contribute to Firefly! We encourage everyone with knowledge and passion in IOTA to collaborate with us ❤️ 
 
 If you have a general or technical question, you can use one of the following resources instead of submitting an issue:
 
-- [**Developer documentation:**](https://docs.iota.org/) For official information about developing with IOTA technology
-- [**Discord:**](https://discord.iota.org/) For real-time chats with the developers and community members
-- [**IOTA cafe:**](https://iota.cafe/) For technical discussions with the Research and Development Department at the IOTA Foundation
-- [**StackExchange:**](https://iota.stackexchange.com/) For technical and troubleshooting questions
-</details>
+- [__Official docs__](https://docs.iota.org/): for official information about developing with IOTA technology
+- [__Discord__](https://discord.iota.org/): for real-time chats with the developers and community members
+- [__IOTA Cafe__](https://iota.cafe/): for technical discussions with the Research and Development Department at the IOTA Foundation
+- [__IOTA StackExchange__](https://iota.stackexchange.com/): for technical and troubleshooting questions
 
-<br>
+# Report a bug 🐞 
 
-<details>
-<summary>Ways to contribute :mag:</summary>
-<br>
+This section guides you through reporting a bug. Following these guidelines helps maintainers and the community understand the bug, reproduce the behavior, and find related bugs.
 
-To contribute to wallet on GitHub, you can:
+## What to check
 
-- Report a bug
-- Suggest a new feature
-- Build a new feature
-</details>
+Please check the following list __before__ filing a report:
+- __Do NOT open a GitHub issue for__ [___security vulnerabilities___](https://github.com/iotaledger/firefly/blob/master/.github/SECURITY.md) - please contact us at [security@iota.org](mailto:security@iota.org) instead
+- __Ensure the bug was NOT already reported__ by searching among the "Open" [issues](https://github.com/iotaledger/firefly/issues) in the repository
+    - If the bug has already been reported __and the issue is still open__, add a comment to the existing issue instead of opening a new one
+    - If the bug has already been reported __and an issue has been closed _that seems similar to what you're experiencing___, open a new issue and include a link to the original issue in the body of your new one
 
-<br>
+## Filing the report
 
-<details>
-<summary>Report a bug :bug:</summary>
-<br>
+After checking the above list, [open a new issue](https://github.com/iotaledger/firefly/issues/new?labels=bug&template=bug_report.yml), and be sure follow the form, including as many details as possible.
 
-This section guides you through reporting a bug. Following these guidelines helps maintainers and the community understand the bug, reproduce the behaviour, and find related bugs.
+___NOTE___: _Minor changes such as a typo fix can be but do __NOT__ require a dedicated pull request. Submitting the fix(es) requires opening a pull request and referencing the existing issue._
 
-### Before reporting a bug
-
-Please check the following list:
-
-- **Do not open a GitHub issue for [security vulnerabilities](https://github.com/iotaledger/firefly/blob/master/.github/SECURITY.md)**, instead, please contact us at [security@iota.org](mailto:security@iota.org).
-
-- **Ensure the bug was not already reported** by searching on GitHub under [**Issues**](https://github.com/iotaledger/wallet/issues). If the bug has already been reported **and the issue is still open**, add a comment to the existing issue instead of opening a new one.
-
-**Note:** If you find a **Closed** issue that seems similar to what you're experiencing, open a new issue and include a link to the original issue in the body of your new one.
-
-### Submitting A Bug Report
-
-To report a bug, [open a new issue](https://github.com/iotaledger/wallet/issues/new), and be sure to include as many details as possible, using the template.
-
-**Note:** Minor changes such as fixing a typo can but do not need an open issue.
-
-If you also want to fix the bug, submit a [pull request](#pull-requests) and reference the issue.
-</details>
-
-<br>
-
-<details>
-<summary>Suggest a new feature :bulb:</summary>
-<br>
+# Suggest a feature or enhancement 👂🏽 
 
 This section guides you through suggesting a new feature. Following these guidelines helps maintainers and the community collaborate to find the best possible way forward with your suggestion.
 
-### Before suggesting a new feature
+## What to check
 
-**Ensure the feature has not already been suggested** by searching on GitHub under [**Issues**](https://github.com/iotaledger/wallet/issues).
+Please check the following list __before__ suggesting a new feature or enhancement:
+- __Ensure the feature has not already been suggested__ by searching among the "Open" [issues](https://github.com/iotaledger/firefly/issues).
 
-### Suggesting a new feature
+## Propose your changes
 
-To suggest a new feature, talk to the IOTA community and IOTA Foundation members in the #wallet-discussion channel on [Discord](https://discord.iota.org/).
+After checking the above list, reach out to the IOTA team and community in the #firefly-discussion channel on [Discord](https://discord.iota.org/). Alternatively, you may submit an official RFC ("Request for Comments) [here](https://github.com/iotaledger/protocol-rfcs).
 
-Or, you can submit an official [Request for Comments (RFC)](https://github.com/iotaledger/wallet-rfcs/).
-
-</details>
-
-<br>
-
-<details>
-<summary>Build a new feature :hammer:</summary>
-<br>
+# Build a feature or enhancement 🏗️ 
 
 This section guides you through building a new feature. Following these guidelines helps give your feature the best chance of being approved and merged.
 
-### Before building a new feature
+## What to check
 
-Make sure to discuss the feature in the #wallet-discussion channel on [Discord](https://discord.iota.org/).
+Please check the following list __before__ building a new feature or enhancement:
+- __Ensure the feature has not already been suggested__ by searching among the "Open" [issues](https://github.com/iotaledger/firefly/issues).
+- __Discuss the feature with the community and team__ in the #firefly-discussion channel on [Discord](https://discord.iota.org/).
 
-Otherwise, your feature may not be approved at all.
+___CAUTION___: _Without completing these steps, your changes will be less likely to be approved._
 
-### Building a new feature
+## Implementing the new changes
 
-To build a new feature, check out a new branch based on the `master` branch, and be sure to document any public-facing APIs.
-</details>
+To build a new feature, check out a new branch based on the `develop` branch, and be sure to document any public-facing APIs. Please follow the [coding conventions](https://github.com/iotaledger/firefly/wiki/Coding-Conventions) for the Firefly repository as these will create a smoother process of getting your changes approved and merged 😃 
 
-<br>
+When you feel that your changes are ready, please follow the steps for [making a pull request](#Make-a-pull-request) down below.
 
-<details>
-<summary>Pull requests :mega:</summary>
-<br>
+# Make a pull request 🛠️ 
 
 This section guides you through submitting a pull request (PR). Following these guidelines helps give your PR the best chance of being approved and merged.
 
-### Commit message guidelines
+## PR style
 
-We use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), so commit messages are consistent.
+A PR should have exactly one concern (i.e. a feature or a bug). A PR that addresses more than one concern should ideally be split into multiple PRs. 
 
-Commit messages and branch names should follow a consistent structure (we use [Conventional Commits](https://guides.github.com/introduction/flow/index.html)).
+___NOTE___: _Should you feel the need, please don't hesitate to suggest or make improvements to existing code. There may be cases when larger refactors are best in a dedicated PR, but there are certainly times when more localized code can be improved._
 
-1. `fix:` a commit of the type fix patches a bug in the codebase.
-2. `feat:` a commit of the type feat introduces a new feature to the codebase.
-3. types other than fix: and feat: are allowed, `chore:`, `ci:`, `style:`, `refactor:`, `perf:`, `test:`, and others.
-4. branch names should follow a similar pattern e.g. `feat/new-feature`, `chore/update-docs` etc.
+### Commits
 
-### Submitting a pull request
+We use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), so that commit messages are clean and concise. They should follow a consistent structure, being written in present-tense and using the prefixes below:
+- `chore`: modifies documentation, cleaning dependencies, other housekeeping-like tasks
+- `ci`: creates or changes an existing continuous integration workflow (checkout `ci.*.yml` files in [`firefly/.github/workflows/`](https://github.com/iotaledger/firefly/tree/develop/.github/workflows))
+- `feat`: introduces a new feature or enhancement of an existing feature
+- `fix`: fixes or patches a bug in app functionality
+- `refactor`: improvements made to existing code
+- `style`: adjusts component styling or UI-only changes
+- `test`: changes made _only_ to unit or integration tests
 
-We use [Github Flow](https://guides.github.com/introduction/flow/index.html), so all code changes happen through pull requests. 
+### Branches
 
-Pull requests are the best way to propose changes to the codebase (we use [Github Flow](https://guides.github.com/introduction/flow/index.html)). When creating a pull request, please follow these steps:
+Branch names __must__ follow a similar pattern, e.g. `feat/your-cool-feature` and `chore/new-doc`. The corresponding PR titles __should be__ "feat: Your cool feature" and "chore: New doc".
 
-1. Fork the repo and create your branch from `master`.
-2. If you've added code that should be tested, add tests.
-3. Ensure the test suite passes.
-4. Make sure your code lints.
-5. Issue your pull request
-    * All code should follow the [code conventions and style guide](https://github.com/iotaledger/firefly/wiki/Coding-conventions).
-    * A pull request should have exactly one concern (i.e. one feature or one bug). A PR that addresses more than one concern should be split into multiple PRs.
+## What to check
 
-If all [status checks](https://help.github.com/articles/about-status-checks/) pass, and the maintainer approves the PR, it will be merged.
+Please follow these steps when __before__ a pull request:
+- Fork the repo and base your new branch from `develop`
+- Add unit tests as needed (refer to the [__Testing__](https://github.com/iotaledger/firefly/wiki/Coding-Conventions#testing--) section of the [Coding Conventions](https://github.com/iotaledger/firefly/wiki/Coding-Conventions) in the wiki
+- Ensure that the code is formatted and linted
+- Ensure that the code is tested and passing
+- Ensure that the code passes the continuous integration (CI) workflows:
+    - [Linting CI](https://github.com/iotaledger/firefly/blob/develop/.github/workflows/ci.lint.yml)
+    - [Testing CI](https://github.com/iotaledger/firefly/blob/develop/.github/workflows/ci.test.yml)
 
-**Note:** Reviewers may ask you to complete additional work, tests, or other changes before your pull request can be approved and merged.
-</details>
+## Creating the PR
 
-<br>
+After checking the above list, please issue your pull request. If all [status checks](https://help.github.com/articles/about-status-checks) pass, and the maintainer approves the PR, it will be merged.
 
-<details>
-<summary>Code of Conduct :clipboard:</summary>
-<br>
+___Note___: _Reviewers may ask you to complete additional work, tests, or other changes before your pull request can be approved and merged._
+
+# Code of Conduct 📝 
 
 This project and everyone participating in it is governed by the [IOTA Code of Conduct](https://github.com/iotaledger/firefly/blob/master/.github/CODE_OF_CONDUCT.md).
