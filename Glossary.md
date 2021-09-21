@@ -38,6 +38,26 @@ This BIP proposes a definition for the logical hierarchy of deterministic wallet
 
 To help understand the definition, please read the above description about [BIP32 paths](#bip32---hierarchical-deterministic-hd-wallet).
 
+# IOTA Networks 🌐 
+
+The IOTA ecosystem contains a variety of networks each with different purposes and use-cases.
+
+## Mainnet
+
+The `mainnet` is the primary network within the IOTA ecosystem where tokens holding __real__ value are transferred to and from participants and data is broadcasted across a public network.
+
+## Devnet
+
+The `devnet`, refers to the secondary network within the IOTA ecosystem where tokens of __fake__ value are transacted with, and data is broadcasted publicly across the network.
+
+## Testnet
+
+Similar to the `devnet`, the `testnet` is a network that until recently was the secondary network for the Chrysalis upgrade. The network still exists and is still being used for testing transactions and data message broadcasting.
+
+## Private Tangles
+
+Private tangles are networks that can be setup for use by an individual or even a smart city. The tokens do __NOT__ hold real-world value, and the data messages are broadcasted on to the configured private network.
+
 # Stronghold 🔐 
 
 Stronghold is an open-source software library developed and maintained by the IOTA Foundation (see [`stronghold.rs`](https://github.com/iotaledger/stronghold.rs)). It deals with the protection of important secrets like the seed of a Firefly profile or the public-private key pairs for accounts (or wallets) within a Firefly profile. 
