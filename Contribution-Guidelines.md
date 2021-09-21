@@ -1,6 +1,6 @@
 Learn how to contribute to Firefly! We encourage everyone with knowledge and passion in IOTA to collaborate with us ❤️ 
 
-If you have a general or technical question, you can use one of the following resources instead of submitting an issue:
+If you have a general or technical question, please see the following resources to find out what you need:
 
 - [__Official docs__](https://docs.iota.org/): for official information about developing with IOTA technology
 - [__Discord__](https://discord.iota.org/): for real-time chats with the developers and community members
