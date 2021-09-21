@@ -33,6 +33,8 @@ _NOTE: Svelte component files (`*.svelte`) are checked in addition to regular `*
 
 ## Rust
 
+The following commands are to be run from the `packages/backend` folder as this is where the Rust bindings for [wallet.rs](https://github.com/iotaledger/wallet.rs) live.
+
 We use `rustfmt` configured with the nightly toolchain to allow some features. To install:
 ```bash
 # install the nightly toolchain
