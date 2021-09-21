@@ -19,7 +19,7 @@ Please check the following list __before__ filing a report:
     - If the bug has already been reported __and the issue is still open__, add a comment to the existing issue instead of opening a new one
     - If the bug has already been reported __and an issue has been closed _that seems similar to what you're experiencing___, open a new issue and include a link to the original issue in the body of your new one
 
-## Filing the report
+## Opening an issue
 
 After checking the above list, [open a new issue](https://github.com/iotaledger/firefly/issues/new?labels=bug&template=bug_report.yml), and be sure follow the form, including as many details as possible.
 
