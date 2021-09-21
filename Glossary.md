@@ -31,3 +31,9 @@ BIP32 is important as without it, you may not necessarily be able to gain access
 This BIP proposes the usage of a generated 12-24 word mnemonic phrase that can be securely converted into a binary seed intended for generating deterministic wallets using BIP32. The major improvement here is that humans can much more easily handle a series of words rather than 0s and 1s, making the storage and recovery of seeds much more friendly.
 
 It consists of two parts: the generation of the mnemonic itself and the conversion into a binary seed. English words are selected from a specially curated list of 2,048 words with an optional passphrase for added security (an empty string `""` is used if empty). The keys are derived through algorithms [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) and [HMAC](https://en.wikipedia.org/wiki/HMAC)-[SHA512](https://en.wikipedia.org/wiki/SHA-2) with a length of 512 bits or 64 bytes.
+
+# Stronghold (`stronghold.rs`) 🔐 
+
+Stronghold is an open-source software library developed and maintained by the IOTA Foundation (see the [`stronghold.rs`](https://github.com/iotaledger/stronghold.rs)). It deals with the protection of important secrets like the seeds for a Firefly profile or the private keys for accounts (or wallets) within a Firefly profile. 
+
+It is designed to be used within other libraries, such as [`wallet.rs`](https://github.com/iotaledger/wallet.rs), or even within the provided  peer-to-peer (p2p) communication layer for when higher security is needed. 
