@@ -34,6 +34,6 @@ It consists of two parts: the generation of the mnemonic itself and the conversi
 
 # Stronghold 🔐 
 
-Stronghold is an open-source software library developed and maintained by the IOTA Foundation (see the [`stronghold.rs`](https://github.com/iotaledger/stronghold.rs)). It deals with the protection of important secrets like the seeds for a Firefly profile or the private keys for accounts (or wallets) within a Firefly profile. 
+Stronghold is an open-source software library developed and maintained by the IOTA Foundation (see [`stronghold.rs`](https://github.com/iotaledger/stronghold.rs)). It deals with the protection of important secrets like the seed of a Firefly profile or the public-private key pairs for accounts (or wallets) within a Firefly profile. 
 
 It is designed to be used within other libraries, such as [`wallet.rs`](https://github.com/iotaledger/wallet.rs), or even within the provided  peer-to-peer (p2p) communication layer for when higher security is needed. 
