@@ -1,6 +1,6 @@
 Welcome to the Firefly glossary! 
 
-Here you will find all the relevant terms for navigating around the application and / or repository. If there is something missing that you feel should be here then please let us know (TODO: insert best contact method here).
+Here you will find all the relevant terms for navigating around the application and / or repository. If there is something missing that you feel should be here then please let us know via the #firefly-discussion channel on [Discord](https://discord.iota.org).
 
 # BIPs 🖇️ 
 
