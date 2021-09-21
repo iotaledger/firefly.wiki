@@ -2,9 +2,9 @@ Welcome to the Firefly glossary!
 
 Here you will find all the relevant terms for navigating around the application and / or repository. If there is something missing that you feel should be here then please let us know (TODO: insert best contact method here).
 
-# BIPs (Bitcoin Improvement Proposals) 🖇️ 
+# BIPs 🖇️ 
 
-Similar to IOTA _RFCs_, or "Request for Comments", BIPs are proposed plans for improving or adding functionality to a specific part of the protocol. They are important because they define and iterate on mechanisms, rules, and standards for a compatible DLT's (distributed ledger technology) implementation.
+Similar to IOTA _RFCs_ ("Request for Comments"), BIPs ("Bitcoin Improvement Proposals") are proposed plans for improving or adding functionality to a specific part of the protocol. They are important because they define and iterate on mechanisms, rules, and standards for a compatible DLT's (distributed ledger technology) implementation.
 
 ## BIP32 - HD (Hierarchical Deterministic) Wallet
 
@@ -32,7 +32,7 @@ This BIP proposes the usage of a generated 12-24 word mnemonic phrase that can b
 
 It consists of two parts: the generation of the mnemonic itself and the conversion into a binary seed. English words are selected from a specially curated list of 2,048 words with an optional passphrase for added security (an empty string `""` is used if empty). The keys are derived through algorithms [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) and [HMAC](https://en.wikipedia.org/wiki/HMAC)-[SHA512](https://en.wikipedia.org/wiki/SHA-2) with a length of 512 bits or 64 bytes.
 
-# Stronghold (`stronghold.rs`) 🔐 
+# Stronghold 🔐 
 
 Stronghold is an open-source software library developed and maintained by the IOTA Foundation (see the [`stronghold.rs`](https://github.com/iotaledger/stronghold.rs)). It deals with the protection of important secrets like the seeds for a Firefly profile or the private keys for accounts (or wallets) within a Firefly profile. 
 
