@@ -6,18 +6,18 @@ Here you will find all the relevant terms for navigating around the application 
 
 Similar to an IOTA RFC ("Request for Comments"), a BIP ("Bitcoin Improvement Proposal") is a proposed plan for improving or adding functionality to a specific part of the protocol. They are important because they define and iterate on mechanisms, rules, and standards for a compatible DLT's (distributed ledger technology) implementation.
 
-## BIP32 - HD (Hierarchical Deterministic) Wallet
+## BIP32 - Hierarchical deterministic (HD) wallet
 
 This proposal acts as a definition for how a wallet should derive encryption keys from any given seed. The hierarchy is described by a BIP32 path, which looks like:
 ```
-m / 44' / coin_type' / account' / change / address
+m / purpose' / coin_type' / account' / change / address
 ```
 
 _NOTE: Sometimes these values are in hexadecimal format (Ledger users will see this when prompted to confirm newly generated addresses)._
 
 - `m` - the binary representation of a seed (e.g. 24-word mnemonic)
-- `44'`* - a fixed value indicating that BIP44 should be used as a standard
-- `coin_type'`* - the particular number of a coin (IOTA is `4218'` - see [SLIP44](https://github.com/satoshilabs/slips/blob/master/slip-0044.md#registered-coin-types))
+- `purpose'`* - a fixed value indicating that (usu. `44'` representing [BIP44](#bip44---Multi-account-hierarchy)) should be used as a standard
+- `coin_type'`* - the particular number of a cryptocurrency token (IOTA is `4218'` - see [SLIP44](https://github.com/satoshilabs/slips/blob/master/slip-0044.md#registered-coin-types))
 - `account'`* - the index for an account, of which there are 2,147,483,648 possible values (in Firefly these are the individual "wallets" in a single profile)
 - `change` - `0'` or `1'` depending on if the address was generated for moving a transaction's remainder funds (`1`) or is an external address for receiving funds (`0`)
 - `address` - the index for an address, of which there are 2,147,483,648 possible values (in Firefly these are the individual addresses per each wallet in a single profile)
@@ -26,11 +26,17 @@ _NOTE: Sometimes these values are in hexadecimal format (Ledger users will see t
 
 BIP32 is important as without it, you may not necessarily be able to gain access to your funds - you __must__ know which indices the funds reside on to gain access (i.e. you can know which private / public key-pair to generate from the seed). Do not worry though as Firefly sequentially generates new accounts and addresses, which is what allows the balance finder in the settings to more easily find your funds should they be "lost".
 
-## BIP39 - Mnemonic code for deriving keys
+## BIP39 - Mnemonic code key derivation
 
 This BIP proposes the usage of a generated 12-24 word mnemonic phrase that can be securely converted into a binary seed intended for generating deterministic wallets using BIP32. The major improvement here is that humans can much more easily handle a series of words rather than 0s and 1s, making the storage and recovery of seeds much more friendly.
 
 It consists of two parts: the generation of the mnemonic itself and the conversion into a binary seed. English words are selected from a specially curated list of 2,048 words with an optional passphrase for added security (an empty string `""` is used if empty). The keys are derived through algorithms [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) and [HMAC](https://en.wikipedia.org/wiki/HMAC)-[SHA512](https://en.wikipedia.org/wiki/SHA-2) with a length of 512 bits or 64 bytes.
+
+## BIP44 - Multi-account hierarchy
+
+This BIP proposes a definition for the logical hierarchy of deterministic wallets. It allows a user to handle multiple tokens from varying cryptocurrencies with each one having possibilities for millions of accounts each with millions of addresses.
+
+To help understand the definition, please read the above description about [BIP32 paths](#bip32---hierarchical-deterministic-hd-wallet).
 
 # Stronghold 🔐 
 
