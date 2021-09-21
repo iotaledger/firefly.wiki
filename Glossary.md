@@ -1,14 +1,12 @@
-# Glossary
-
 Welcome to the Firefly glossary! 
 
 Here you will find all the relevant terms for navigating around the application and / or repository. If there is something missing that you feel should be here then please let us know via the #firefly-discussion channel on [Discord](https://discord.iota.org).
 
-## BIPs 🖇️ 
+# BIPs 🖇️ 
 
 Similar to an IOTA RFC ("Request for Comments"), a BIP ("Bitcoin Improvement Proposal") is a proposed plan for improving or adding functionality to a specific part of the protocol. They are important because they define and iterate on mechanisms, rules, and standards for a compatible DLT's (distributed ledger technology) implementation.
 
-### BIP32 - HD (Hierarchical Deterministic) Wallet
+## BIP32 - HD (Hierarchical Deterministic) Wallet
 
 This proposal acts as a definition for how a wallet should derive encryption keys from any given seed. The hierarchy is described by a BIP32 path, which looks like:
 ```
@@ -28,13 +26,13 @@ _NOTE: Sometimes these values are in hexadecimal format (Ledger users will see t
 
 BIP32 is important as without it, you may not necessarily be able to gain access to your funds - you __must__ know which indices the funds reside on to gain access (i.e. you can know which private / public key-pair to generate from the seed). Do not worry though as Firefly sequentially generates new accounts and addresses, which is what allows the balance finder in the settings to more easily find your funds should they be "lost".
 
-### BIP39 - Mnemonic code for deriving keys
+## BIP39 - Mnemonic code for deriving keys
 
 This BIP proposes the usage of a generated 12-24 word mnemonic phrase that can be securely converted into a binary seed intended for generating deterministic wallets using BIP32. The major improvement here is that humans can much more easily handle a series of words rather than 0s and 1s, making the storage and recovery of seeds much more friendly.
 
 It consists of two parts: the generation of the mnemonic itself and the conversion into a binary seed. English words are selected from a specially curated list of 2,048 words with an optional passphrase for added security (an empty string `""` is used if empty). The keys are derived through algorithms [PBKDF2](https://en.wikipedia.org/wiki/PBKDF2) and [HMAC](https://en.wikipedia.org/wiki/HMAC)-[SHA512](https://en.wikipedia.org/wiki/SHA-2) with a length of 512 bits or 64 bytes.
 
-## Stronghold 🔐 
+# Stronghold 🔐 
 
 Stronghold is an open-source software library developed and maintained by the IOTA Foundation (see [`stronghold.rs`](https://github.com/iotaledger/stronghold.rs)). It deals with the protection of important secrets like the seed of a Firefly profile or the public-private key pairs for accounts (or wallets) within a Firefly profile. 
 
