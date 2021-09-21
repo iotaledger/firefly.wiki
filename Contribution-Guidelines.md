@@ -103,7 +103,7 @@ Please follow these steps when __before__ a pull request:
 
 After checking the above list, please issue your pull request. If all [status checks](https://help.github.com/articles/about-status-checks) pass, and the maintainer approves the PR, it will be merged.
 
-___Note___: _Reviewers may ask you to complete additional work, tests, or other changes before your pull request can be approved and merged._
+___NOTE___: _Reviewers may ask you to complete additional work, tests, or other changes before your pull request can be approved and merged._
 
 # Code of Conduct 📝 
 
