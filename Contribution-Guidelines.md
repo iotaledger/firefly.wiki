@@ -21,9 +21,9 @@ Please check the following list __before__ filing a report:
 
 ## Opening an issue
 
-After checking the above list, [open a new issue](https://github.com/iotaledger/firefly/issues/new?labels=bug&template=bug_report.yml), and be sure follow the form, including as many details as possible.
+After checking the above list, [open a new issue](https://github.com/iotaledger/firefly/issues/new?labels=bug&template=bug_report.yml), and be sure to follow the form, including as many details as possible.
 
-___NOTE___: _Minor changes such as a typo fix can be but do __NOT__ require a dedicated pull request. Submitting the fix(es) requires opening a pull request and referencing the existing issue._
+___NOTE___: _Minor changes such as a typo fix can be in their own dedicated PR, however this is __NOT__ required. Submitting the fix(es) requires opening a pull request and referencing the existing issue._
 
 # Suggest a feature or enhancement 👂🏽 
 
@@ -76,6 +76,13 @@ We use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), s
 - `refactor`: improvements made to existing code
 - `style`: adjusts component styling or UI-only changes
 - `test`: changes made _only_ to unit or integration tests
+
+An example might be:
+```
+feat: Add conversion function for IOTA to fiat currency
+```
+
+The granularity of the commits are ultimately up to you, however we prefer keeping the number of commits lower if possible. The commits are squashed in the end as a change-log / summary of the PR, so do not worry too much.
 
 ### Branches
 
