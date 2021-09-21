@@ -34,7 +34,7 @@ This section guides you through suggesting a new feature. Following these guidel
 Please check the following list __before__ suggesting a new feature or enhancement:
 - __Ensure the feature has not already been suggested__ by searching among the "Open" [issues](https://github.com/iotaledger/firefly/issues).
 
-## Propose your changes
+## Proposing your changes
 
 After checking the above list, reach out to the IOTA team and community in the #firefly-discussion channel on [Discord](https://discord.iota.org/). Alternatively, you may submit an official RFC ("Request for Comments) [here](https://github.com/iotaledger/protocol-rfcs).
 
