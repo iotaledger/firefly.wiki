@@ -25,7 +25,7 @@ After checking the above list, [open a new issue](https://github.com/iotaledger/
 
 ___NOTE___: _Minor changes such as a typo fix can be in their own dedicated PR, however this is __NOT__ required. Submitting the fix(es) requires opening a pull request and referencing the existing issue._
 
-# Suggest a feature or enhancement 👂🏽 
+# Suggest a feature or enhancement 🗣️ 
 
 This section guides you through suggesting a new feature. Following these guidelines helps maintainers and the community collaborate to find the best possible way forward with your suggestion.
 
@@ -38,7 +38,7 @@ Please check the following list __before__ suggesting a new feature or enhanceme
 
 After checking the above list, reach out to the IOTA team and community in the #firefly-discussion channel on [Discord](https://discord.iota.org/). Alternatively, you may submit an official RFC ("Request for Comments) [here](https://github.com/iotaledger/protocol-rfcs).
 
-# Build a feature or enhancement 🏗️ 
+# Build a feature or enhancement 🛠️ 
 
 This section guides you through building a new feature. Following these guidelines helps give your feature the best chance of being approved and merged.
 
@@ -56,7 +56,7 @@ To build a new feature, check out a new branch based on the `develop` branch, an
 
 When you feel that your changes are ready, please follow the steps for [making a pull request](#Make-a-pull-request) down below.
 
-# Make a pull request 🛠️ 
+# Make a pull request 📄 
 
 This section guides you through submitting a pull request (PR). Following these guidelines helps give your PR the best chance of being approved and merged.
 
