@@ -53,7 +53,7 @@ We use [Jest](https://jestjs.io/) for testing mainly business logic* of Firefly,
 
 \* _Test coverage is low at this point, but we look to increase that soon with an emphasis on more important functionalities (i.e. transactions, migrating, etc.). Additionally we are looking at adding tests for some important Svelte components._
 
-## Running a Test
+## Running tests
 
 As only business logic is being tested at the moment, running tests can be done quite simply:
 ```bash
@@ -67,7 +67,7 @@ To run all tests (still only source code in `packages/shared/lib` at the moment)
 yarn test
 ```
 
-## Writing a Test
+## Writing tests
 
 All of the tests live in the `packages/shared/lib/tests` directory and usually have a corresponding `*.ts` file in the parent `packages/shared/lib` directory. It is worth noting that if the filename is `the-file.ts` then its test __should be__ named `the-file.test.ts`.
 
