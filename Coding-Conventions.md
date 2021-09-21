@@ -61,7 +61,7 @@ As only business logic is being tested at the moment, running tests can be done 
 yarn test:shared
 ```
 
-To run all tests (still only source code in `packages/shared/lib` at the moment 🤫):
+To run all tests (still only source code in `packages/shared/lib` at the moment):
 ```bash
 # run tests for all source code
 yarn test
