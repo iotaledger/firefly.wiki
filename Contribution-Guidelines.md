@@ -92,12 +92,13 @@ Branch names __must__ follow a similar pattern, e.g. `feat/your-cool-feature` an
 
 Please follow these steps when __before__ a pull request:
 - Fork the repo and base your new branch from `develop`
-- Add unit tests as needed (refer to the [__Testing__](https://github.com/iotaledger/firefly/wiki/Coding-Conventions#testing--) section of the [Coding Conventions](https://github.com/iotaledger/firefly/wiki/Coding-Conventions) in the wiki
+- Add unit tests as needed (refer to the [Testing](https://github.com/iotaledger/firefly/wiki/Coding-Conventions#testing--) section of the [Coding Conventions](https://github.com/iotaledger/firefly/wiki/Coding-Conventions) in the wiki
 - Ensure that the code is formatted and linted
 - Ensure that the code is tested and passing
 - Ensure that the code passes the continuous integration (CI) workflows:
     - [Linting CI](https://github.com/iotaledger/firefly/blob/develop/.github/workflows/ci.lint.yml)
     - [Testing CI](https://github.com/iotaledger/firefly/blob/develop/.github/workflows/ci.test.yml)
+- If your changes include modification or adding of dependencies, once your PR is approved it must then be merged into a `snyk/branch-prefix/branch-name` on the main Firefly repository to test said changes with the [Snyk continuous integration](https://github.com/iotaledger/firefly/blob/develop/.github/workflows/ci.snyk.yml) workflow
 
 ## Creating the PR
 
