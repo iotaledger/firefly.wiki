@@ -56,7 +56,7 @@ Similar to the `devnet`, the `testnet` is a network that until recently was the 
 
 ## Private Tangles
 
-Private tangles are networks that can be setup for use by an individual or even a smart city. The tokens do __NOT__ hold real-world value, and the data messages are broadcasted on to the configured private network.
+Private tangles are networks that can be setup for use by an individual or even a smart city. The tokens do __NOT__ hold real-world value, and the data messages are broadcasted onto the configured private network.
 
 # Stronghold 🔐 
 
