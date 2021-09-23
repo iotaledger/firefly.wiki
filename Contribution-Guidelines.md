@@ -34,8 +34,6 @@ This section guides you through suggesting a new feature. Following these guidel
 Please check the following list __before__ suggesting a new feature or enhancement:
 - __Ensure that an open discussion about a similar idea does not exists__ by searching among them [here](https://github.com/iotaledger/firefly/discussions/categories/feature-and-enhancements). __If one__ ___does___ __exist__ then please write a comment on that discussion presenting your thoughts. 
 
-"Open" [issues](https://github.com/iotaledger/firefly/issues).
-
 ## Proposing your changes
 
 After checking the above list, create a new discussion with the appropriate labels (most likely will be some combination of `enhancement`, `feature`, and `request`). 
@@ -48,7 +46,7 @@ This section guides you through building a new feature. Following these guidelin
 
 Please check the following list __before__ building a new feature or enhancement:
 - __Ensure that an open discussion about a similar idea does not exists__ by searching among them [here](https://github.com/iotaledger/firefly/discussions/categories/feature-and-enhancements). __If one__ ___does___ __exist__ then please write a comment on that discussion presenting your thoughts. 
-- __Create a discussion around the idea on GitHub first__, which one can do [here](https://github.com/iotaledger/firefly/discussions/new).
+- __Create a discussion around the idea on GitHub first__, which one can do [here](https://github.com/iotaledger/firefly/discussions/new). This is important as it will help create the best feature for everyone and reduce any wasted time and efforts 👍 
 
 ___CAUTION___: _Without completing these steps, your changes will be less likely to be approved._
 
