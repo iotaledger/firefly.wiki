@@ -32,11 +32,13 @@ This section guides you through suggesting a new feature. Following these guidel
 ## What to check
 
 Please check the following list __before__ suggesting a new feature or enhancement:
-- __Ensure the feature has not already been suggested__ by searching among the "Open" [issues](https://github.com/iotaledger/firefly/issues).
+- __Ensure that an open discussion about a similar idea does not exists__ by searching among them [here](https://github.com/iotaledger/firefly/discussions/categories/feature-and-enhancements). __If one__ ___does___ __exist__ then please write a comment on that discussion presenting your thoughts. 
+
+"Open" [issues](https://github.com/iotaledger/firefly/issues).
 
 ## Proposing your changes
 
-After checking the above list, reach out to the IOTA team and community in the #firefly-discussion channel on [Discord](https://discord.iota.org/). Alternatively, you may submit an official RFC ("Request for Comments) [here](https://github.com/iotaledger/protocol-rfcs).
+After checking the above list, create a new discussion with the appropriate labels (most likely will be some combination of `enhancement`, `feature`, and `request`). 
 
 # Build a feature or enhancement 🛠️ 
 
@@ -45,8 +47,8 @@ This section guides you through building a new feature. Following these guidelin
 ## What to check
 
 Please check the following list __before__ building a new feature or enhancement:
-- __Ensure the feature has not already been suggested__ by searching among the "Open" [issues](https://github.com/iotaledger/firefly/issues).
-- __Discuss the feature with the community and team__ in the #firefly-discussion channel on [Discord](https://discord.iota.org/).
+- __Ensure that an open discussion about a similar idea does not exists__ by searching among them [here](https://github.com/iotaledger/firefly/discussions/categories/feature-and-enhancements). __If one__ ___does___ __exist__ then please write a comment on that discussion presenting your thoughts. 
+- __Create a discussion around the idea on GitHub first__, which one can do [here](https://github.com/iotaledger/firefly/discussions/new).
 
 ___CAUTION___: _Without completing these steps, your changes will be less likely to be approved._
 
@@ -103,6 +105,8 @@ Please follow these steps when __before__ a pull request:
 ## Creating the PR
 
 After checking the above list, please issue your pull request. If all [status checks](https://help.github.com/articles/about-status-checks) pass, and the maintainer approves the PR, it will be merged.
+
+Please be sure to tag any relevant issues or discussions in the PR description as this will help keep the repository clean 🧹 
 
 ___NOTE___: _Reviewers may ask you to complete additional work, tests, or other changes before your pull request can be approved and merged._
 
