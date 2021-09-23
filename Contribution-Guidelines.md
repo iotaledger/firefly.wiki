@@ -86,7 +86,7 @@ The granularity of the commits are ultimately up to you, however we prefer keepi
 
 ### Branches
 
-Branch names __must__ follow a similar pattern, e.g. `feat/your-cool-feature` and `chore/new-doc`. The corresponding PR titles __should be__ "feat: Your cool feature" and "chore: New doc".
+Branch names __must__ follow a certain structure, which is `branch-prefix/branch-name`. The `branch-prefix` corresponds to one of the conventional commit types defined above and the branch name is a concise but informative name representing your changes, e.g. `feat/your-cool-feature` and `chore/new-doc`. PR titles are based off of the branch name, so for the examples just used they __should be__ "feat: Your cool feature" and "chore: New doc".
 
 ## What to check
 
