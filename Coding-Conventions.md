@@ -2,8 +2,6 @@
 
 We use [Prettier](https://prettier.io/) and [ESLint](https://eslint.org/) to handle the TS/JS code and [rustfmt](https://github.com/rust-lang/rustfmt#rustfmt----) for Rust. With the exception of a few files and directories, all of the code within the Firefly repository is run through a linting process to ensure cleanliness and consistency in terms of format, style, syntax, and more. This process happens both locally in a pre-commit Git hook (via [Husky](https://github.com/typicode/husky#husky)) as well as in a continuous integration workflow (see [`ci.lint.yml`](https://github.com/iotaledger/firefly/blob/develop/.github/workflows/ci.lint.yml)).
 
-_NOTE: As we are working on the upcoming mobile platforms, we will be adding linting support for Swift (iOS) and Java (Android)._
-
 ## TS/JS
 
 All of the formatting and linting commands can be run from the root directory.
@@ -49,7 +47,7 @@ cargo +nightly fmt -- --check
 
 # Testing 📚 💯
 
-We use [Jest](https://jestjs.io/) for testing mainly business logic* of Firefly, which is mostly TS/JS source code files in the `packages/shared/lib` directory. It is important that any files or functions added here __should have__ corresponding unit or integration tests especially considering that they could potentially handle billions of dollars 😮
+We use [Jest](https://jestjs.io/) for testing mainly business logic* of Firefly, which is mostly TS/JS source code files in the `packages/shared/lib` directory. It is important that any files or functions added here __should have__ corresponding unit or integration tests.
 
 \* _Test coverage is low at this point, but we look to increase that soon with an emphasis on more important functionalities (i.e. transactions, migrating, etc.). Additionally we are looking at adding tests for some important Svelte components._
 
