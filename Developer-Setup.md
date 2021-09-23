@@ -1,1 +1,1 @@
-under construction
+TODO: combine `README.md`s from dirs in `packages/`
