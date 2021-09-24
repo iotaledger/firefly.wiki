@@ -39,8 +39,8 @@ This BIP proposes a definition for the logical hierarchy of deterministic wallet
 To help understand the technical definition, please read the above description about [BIP32 paths](#bip32---hierarchical-deterministic-hd-wallet). However it's also important to understand how this structure is translated into Firefly:
 
 - A __profile__ is at the top-most level of the hierarchy as with Firefly there is _one mnemonic per profile_
-- __Wallets__, also known as "Accounts", are three levels lower than the profile / seed (past `purpose` and `coin_type`) and are _only inside of a single profile_
-- __Addresses__ are formed on chains from values `0` and `1` on the `change` level, so they are two levels lower than the `account` level
+- __Wallets__, also known as "Accounts", are three levels lower than the profile / seed (past `purpose` and `coin_type`) therefore can _only be belonging to a single profile_
+- __Addresses__ are formed on chains from values `0` and `1` on the `change` level, putting them two levels lower than the `account` level, however in Firefly we typically only see the receive addresses from the chain when `change = 0`
 
 # IOTA Networks 🌐 
 
