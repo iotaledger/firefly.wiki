@@ -90,13 +90,17 @@ yarn start
 
 ### Production 
 
+Change `<platform>` as necessary (`win`, `mac`, and `linux`):
 ```bash
 # in packages/desktop
 yarn compile:<platform>
 ```
 
-Change `<platform>` as necessary (`win`, `mac`, and `linux`).
-MacOS users __must__ set an environment variable in order to skip notarization (`MACOS_SKIP_NOTARIZATION=true`).
+MacOS users __must__ set an environment variable in order to skip notarization:
+```bash
+# in packages/desktop
+export MACOS_SKIP_NOTARIZATION=true && yarn compile:mac
+```
 
 ### Firefly Snap
 
