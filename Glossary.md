@@ -36,7 +36,11 @@ It consists of two parts: the generation of the mnemonic itself and the conversi
 
 This BIP proposes a definition for the logical hierarchy of deterministic wallets. It allows a user to handle multiple tokens from varying cryptocurrencies with each one having possibilities for millions of accounts each with millions of addresses.
 
-To help understand the definition, please read the above description about [BIP32 paths](#bip32---hierarchical-deterministic-hd-wallet).
+To help understand the technical definition, please read the above description about [BIP32 paths](#bip32---hierarchical-deterministic-hd-wallet). However it's also important to understand how this structure is translated into Firefly:
+
+- A __profile__ is at the top-most level of the hierarchy as with Firefly there is _one mnemonic per profile_
+- __Wallets__, also known as "Accounts", are three levels lower than the profile / seed (past `purpose` and `coin_type`) and are _only inside of a single profile_
+- __Addresses__ are formed on chains from values `0` and `1` on the `change` level, so they are two levels lower than the `account` level
 
 # IOTA Networks 🌐 
 
