@@ -98,7 +98,7 @@ yarn compile:<platform>
 Change `<platform>` as necessary (`win`, `mac`, and `linux`).
 MacOS users __must__ set an environment variable in order to skip notarization (`MACOS_SKIP_NOTARIZATION=true`).
 
-### Run the Firefly Snap
+### Firefly Snap
 
 To run the Firefly snap properly on Linux, you may need to run the following commands:
 ```bash
