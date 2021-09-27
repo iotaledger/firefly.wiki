@@ -1,4 +1,4 @@
-Welcome to the developer setup page! 🏗️ 
+Welcome to the developer guide page! 📖  
 
 It's quite easy to configure your machine for development on the Firefly app. 
 
