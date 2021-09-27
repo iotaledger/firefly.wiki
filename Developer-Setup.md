@@ -75,6 +75,15 @@ yarn
 yarn
 ```
 
+If you need the latest changes or a specific commit from [`iota.rs`](https://github.com/iotaledger/iota.rs) or [`wallet.rs`](https://github.com/iotaledger/wallet.rs) be sure to run `cargo update` in the appropriate directories __before__ installing the `yarn` dependencies:
+```bash
+# in packages/backend
+cargo update
+
+# in packages/backend/bindings/node/native
+cargo update
+```
+
 Build desktop app:
 ```bash
 # in packages/desktop
