@@ -75,15 +75,6 @@ yarn
 yarn
 ```
 
-If you need the latest changes or a specific commit from [`iota.rs`](https://github.com/iotaledger/iota.rs) or [`wallet.rs`](https://github.com/iotaledger/wallet.rs) be sure to run `cargo update` in the appropriate directories __before__ installing the `yarn` dependencies:
-```bash
-# in packages/backend
-cargo update
-
-# in packages/backend/bindings/node/native
-cargo update
-```
-
 Build desktop app:
 ```bash
 # in packages/desktop
@@ -120,4 +111,38 @@ snap install --dangerous path/to/firefly-desktop-0.0.1.snap
 
 # connect the password-manager-service interface
 snap connect firefly-wallet:password-manager-service
+```
+
+## Troubleshoot 🦺 
+
+### Backend
+
+Sometimes you'll need the latest changes or a specific commit from [`iota.rs`](https://github.com/iotaledger/iota.rs) or [`wallet.rs`](https://github.com/iotaledger/wallet.rs) be sure to run `cargo update` in the appropriate directories __before__ running `yarn` again:
+```bash
+# in packages/backend
+cargo update
+
+# in packages/backend/bindings/node/native
+cargo update
+```
+
+If for some reason things still are not working for you and you haven't already, try removing `cargo` cache:
+```bash
+# install cargo-cache package
+cargo install cargo-cache
+
+# remove the build cache from cargo
+cargo cache -a
+```
+
+### Desktop
+
+There may be times when Firefly just won't seem to compile correctly or you're getting an uncommon error while using it.
+Usually updating the yarn dependencies does the trick:
+```bash
+# in root dir
+yarn
+
+# in packages/backend/bindings/node
+yarn
 ```
