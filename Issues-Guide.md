@@ -1,10 +1,37 @@
-# Creating Issues
+Learn how we are using Issues in Firefly to manage our work and tasks. Any body is free to create an issue, but we ask everyone to follow this guide; keeping the project organised and maintainable.
+
+At the bottom you will find a rota of official IF developers assigned to monitoring and triaging new issues for a given week. Feel free to reach out to the developers directly on discord to discuss your issue.
+
+# Opening Issues
+## When to open an issue
+An issue should represent a discrete piece work that that requires effort to close. I.e. a task to implement a new feature or a bug to debug and squash. Therefor, we ask that an issue is only opened for work that will be done.
+
+We are currently using issues to manage:
+* features on our backlog being or to be developed
+* enhancements on our backlog being or to be developed
+* chores that need completing
+* bugs that need investigating and fixing
+
+## When not to open an issue
+
+Issues are not being used to manage:
+* feature requests
+* general discussions
+* feedback
+
+Please use [Discussions](https://github.com/iotaledger/firefly/discussions) to discuss any of the above.
+
+Please **don't** open an issue for **security vulnerabilities**, instead visit our [security policy](https://github.com/iotaledger/firefly/security/policy) to responsibly disclose.
+
+## Creating a new issue
+First visit our [open issues](https://github.com/iotaledger/firefly/issues?q=is%3Aopen+is%3Aissue) and search to make sure the issues doesn't already exist.
+If you find that the issue already exists, feel free to leave a comment and add to the discussion.
+
+If the issue does not exist, then create a [new issue](https://github.com/iotaledger/firefly/issues/new/choose) selecting the appropriate template.
+
+**We ask that all issues are written in _English_.**
 
 # Closing Issues
-
-# Issues Labels
-
-# Issues Priority
 
 # Issue Triage Rota
 |Week Commencing|Week Ending|Developer 1| Developer 2|
