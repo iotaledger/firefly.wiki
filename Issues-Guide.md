@@ -33,7 +33,7 @@ If the issue does not exist, then create a [new issue](https://github.com/iotale
 **We ask that all issues are written in _English_.**
 
 ## Issue Labels
-Please insure all issues have one of the below labels:
+Please ensure all issues have one of the below labels:
 * `feat`: introduces a new feature
 * `enhancement`: enhancement of an existing feature
 * `refactor`: improvements made to existing code
@@ -43,7 +43,19 @@ Please insure all issues have one of the below labels:
 Additional labels can be added where deemed appropriate.
 
 ## Issue Priority
-`TODO: Define issue priorities`
+Please ensure all issues have one of the below priority levels:
+* `p1`: A complete application down situation or single critical system down with potentially high financial impact.
+* `p2`: A major component of the user's ability to operate the application is affected. Some aspects of the application can continue but it's a major problem.
+* `p3`: The core functionality is unaffected but the issue is affecting efficient operation by one or more people.
+* `p4`: The issue is an inconvenience or annoying but there are clear workarounds or alternates.
+* `p5`: The issue is a background or planned task and will be addressed when time permits or on the planned date.
+
+Use the below matrix to help you determine the priority level of an issue:
+|               | High Urgency  | Medium Urgency | Low Urgency |
+|:-------------:|:-------------:|:--------------:|:-----------:|
+|  **High Impact**  |       P1      |       P1       |      P2     |
+| **Medium Impact** |       P2      |       P3       |      P3     |
+|   **Low Impact**  |       P3      |       P4       |      P4     |
 
 # Working on Issues
 
