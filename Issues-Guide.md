@@ -67,7 +67,6 @@ Please ensure all issues have a _**type**_ and _**priority**_ label, additional 
 ### Status Labels
 * `duplicate`: This issue already exists
 * `wontfix`: This issue will not be worked on
-* `do not merge` Do not merge this issue into any working branch
 * `help needed`: Help from community is desired for this issue
 
 # Working on Issues
