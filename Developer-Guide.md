@@ -2,7 +2,32 @@ Welcome to the developer guide page! 📖
 
 It's quite easy to configure your machine for development on the Firefly app. 
 
-## Setup 📦 
+# Source Control 🌴 
+## Cloning the Repository
+Clone the repository through GitHub or alternatively, open the Terminal and change the current working directory to the location where you want the cloned directory; then paste the following command:
+```
+git clone https://github.com/iotaledger/firefly.git
+```
+## Branching Strategy
+`TODO: Improve this section`
+
+Branch names __must__ follow a certain structure, which is `branch-prefix/branch-name`. The `branch-prefix` corresponds to one of the conventional commit types defined above and the branch name is a concise but informative name representing your changes, e.g. `feat/your-cool-feature` and `chore/new-doc`. PR titles are based off of the branch name, so for the examples just used they __should be__ "feat: Your cool feature" and "chore: New doc".
+
+## Committing Code
+We use [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/), so that commit messages are clean and concise. They should follow a consistent structure, being written in present-tense and using the prefixes below:
+- `chore`: modifies documentation, cleaning dependencies, other housekeeping-like tasks
+- `ci`: creates or changes an existing continuous integration workflow (checkout `ci.*.yml` files in [`firefly/.github/workflows/`](https://github.com/iotaledger/firefly/tree/develop/.github/workflows))
+- `feat`: introduces a new feature or enhancement of an existing feature
+- `fix`: fixes or patches a bug in app functionality
+- `refactor`: improvements made to existing code
+- `style`: adjusts component styling or UI-only changes
+- `test`: changes made _only_ to unit or integration tests
+
+An example might be: `feat: Add conversion function for IOTA to fiat currency`
+
+The granularity of the commits are ultimately up to you, however we prefer keeping the number of commits lower if possible. The commits are squashed in the end as a change-log / summary of the PR, so do not worry too much.
+
+# Setup 📦 
 
 The following __must__ be installed on all platforms:
 
@@ -10,11 +35,11 @@ The following __must__ be installed on all platforms:
 - [Yarn](https://classic.yarnpkg.com/en/docs/install)
 - [Rust](https://www.rust-lang.org/tools/install)
 
-### MacOS
+## MacOS
 
 - Xcode Command Line Tools
 
-### Windows
+## Windows
 
 It is highly recommended to use [Chocolatey](https://chocolatey.org/) as a package manager for Windows.
 There are a few dependencies that Chocolatey handles smoothly, which otherwise are often troublesome
@@ -53,7 +78,7 @@ export SODIUM_SHARED=1
 export LIBCLANG_PATH="C:\Program Files\LLVM\bin"
 ```
 
-### Linux
+## Linux
 
 - [Snapcraft](https://snapcraft.io/) (`sudo snap install snapcraft --classic`)
 - [Multipass](https://multipass.run/) (`sudo snap install multipass`) or [LXD](https://linuxcontainers.org/lxd/introduction/) (`snap install lxd`) are necessary for Snap compilation (to bypass this requirement and build on the host, set `SNAP_DESTRUCTIVE_MODE="true"`)
@@ -64,7 +89,7 @@ export LIBCLANG_PATH="C:\Program Files\LLVM\bin"
 - `libudev` (Debian/Ubuntu: `libudev-dev`)
 - `gnome-keyring`, `keepassxc`, or another secrets manager that implements the [freedesktop.org Secrets API](https://www.freedesktop.org/wiki/Specifications/secret-storage-spec/)
 
-## Build 🛠️
+# Build 🛠️
 
 Install yarn dependencies:
 ```bash
@@ -81,14 +106,14 @@ Build desktop app:
 yarn build
 ```
 
-### Development
+## Development
 
 ```bash
 # in packages/desktop
 yarn start
 ```
 
-### Production 
+## Production 
 
 Change `<platform>` as necessary (`win`, `mac`, and `linux`):
 ```bash
@@ -102,7 +127,7 @@ MacOS users __must__ set an environment variable in order to skip notarization:
 export MACOS_SKIP_NOTARIZATION=true && yarn compile:mac
 ```
 
-### Firefly Snap
+## Firefly Snap
 
 To run the Firefly snap properly on Linux, you may need to run the following commands:
 ```bash
@@ -113,9 +138,9 @@ snap install --dangerous path/to/firefly-desktop-0.0.1.snap
 snap connect firefly-wallet:password-manager-service
 ```
 
-## Troubleshoot 🦺 
+# Troubleshoot 🦺 
 
-### Backend
+## Backend
 
 Firefly uses [wallet.rs](https://github.com/iotaledger/wallet.rs) in the backend to handle functionality around value-based transfers.
 See its [REAMDE](https://github.com/iotaledger/wallet.rs#dependencies) for the required dependencies.
@@ -141,11 +166,11 @@ cargo install cargo-cache
 cargo cache -a
 ```
 
-#### Expose a new function from wallet.rs
+### Expose a new function from wallet.rs
 
 wallet.rs has an actor interface, which makes it easy to call functions via messages. To expose a new function one needs to add it to the `MessageType` and `ResponseType` enums in `wallet.rs/src/actor/message.rs` and to the `handle` method inside of `impl WalletMessageHandler {` in `wallet.rs/src/actor/mod.rs`. An example can be seen in this [commit](https://github.com/iotaledger/wallet.rs/commit/6de213583b2811cc4379a7698bc0812201228bd1#).
 
-### Desktop
+## Desktop
 
 There may be times when Firefly just won't seem to compile correctly or you're getting an uncommon error while using it.
 Usually updating the yarn dependencies does the trick:
