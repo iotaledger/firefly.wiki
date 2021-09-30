@@ -17,8 +17,8 @@ We are currently using issues to manage:
 
 Issues are not being used to manage:
 * feature requests
-* general discussions
 * feedback
+* general discussions
 
 Please use [Discussions](https://github.com/iotaledger/firefly/discussions) to discuss any of the above.
 
@@ -28,7 +28,7 @@ Please **don't** open an issue for **security vulnerabilities**, instead visit o
 First visit our [open issues](https://github.com/iotaledger/firefly/issues?q=is%3Aopen+is%3Aissue) and search to make sure the issues doesn't already exist.
 If you find that the issue already exists, feel free to leave a comment and add to the discussion.
 
-If the issue does not exist, then create a [new issue](https://github.com/iotaledger/firefly/issues/new/choose) selecting the respective template, and assign the appropriate labels.
+If the issue does not exist, then create a [new issue](https://github.com/iotaledger/firefly/issues/new/choose) filling in the respective template, and assign the appropriate labels and priority level.
 
 **We ask that all issues are written in _English_.**
 
@@ -58,14 +58,31 @@ Use the below matrix to help you determine the priority level of an issue:
 |   **Low Impact**  |       P3      |       P4       |      P4     |
 
 # Working on Issues
-
+When working on an issue you need to:
+* Assign yourself to the issue
+* Ensure labels are correct
+* Ensure priority level is correct
 
 # Closing Issues
+## When to close an issue
+Close an issue and guide author to correct place; if:
+* The issue is a feature requests, feedback, or general discussions
+* The issue is a disclosure of a security vulnerability
+
+Close an issue labeled feat, enhancement, refactor or chore; if:
+* The task has been completed and associated PR has been merged
+* The task will no longer be completed and deemed unnecessary
+* The task is a duplicate of an existing issue
+
+Close an issue labeled bug; if:
+* The bug has been fixed and associated PR has been merged
+* The bug will not be fixed
+* The investigation is complete and bug is deemed not repeatable
 
 # Issue Triage Rota
-|Week Commencing|Week Ending|Developer 1| Developer 2|
+|Week Commencing|Week Ending|Developer|Lead|
 |---|---|---|---|
-|27/09/2021|03/10/2021|Charlie|Matt|
-|04/10/2021|10/10/2021|Nicole||
-|11/10/2021|17/10/2021|||
-|18/10/2021|24/10/2021|||
+|27/09/2021|03/10/2021|Matt|Charlie|
+|04/10/2021|10/10/2021|Nicole|Umair|
+|11/10/2021|17/10/2021|Amadeo|Charlie|
+|18/10/2021|24/10/2021|Begoña|Umair|
