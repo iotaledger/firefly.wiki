@@ -117,13 +117,19 @@ snap connect firefly-wallet:password-manager-service
 
 ### Backend
 
-Sometimes you'll need the latest changes or a specific commit from [`iota.rs`](https://github.com/iotaledger/iota.rs) or [`wallet.rs`](https://github.com/iotaledger/wallet.rs) be sure to run `cargo update` in the appropriate directories __before__ running `yarn` again:
+Firefly uses [wallet.rs](https://github.com/iotaledger/wallet.rs) in the backend to handle functionality around value-based transfers.
+See its [REAMDE](https://github.com/iotaledger/wallet.rs#dependencies) for the required dependencies.
+
+Sometimes you'll need the latest changes or a specific commit from [`wallet.rs`](https://github.com/iotaledger/wallet.rs). For that you need to update the rev for iota-wallet in `packages/backend/Cargo.toml`. After that be sure to run `cargo update` in __both__ directories __before__ running `yarn` again:
 ```bash
 # in packages/backend
 cargo update
 
 # in packages/backend/bindings/node/native
 cargo update
+
+# in packages/backend/bindings/node
+yarn
 ```
 
 If for some reason things still are not working for you and you haven't already, try removing `cargo` cache:
@@ -134,6 +140,10 @@ cargo install cargo-cache
 # remove the build cache from cargo
 cargo cache -a
 ```
+
+#### Expose a new function from wallet.rs
+
+wallet.rs has an actor interface, which makes it easy to call functions via messages. To expose a new function one needs to add it to the `MessageType` and `ResponseType` enums in `wallet.rs/src/actor/message.rs` and to the `handle` method inside of `impl WalletMessageHandler {` in `wallet.rs/src/actor/mod.rs`. An example can be seen in this [commit](https://github.com/iotaledger/wallet.rs/commit/6de213583b2811cc4379a7698bc0812201228bd1#).
 
 ### Desktop
 
