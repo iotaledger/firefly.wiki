@@ -1,4 +1,4 @@
-Learn how we are using Issues in Firefly to manage our work and tasks. Any body is free to create an issue, but we ask everyone to follow this guide; keeping the project organised and maintainable.
+Learn how we are using Issues in Firefly to manage our work and tasks. Anybody is free to create an issue, but we ask everyone to follow this guide; keeping the project organised and maintainable.
 
 At the bottom you will find a rota of official IF developers assigned to monitoring and triaging new issues for a given week. Feel free to reach out to the developers directly on discord to discuss your issue.
 
