@@ -9,6 +9,7 @@ An issue should represent a discrete piece work that that requires effort to clo
 We are currently using issues to manage:
 * features on our backlog being or to be developed
 * enhancements on our backlog being or to be developed
+* refactors to existing code
 * chores that need completing
 * bugs that need investigating and fixing
 
@@ -27,9 +28,25 @@ Please **don't** open an issue for **security vulnerabilities**, instead visit o
 First visit our [open issues](https://github.com/iotaledger/firefly/issues?q=is%3Aopen+is%3Aissue) and search to make sure the issues doesn't already exist.
 If you find that the issue already exists, feel free to leave a comment and add to the discussion.
 
-If the issue does not exist, then create a [new issue](https://github.com/iotaledger/firefly/issues/new/choose) selecting the appropriate template.
+If the issue does not exist, then create a [new issue](https://github.com/iotaledger/firefly/issues/new/choose) selecting the respective template, and assign the appropriate labels.
 
 **We ask that all issues are written in _English_.**
+
+## Issue Labels
+Please insure all issues have one of the below labels:
+* `feat`: introduces a new feature
+* `enhancement`: enhancement of an existing feature
+* `refactor`: improvements made to existing code
+* `chore`: modifies documentation, cleaning dependencies, or other housekeeping-like tasks
+* `bug`: failure that needs investigating or fixing
+
+Additional labels can be added where deemed appropriate.
+
+## Issue Priority
+`TODO: Define issue priorities`
+
+# Working on Issues
+
 
 # Closing Issues
 
