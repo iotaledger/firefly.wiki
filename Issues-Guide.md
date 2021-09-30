@@ -33,7 +33,7 @@ If the issue does not exist, then create a [new issue](https://github.com/iotale
 **We ask that all issues are written in _English_.**
 
 ## Issue Priority
-We can use the below priority levels to categories issues:
+We can use the below priority levels to categorize issues:
 * Priority 1: A complete application down situation or single critical system down with potentially high financial impact.
 * Priority 2: A major component of the user's ability to operate the application is affected. Some aspects of the application can continue but it's a major problem.
 * Priority 3: The core functionality is unaffected but the issue is affecting efficient operation by one or more people.
