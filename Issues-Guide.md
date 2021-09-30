@@ -32,30 +32,37 @@ If the issue does not exist, then create a [new issue](https://github.com/iotale
 
 **We ask that all issues are written in _English_.**
 
+## Issue Priority
+We can use the below priority levels to categories issues:
+* Priority 1: A complete application down situation or single critical system down with potentially high financial impact.
+* Priority 2: A major component of the user's ability to operate the application is affected. Some aspects of the application can continue but it's a major problem.
+* Priority 3: The core functionality is unaffected but the issue is affecting efficient operation by one or more people.
+* Priority 4: The issue is an inconvenience or annoying but there are clear workarounds or alternates.
+* Priority 5: The issue is a background or planned task and will be addressed when time permits or on the planned date.
+
+Use the below matrix to help you determine the priority level of an issue:
+|               | High Urgency  | Medium Urgency | Low Urgency |
+|:-------------:|:-------------:|:--------------:|:-----------:|
+|  **High Impact**  |       Priority 1      |       Priority 1       |      Priority 2     |
+| **Medium Impact** |       Priority 2      |       Priority 3       |      Priority 3     |
+|   **Low Impact**  |       Priority 3      |       Priority 4       |      Priority 4     |
+
 ## Issue Labels
-Please ensure all issues have one of the below labels:
+Please ensure all issues have a _**type**_ and _**priority**_ label, additional labels can be added where deemed appropriate.
+
+### Type Labels
 * `feat`: introduces a new feature
 * `enhancement`: enhancement of an existing feature
 * `refactor`: improvements made to existing code
 * `chore`: modifies documentation, cleaning dependencies, or other housekeeping-like tasks
 * `bug`: failure that needs investigating or fixing
 
-Additional labels can be added where deemed appropriate.
-
-## Issue Priority
-Please ensure all issues have one of the below priority levels:
-* `p1`: A complete application down situation or single critical system down with potentially high financial impact.
-* `p2`: A major component of the user's ability to operate the application is affected. Some aspects of the application can continue but it's a major problem.
-* `p3`: The core functionality is unaffected but the issue is affecting efficient operation by one or more people.
-* `p4`: The issue is an inconvenience or annoying but there are clear workarounds or alternates.
-* `p5`: The issue is a background or planned task and will be addressed when time permits or on the planned date.
-
-Use the below matrix to help you determine the priority level of an issue:
-|               | High Urgency  | Medium Urgency | Low Urgency |
-|:-------------:|:-------------:|:--------------:|:-----------:|
-|  **High Impact**  |       P1      |       P1       |      P2     |
-| **Medium Impact** |       P2      |       P3       |      P3     |
-|   **Low Impact**  |       P3      |       P4       |      P4     |
+### Priority Labels
+* `p1`: Priority 1
+* `p2`: Priority 2
+* `p3`: Priority 3
+* `p4`: Priority 4
+* `p5`: Priority 5
 
 # Working on Issues
 When working on an issue you need to:
