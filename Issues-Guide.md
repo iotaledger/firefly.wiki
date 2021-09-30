@@ -51,11 +51,11 @@ Use the below matrix to help you determine the priority level of an issue:
 Please ensure all issues have a _**type**_ and _**priority**_ label, additional labels can be added where deemed appropriate.
 
 ### Type Labels
-* `feat`: introduces a new feature
-* `enhancement`: enhancement of an existing feature
-* `refactor`: improvements made to existing code
-* `chore`: modifies documentation, cleaning dependencies, or other housekeeping-like tasks
-* `bug`: failure that needs investigating or fixing
+* `feat`: Introduces a new feature
+* `enhancement`: Enhancement of an existing feature
+* `refactor`: Improvements made to existing code
+* `chore`: Modifies documentation, cleaning dependencies, or other housekeeping-like tasks
+* `bug`: Failure that needs investigating or fixing
 
 ### Priority Labels
 * `p1`: Priority 1
@@ -63,6 +63,12 @@ Please ensure all issues have a _**type**_ and _**priority**_ label, additional 
 * `p3`: Priority 3
 * `p4`: Priority 4
 * `p5`: Priority 5
+
+### Status Labels
+* `duplicate`: This issue already exists
+* `wontfix`: This issue will not be worked on
+* `do not merge` Do not merge this issue into any working branch
+* `help needed`: Help from community is desired for this issue
 
 # Working on Issues
 When working on an issue you need to:
