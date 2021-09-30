@@ -1,6 +1,6 @@
-Learn how we are using Pull Requests (PRs) to manage the completion of tasks and merge the working branches into the develop and master branches in a secure way.
+We use [Github Flow](https://guides.github.com/introduction/flow/index.html), so all code changes happen through pull requests. Learn how we are using Pull Requests (PRs) to manage the completion of tasks and merge the working branches into the develop and master branches in a secure way.
 
-Be sure to check out our [Developer Guide](https://github.com/iotaledger/firefly/wiki/Developer-Guide) to learn more about the branching strategy we are using to manage our repo.
+Be sure to check out our [Developer Guide](https://github.com/iotaledger/firefly/wiki/Developer-Guide) to learn more about getting started building on top of firefly.
 
 # Creating Pull Requests
 ## When to create a Pull Request
@@ -27,7 +27,32 @@ Please ensure all PRs have a _**type**_ label, additional labels can be added wh
 * `do not merge`: Do not merge into any working branches
 
 # Reviewing Pull Requests
-`TODO: Reviewing pull requests process`
+## Requesting a Review
+Before requesting a review please make sure:
+1. You have completed the task defined in the issue.
+1. If you've added code that should be tested, add tests.
+2. Ensure the test suite passes.
+3. Make sure your code lints.
+4. A pull request should have exactly one concern (i.e. one feature or one bug). 
+5. All code should follow the [coding guide](https://github.com/iotaledger/firefly/wiki/Coding-Guide).  
+
+Once your PR fulfils the above criteria, you are free to request a review from one of the maintainers. 
+
+## Completing a Review
+There are no limitations on who can review a PR, the more eyes on the code the better. All maintainers, Firefly developers and contributors are encouraged to review as many PRs as possible, as well as community members.
+
+At a minimum, it is advised to do the following during a review:
+* Read the lined issues and PR description to get context for the review
+* Pull the branch to your local machine and build the application
+* Manually test the application, focussing on any new features or fixes that have been added
+* Review the code that has been added or changed
+* Add feedback in the form of comments, utilising the GitHub review process where possible
+
+You may also want to:
+* Speak to the author, and walk through the code together
+* Run tests and linting checks locally (although these are done in GitHub anyway)
+* Suggest changes to be made by the author
+* Commit your own small changes if you have the time
 
 # Merging Pull Requests
 `TODO: Merging pull requests process`
