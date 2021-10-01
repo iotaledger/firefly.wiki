@@ -107,7 +107,3 @@ After checking the above list, please issue your pull request. If all [status ch
 Please be sure to tag any relevant issues or discussions in the PR description as this will help keep the repository clean 🧹 
 
 ___NOTE___: _Reviewers may ask you to complete additional work, tests, or other changes before your pull request can be approved and merged._
-
-# Code of Conduct 📝 
-
-This project and everyone participating in it is governed by the [IOTA Code of Conduct](https://github.com/iotaledger/firefly/blob/master/.github/CODE_OF_CONDUCT.md).
