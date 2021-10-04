@@ -55,4 +55,31 @@ You may also want to:
 * Commit your own small changes if you have the time
 
 # Merging Pull Requests
-`TODO: Merging pull requests process`
+## Merge Conditions
+Conditions for Pull Requests to be merged are dependent on the target branch
+
+### Develop Branch
+Before a PR can be merged into the develop branch, it must satisfy the following conditions:
+* At least one approval review
+* Zero unresolved comments
+* No merge conflicts with the target branch
+* Status checks:
+  * Format and linting tests pass on Rust and JS/TS files
+  * Unit tests pass
+  * If introducing a dependency then Snyk tests pass
+
+### Main Branch
+Before a PR can be merged into the develop branch, it must satisfy the following conditions:
+* At least one approval review
+* Zero unresolved comments
+* No merge conflicts with the target branch
+* Status checks:
+  * Format and linting tests pass on Rust and JS/TS files
+  * Unit tests pass
+  * Snyk tests pass
+
+## Merge Method
+To merge our PRs we are using the `Squash and merge` option in GitHub. 
+> When you select the Squash and merge option on a pull request on GitHub, the pull request's commits are squashed into a single commit. Instead of seeing all of a contributor's individual commits from a topic branch, the commits are combined into one commit and merged into the default branch. Pull requests with squashed commits are merged using the fast-forward option.
+> 
+> To squash and merge pull requests, you must have write permissions in the repository, and the repository must allow squash merging.
