@@ -1,4 +1,4 @@
-We use [Github Flow](https://guides.github.com/introduction/flow/index.html), so all code changes happen through pull requests. Learn how we are using Pull Requests (PRs) to manage the completion of tasks and merge the working branches into the develop and master branches in a secure way.
+We use [Github Flow](https://guides.github.com/introduction/flow/index.html), so all code changes happen through a "pull request" (PR). Learn how we are using PRs to manage the completion of tasks and merge the working branches into the develop and master branches in a secure way.
 
 Be sure to check out our [Developer Guide](https://github.com/iotaledger/firefly/wiki/Developer-Guide) to learn more about getting started building on top of firefly.
 
@@ -33,7 +33,7 @@ Before requesting a review please make sure:
 1. If you've added code that should be tested, add tests.
 2. Ensure the test suite passes.
 3. Make sure your code lints.
-4. A pull request should have exactly one concern (i.e. one feature or one bug). 
+4. A PR should have exactly one concern (i.e. one feature or one bug). 
 5. All code should follow the [coding guide](https://github.com/iotaledger/firefly/wiki/Coding-Guide).  
 
 Once your PR fulfils the above criteria, you are free to request a review from one of the maintainers. 
@@ -44,7 +44,7 @@ There are no limitations on who can review a PR, the more eyes on the code the b
 At a minimum, it is advised to do the following during a review:
 * Read the lined issues and PR description to get context for the review
 * Pull the branch to your local machine and build the application
-* Manually test the application, focussing on any new features or fixes that have been added
+* Manually test the application, focusing on any new features or fixes that have been added
 * Review the code that has been added or changed
 * Add feedback in the form of comments, utilising the GitHub review process where possible
 
@@ -56,7 +56,7 @@ You may also want to:
 
 # Merging Pull Requests
 ## Merge Conditions
-Conditions for Pull Requests to be merged are dependent on the target branch
+Conditions for PRs to be merged are dependent on the target branch.
 
 ### Develop Branch
 Before a PR can be merged into the develop branch, it must satisfy the following conditions:
@@ -66,7 +66,9 @@ Before a PR can be merged into the develop branch, it must satisfy the following
 * Status checks:
   * Format and linting tests pass on Rust and JS/TS files
   * Unit tests pass
-  * If introducing a dependency then Snyk tests pass
+  * If introducing a dependency then Snyk tests pass*
+
+\* If your PR is based off of a forked repository, there is no way to test the Snyk continuous integration workflow as it needs an API key. Once your PR has been approved, you must create an intermediary branch _on the main repository_ titled `snyk/your-branch-here` so that the checks can be performed. Once _that_ passes, then your branch may finally be merged into `develop`.
 
 ### Main Branch
 Before a PR can be merged into the develop branch, it must satisfy the following conditions:
