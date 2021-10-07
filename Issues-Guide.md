@@ -48,26 +48,63 @@ Use the below matrix to help you determine the priority level of an issue:
 |   **Low Impact**  |       Priority 3      |       Priority 4       |      Priority 4     |
 
 ## Issue Labels
-Please ensure all issues have a _**type**_ and _**priority**_ label, additional labels can be added where deemed appropriate.
+Please ensure all issues have a _**type**_ label, additional labels can be added where deemed appropriate.
 
 ### Type Labels
-* `feat`: Introduces a new feature
-* `enhancement`: Enhancement of an existing feature
-* `refactor`: Improvements made to existing code
-* `chore`: Modifies documentation, cleaning dependencies, or other housekeeping-like tasks
-* `bug`: Failure that needs investigating or fixing
+Type labels describe the type of work in the issue or PR:
+* `type:bug`: Something isn't working as intended and needs investigating or fixing
+* `type:chore`: Housekeeping-like tasks such as modifying dependencies
+* `type:documentation`: Add or update documentation
+* `type:enhancement`: Enhancement of an existing feature
+* `type:feature`: Adding a new feature or functionality
+* `type:fix`: Fix for a bug
+* `type:hotfix`: Hotfix for a bug
+* `type:refactor`: Refactoring existing code
+* `type:tests`: Add or modify tests
 
 ### Priority Labels
-* `p1`: Priority 1
-* `p2`: Priority 2
-* `p3`: Priority 3
-* `p4`: Priority 4
-* `p5`: Priority 5
+Priority labels describe the immediacy of attention required for issues and PRs:
+* `priority:1`: Priority level 1
+* `priority:2`: Priority level 2
+* `priority:3`: Priority level 3
+* `priority:4`: Priority level 4
+* `priority:5`: Priority level 5
 
 ### Status Labels
-* `duplicate`: This issue already exists
-* `wontfix`: This issue will not be worked on
-* `help needed`: Help from community is desired for this issue
+Status labels help to describe the decision state of the issue or pull request:
+* `status:approved`: This issue or pull request has been approved
+* `status:blocked`: The issue or pull request is blocked
+* `status:donotmerge`: Do not merge this pull request
+* `status:duplicate`: This issue or pull request already exists
+* `status:inactive`: The issue or pull request is inactive or stale
+* `status:invalid`: The issue or pull request is not valid
+* `status:wontfix`: This issue will not be worked on
+
+### Scope Labels
+We can label the scope of the issue or PR:
+* `scope:backend`: Affects backend package
+* `scope:ci`: Affects CI tasks
+* `scope:dependencies`: Affects dependencies
+* `scope:desktop`: Affects desktop package
+* `scope:ledger`: Affects ledger
+* `scope:mobile`: Affects mobile package
+* `scope:security`: Affects security
+* `scope:shared`: Affects shared package
+* `scope:ux`: Affects UX
+
+### Platform Labels
+Labels for each of the platforms we support can be used to add further context:
+* `platform:android`: Affects Android platform
+* `platform:ios`: Affects iOS platform
+* `platform:linux`: Affects Linux platform
+* `platform:mac`: Affects MacOS platform
+* `platform:windows`: Affects windows platform
+
+## Auxiliary Labels
+Labels that don't belong in a category:
+* `good first issue`: Good for newcomers
+* `help wanted`: Help is wanted from the community for this
+* `support request`: Support request from user
 
 # Working on Issues
 When working on an issue you need to:
