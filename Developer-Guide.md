@@ -56,7 +56,7 @@ _NOTE: `llvm` can also be downloaded and installed with [snapshot builds](https:
 
 - Install and configure dependencies for Windows:
 ```bash
-choco install python visualstudio2019-workload-vstools -y
+choco install python visualstudio2019-workload-vctools -y
 npm config set msvs_version 2019
 ```
 
