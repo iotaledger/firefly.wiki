@@ -28,7 +28,6 @@ An example might be: `feat: Add conversion function for IOTA to fiat currency`
 The granularity of the commits are ultimately up to you, however we prefer keeping the number of commits lower if possible. The commits are squashed in the end as a change-log / summary of the PR, so do not worry too much.
 
 # Setup 📦 
-
 The following __must__ be installed on all platforms:
 
 - [Node.js](https://nodejs.org/en/) 12+ (NOTE: There may be issues with Node.js 15 on Windows)
@@ -36,11 +35,9 @@ The following __must__ be installed on all platforms:
 - [Rust](https://www.rust-lang.org/tools/install)
 
 ## MacOS
-
 - Xcode Command Line Tools
 
 ## Windows
-
 It is highly recommended to use [Chocolatey](https://chocolatey.org/) as a package manager for Windows.
 There are a few dependencies that Chocolatey handles smoothly, which otherwise are often troublesome
 to install and configure. Read installation steps [here](https://chocolatey.org/install).
@@ -79,7 +76,6 @@ export LIBCLANG_PATH="C:\Program Files\LLVM\bin"
 ```
 
 ## Linux
-
 - [Snapcraft](https://snapcraft.io/) (`sudo snap install snapcraft --classic`)
 - [Multipass](https://multipass.run/) (`sudo snap install multipass`) or [LXD](https://linuxcontainers.org/lxd/introduction/) (`snap install lxd`) are necessary for Snap compilation (to bypass this requirement and build on the host, set `SNAP_DESTRUCTIVE_MODE="true"`)
 - `clang` (on some older distros, you may need to [add LLVM APT repos](https://apt.llvm.org/))
@@ -90,7 +86,6 @@ export LIBCLANG_PATH="C:\Program Files\LLVM\bin"
 - `gnome-keyring`, `keepassxc`, or another secrets manager that implements the [freedesktop.org Secrets API](https://www.freedesktop.org/wiki/Specifications/secret-storage-spec/)
 
 # Build 🛠️
-
 Install yarn dependencies:
 ```bash
 # in the root directory
@@ -107,14 +102,12 @@ yarn build
 ```
 
 ## Development
-
 ```bash
 # in packages/desktop
 yarn start
 ```
 
 ## Production 
-
 Change `<platform>` as necessary (`win`, `mac`, and `linux`):
 ```bash
 # in packages/desktop
@@ -128,7 +121,6 @@ export MACOS_SKIP_NOTARIZATION=true && yarn compile:mac
 ```
 
 ## Firefly Snap
-
 To run the Firefly snap properly on Linux, you may need to run the following commands:
 ```bash
 # install the snap when built locally
@@ -138,10 +130,19 @@ snap install --dangerous path/to/firefly-desktop-0.0.1.snap
 snap connect firefly-wallet:password-manager-service
 ```
 
+# Tips and Tricks 💡
+## Adding a Svelte page
+There are a few steps besides just creating the component file before it can work in Firefly:
+- Add an `export` statement to the barrel import/export file in the directory of your new component
+- Add the correct route value to the appropriate `enum` in `packages/shared/lib/typings/routes.ts`
+- Add the correct HTML (`Route` nested with `<Page>` element) in `packages/desktop/App.svelte`
+- Change logic as needed in `routerNext` in `packages/shared/lib/router.ts` 
+
+## Exposing an API endpoint
+`wallet.rs` has an actor interface, which makes it easy to call functions via messages. To expose a new function one needs to add it to the `MessageType` and `ResponseType` enums in `wallet.rs/src/actor/message.rs` and to the `handle` method inside of `impl WalletMessageHandler {` in `wallet.rs/src/actor/mod.rs`. An example can be seen in this [commit](https://github.com/iotaledger/wallet.rs/commit/6de213583b2811cc4379a7698bc0812201228bd1#).
+
 # Troubleshoot 🦺 
-
 ## Backend
-
 Firefly uses [wallet.rs](https://github.com/iotaledger/wallet.rs) in the backend to handle functionality around value-based transfers.
 See its [REAMDE](https://github.com/iotaledger/wallet.rs#dependencies) for the required dependencies.
 
@@ -166,12 +167,7 @@ cargo install cargo-cache
 cargo cache -a
 ```
 
-### Expose a new function from wallet.rs
-
-wallet.rs has an actor interface, which makes it easy to call functions via messages. To expose a new function one needs to add it to the `MessageType` and `ResponseType` enums in `wallet.rs/src/actor/message.rs` and to the `handle` method inside of `impl WalletMessageHandler {` in `wallet.rs/src/actor/mod.rs`. An example can be seen in this [commit](https://github.com/iotaledger/wallet.rs/commit/6de213583b2811cc4379a7698bc0812201228bd1#).
-
 ## Desktop
-
 There may be times when Firefly just won't seem to compile correctly or you're getting an uncommon error while using it.
 Usually updating the yarn dependencies does the trick:
 ```bash
