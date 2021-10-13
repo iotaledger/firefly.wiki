@@ -131,14 +131,14 @@ snap connect firefly-wallet:password-manager-service
 ```
 
 # Tips and Tricks 💡
-## Adding a Svelte page
+## Adding a Svelte Page
 There are a few steps besides just creating the component file before it can work in Firefly:
 - Add an `export` statement to the barrel import/export file in the directory of your new component
 - Add the correct route value to the appropriate `enum` in `packages/shared/lib/typings/routes.ts`
 - Add the correct HTML (`Route` nested with `<Page>` element) in `packages/desktop/App.svelte`
 - Change logic as needed in `routerNext` in `packages/shared/lib/router.ts` 
 
-## Exposing an API endpoint
+## Exposing an API Endpoint / Library Function
 `wallet.rs` has an actor interface, which makes it easy to call functions via messages. To expose a new function one needs to add it to the `MessageType` and `ResponseType` enums in `wallet.rs/src/actor/message.rs` and to the `handle` method inside of `impl WalletMessageHandler {` in `wallet.rs/src/actor/mod.rs`. An example can be seen in this [commit](https://github.com/iotaledger/wallet.rs/commit/6de213583b2811cc4379a7698bc0812201228bd1#).
 
 # Troubleshoot 🦺 
