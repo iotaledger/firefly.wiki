@@ -103,7 +103,7 @@ Labels for each of the platforms we support can be used to add further context:
 ## Auxiliary Labels
 Labels that don't belong in a category:
 * `good first issue`: Good for newcomers
-* `help wanted`: Help is wanted from the community for this
+* `help wanted`: Help the team improve Firefly
 * `support request`: Support request from user
 
 # Working on Issues
