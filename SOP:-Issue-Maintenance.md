@@ -15,6 +15,10 @@ All members of the core firefly team are responsible for maintaining issues. If 
 |04/10/2021|10/10/2021|Nicole|Umair|
 |11/10/2021|17/10/2021|Amadeo|Charlie|
 |18/10/2021|24/10/2021|Begoña|Umair|
+|25/10/2021|31/10/2021|Matt|Charlie|
+|01/11/2021|07/11/2021|Nicole|Umair|
+|08/11/2021|14/11/2021|Amadeo|Charlie|
+|15/11/2021|21/11/2021|Begoña|Umair|
 
 ## Processes
 * [Bug Triage Process](#bug-triage-process)
