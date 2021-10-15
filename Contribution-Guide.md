@@ -9,7 +9,7 @@ If you have a general or technical question, please see the following resources 
 
 # Report a bug 🐞
 
-Please refer to the [__Issues Guide__](https://github.com/iotaledger/firefly/wiki/Issues-Guide) to see how to report a bug or file an issue. If you have a problem with using the wallet, please also consider going to #help on the IOTA [Discord](https://discord.iota.org).
+Please refer to the [__Issues Guide__](https://github.com/iotaledger/firefly/wiki/Guide:-Issues) to see how to report a bug or file an issue. If you have a problem with using the wallet, please also consider going to #help on the IOTA [Discord](https://discord.iota.org).
 
 # Discuss a feature 📋
 
@@ -17,4 +17,4 @@ All of the requests for features or enhancements of Firefly are in the repositor
 
 # Make a pull request 🧰 
 
-Please refer to the [__Pull Request Guide__](https://github.com/iotaledger/firefly/wiki/Issues-Guide) to see our practices for creating, opening, reviewing, and merging pull requests.
+Please refer to the [__Pull Request Guide__](https://github.com/iotaledger/firefly/wiki/Guide:-Pull-Request) to see our practices for creating, opening, reviewing, and merging pull requests.
