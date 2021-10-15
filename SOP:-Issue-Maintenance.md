@@ -18,8 +18,11 @@ All members of the core firefly team are responsible for maintaining issues. If 
 
 ## Processes
 * [Bug Triage Process](#bug-triage-process)
-* [Security Vulnerability Process](#security-vulnerability-process)
 * [Support Request Process](#support-request-process)
+
+## External Processes
+* [Security Vulnerability Process](https://github.com/iotaledger/firefly/wiki/SOP:-Security-Vulnerability)
+
 
 # Bug Triage Process
 ## High Level Overview
@@ -30,9 +33,6 @@ All members of the core firefly team are responsible for maintaining issues. If 
 ![Bug Triage Process - Triage Process](https://user-images.githubusercontent.com/89913787/137463787-edf42814-f606-4713-809e-030e941782c1.png)
 ## Prioritise Process
 ![Bug Triage - Prioritise Process](https://user-images.githubusercontent.com/89913787/137464287-5a090de1-6aab-4144-b74d-62f11992b44b.png)
-
-# Security Vulnerability Process
-`TODO: Document security vulnerability process`
 
 # Support Request Process
 `TODO: Define and document security vulnerability process`
