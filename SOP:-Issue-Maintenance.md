@@ -35,4 +35,4 @@ All members of the core firefly team are responsible for maintaining issues. If 
 ![Bug Triage - Prioritise Process](https://user-images.githubusercontent.com/89913787/137464287-5a090de1-6aab-4144-b74d-62f11992b44b.png)
 
 # Support Request Process
-`TODO: Define and document security vulnerability process`
+`TODO: Define and document support request process`
