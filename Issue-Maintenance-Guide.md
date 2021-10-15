@@ -6,7 +6,7 @@ This document details the standard operating procedure (SOP) for maintaining iss
 This standard operating procedure is only applicable to maintainers of this repository responsible for the issues backlog; and the issues backlog is that which is found on GitHub only.
 
 ## Responsibilities
-All members of the core firefly team are responsible for maintaining issues. If an issue is assigned to you, then it is your responsibility. For those issues without an assignee, we aim to follow a rota to ensure that someone is always responsible for new issues created. You will find an up to date rota below.
+All members of the core firefly team are responsible for maintaining issues. If an issue is assigned to you, then it is your responsibility. For those issues without an assignee, we aim to follow a rota to ensure that someone is always responsible for new issues created. You will find an up to date rota below. 
 
 ### Issue maintenance rota
 |Week Commencing|Week Ending|Developer|Lead|
@@ -18,6 +18,8 @@ All members of the core firefly team are responsible for maintaining issues. If 
 
 ## Processes
 * [Bug Triage Process](#bug-triage-process)
+* [Security Vulnerability Process](#security-vulnerability-process)
+* [Support Request Process](#support-request-process)
 
 # Bug Triage Process
 ## High Level Overview
@@ -28,3 +30,9 @@ All members of the core firefly team are responsible for maintaining issues. If 
 ![Bug Triage Process - Triage Process](https://user-images.githubusercontent.com/89913787/137463787-edf42814-f606-4713-809e-030e941782c1.png)
 ## Prioritise Process
 ![Bug Triage - Prioritise Process](https://user-images.githubusercontent.com/89913787/137464287-5a090de1-6aab-4144-b74d-62f11992b44b.png)
+
+# Security Vulnerability Process
+`TODO: Document security vulnerability process`
+
+# Support Request Process
+`TODO: Define and document security vulnerability process`
