@@ -1,6 +1,6 @@
 Learn how we are using Issues in Firefly to manage our work and tasks. Anybody is free to create an issue, but we ask everyone to follow this guide; keeping the project organised and maintainable.
 
-At the bottom you will find a rota of official IF developers assigned to monitoring and triaging new issues for a given week. Feel free to reach out to the developers directly on discord to discuss your issue.
+You will find a rota of official IF developers assigned to monitoring and triaging new issues for a given week here: [Issues Triage Guide](https://github.com/iotaledger/firefly/wiki/Issue-Triage-Guide). Feel free to reach out to the developers directly on discord to discuss your issue.
 
 # Opening Issues
 ## When to open an issue
@@ -127,11 +127,3 @@ Close an issue labeled bug; if:
 * The bug has been fixed and associated PR has been merged
 * The bug will not be fixed
 * The investigation is complete and bug is deemed not repeatable
-
-# Issue Triage Rota
-|Week Commencing|Week Ending|Developer|Lead|
-|---|---|---|---|
-|27/09/2021|03/10/2021|Matt|Charlie|
-|04/10/2021|10/10/2021|Nicole|Umair|
-|11/10/2021|17/10/2021|Amadeo|Charlie|
-|18/10/2021|24/10/2021|Begoña|Umair|
