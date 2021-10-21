@@ -1,1 +1,3 @@
 TODO: Write wiki page with short hints, tips, code snippets, i.e. anything about how to do various things within the code base. Things like knowing what `locale` is and when to use `localize` instead, or how to properly expose an API endpoint in all of the right places, etc. Anything that would be helpful in onboarding new engineers will be incredibly beneficial.
+
+This is not intended to really have technical explanations of architecture per se; relevant things that do not need their own dedicate wiki pages should go here.
