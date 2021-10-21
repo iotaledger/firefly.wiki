@@ -1,0 +1,1 @@
+TODO: Write wiki page with short hints, tips, code snippets, i.e. anything about how to do various things within the code base. Things like knowing what `locale` is and when to use `localize` instead, or how to properly expose an API endpoint in all of the right places, etc. Anything that would be helpful in onboarding new engineers will be incredibly beneficial.
