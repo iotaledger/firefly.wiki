@@ -167,6 +167,19 @@ cargo install cargo-cache
 cargo cache -a
 ```
 
+### Debug
+To debug what's going on in the backend you can add
+```JS
+Wallet.initLogger({
+    color_enabled: true,
+    outputs: [{
+        name: 'wallet.log',
+        level_filter: 'debug'
+    }]
+})
+```
+in `desktop/electron/preload.js` after `const Wallet = binding`. Debug logs will then be added to the `wallet.log` file.
+
 ## Desktop
 There may be times when Firefly just won't seem to compile correctly or you're getting an uncommon error while using it.
 Usually updating the yarn dependencies does the trick:
