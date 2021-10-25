@@ -1,5 +1,5 @@
 # Standard Operating Procedure
-`TODO: Define and document release Process`
+`TODO: Define and document release management process`
 
 ## Purpose
 
