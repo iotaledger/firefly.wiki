@@ -11,14 +11,13 @@ All members of the core firefly team are responsible for maintaining issues. If 
 ### Issue maintenance rota
 |Week Commencing|Week Ending|Developer|Lead|
 |---|---|---|---|
-|27/09/2021|03/10/2021|Matt|Charlie|
-|04/10/2021|10/10/2021|Nicole|Umair|
-|11/10/2021|17/10/2021|Amadeo|Charlie|
-|18/10/2021|24/10/2021|Begoña|Umair|
-|25/10/2021|31/10/2021|Matt|Charlie|
 |01/11/2021|07/11/2021|Nicole|Umair|
-|08/11/2021|14/11/2021|Amadeo|Charlie|
-|15/11/2021|21/11/2021|Begoña|Umair|
+|08/11/2021|14/11/2021|None|None|
+|15/11/2021|21/11/2021|Amadeo|Charlie|
+|22/11/2021|28/11/2021|Begoña|Umair|
+|29/11/2021|05/12/2021|Matt|Charlie|
+|06/12/2021|12/12/2021|Nicole|Umair|
+|13/12/2021|19/12/2021|Amadeo|Charlie|
 
 ## Processes
 * [Bug Triage Process](#bug-triage-process)
