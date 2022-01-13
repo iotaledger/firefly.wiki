@@ -4,7 +4,7 @@ Here you will find all the relevant terms for navigating around the application 
 
 # BIPs 🖇️ 
 
-Similar to an IOTA RFC ("Request for Comments"), a BIP ("Bitcoin Improvement Proposal") is a proposed plan for improving or adding functionality to a specific part of the protocol. They are important because they define and iterate on mechanisms, rules, and standards for a compatible DLT's (distributed ledger technology) implementation.
+Similar to a TIP ("Tangle Improvement Proposal"), a BIP ("Bitcoin Improvement Proposal") is a proposed plan for improving or adding functionality to a specific part of the protocol. They are important because they define and iterate on mechanisms, rules, and standards for a compatible DLT's (distributed ledger technology) implementation.
 
 ## BIP32 - Hierarchical deterministic (HD) wallet
 
