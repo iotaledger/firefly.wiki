@@ -182,8 +182,9 @@ Wallet.initLogger({
 in `desktop/electron/preload.js` after `const Wallet = binding`. Debug logs will then be added to the `wallet.log` file.
 
 ## Desktop
-There may be times when Firefly just won't seem to compile correctly or you're getting an uncommon error while using it.
-Usually updating the yarn dependencies does the trick:
+
+There may be times when Firefly just won't seem to compile correctly or you're getting an uncommon error while using it. If you get a blank electron application, reloading the electron application (ctrl + r) might solve your issue. Another approach is updating the yarn dependencies:
+
 ```bash
 # in root dir
 yarn
