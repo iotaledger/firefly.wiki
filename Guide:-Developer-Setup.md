@@ -121,6 +121,20 @@ MacOS users __must__ set an environment variable in order to skip notarization:
 export MACOS_SKIP_NOTARIZATION=true && yarn compile:mac
 ```
 
+If Sentry bug reporting needs to be enabled on a local production build, you must modify the `packages/desktop/packages.json` file:
+```
+{
+    ...
+    "scripts": {
+        ...
+        "build:prod": "cross-env NODE_ENV=production SENTRY=true webpack",
+                                                     ^^^ add this environment variable declaration
+        ...
+    },
+    ....
+}
+```
+
 ## Firefly Snap
 To run the Firefly snap properly on Linux, you may need to run the following commands:
 ```bash
