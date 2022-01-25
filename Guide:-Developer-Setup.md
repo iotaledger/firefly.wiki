@@ -121,15 +121,14 @@ MacOS users __must__ set an environment variable in order to skip notarization:
 export MACOS_SKIP_NOTARIZATION=true && yarn compile:mac
 ```
 
-If Sentry bug reporting needs to be enabled on a local production build, you must modify the `packages/desktop/packages.json` file:
+If Sentry bug reporting needs to be enabled for a local production build, you must modify the `packages.json` file within `packages/desktop/`:
 ```
 {
     ...
     "scripts": {
         ...
         "build:prod": "cross-env NODE_ENV=production SENTRY=true webpack",
-                                                     ^^^ add this environment variable declaration
-        ...
+        ...                                          ^^^ add this environment variable declaration
     },
     ....
 }
