@@ -5,6 +5,7 @@ TODO: Add sections detailing the following items (we should likely categorize th
 - Adding a new setting
 - Using `localize` and ICU message formatting (super useful resource [here](https://lokalise.com/blog/complete-guide-to-icu-message-format/))
 - Exposing a new wallet.rs endpoint (subject to change with upcoming `shared/lib` refactor)
+- Initializing backend logger
 - Common errors and their fixes (e.g. re-running `yarn`)
 - Properly refreshing the dev console
 - Enabling Sentry bug reporting
