@@ -205,3 +205,7 @@ yarn
 # in packages/backend/bindings/node
 yarn
 ```
+
+### JavaScript heap out of memory
+
+When developing on Firefly, it is possible that your heap runs out of memory. This has to do with the heap space nodeJS allocates (on Linux this is 2048MB). Setting the heap space to 4096MB fixes this issue. Add the following line to your `~/.bashrc` file: `export NODE_OPTIONS=--max_old_space_size=4096`.
