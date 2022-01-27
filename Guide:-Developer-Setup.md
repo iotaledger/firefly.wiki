@@ -160,13 +160,13 @@ There are a few steps besides just creating the component file before it can wor
 Firefly uses [wallet.rs](https://github.com/iotaledger/wallet.rs) in the backend to handle functionality around value-based transfers.
 See its [REAMDE](https://github.com/iotaledger/wallet.rs#dependencies) for the required dependencies.
 
-Sometimes you'll need the latest changes or a specific commit from [`wallet.rs`](https://github.com/iotaledger/wallet.rs). For that you need to update the rev for iota-wallet in `packages/backend/Cargo.toml`. After that be sure to run `cargo update` in __both__ directories __before__ running `yarn` again:
+Sometimes you'll need the latest changes or a specific commit from [`wallet.rs`](https://github.com/iotaledger/wallet.rs). For that you need to update the rev for iota-wallet in `packages/backend/Cargo.toml`. After that be sure to run `cargo check` in __both__ directories __before__ running `yarn` again:
 ```bash
 # in packages/backend
-cargo update
+cargo check
 
 # in packages/backend/bindings/node/native
-cargo update
+cargo check
 
 # in packages/backend/bindings/node
 yarn
