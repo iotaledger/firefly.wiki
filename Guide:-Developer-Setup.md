@@ -163,10 +163,10 @@ See its [REAMDE](https://github.com/iotaledger/wallet.rs#dependencies) for the r
 Sometimes you'll need the latest changes or a specific commit from [`wallet.rs`](https://github.com/iotaledger/wallet.rs). For that you need to update the rev for iota-wallet in `packages/backend/Cargo.toml`. After that be sure to run `cargo check` in __both__ directories __before__ running `yarn` again:
 ```bash
 # in packages/backend
-cargo check
+cargo update -p iota-wallet
 
 # in packages/backend/bindings/node/native
-cargo check
+cargo update -p iota-wallet
 
 # in packages/backend/bindings/node
 yarn
