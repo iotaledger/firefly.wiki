@@ -86,7 +86,8 @@ export LIBCLANG_PATH="C:\Program Files\LLVM\bin"
 - `libudev` (Debian/Ubuntu: `libudev-dev`)
 - `gnome-keyring`, `keepassxc`, or another secrets manager that implements the [freedesktop.org Secrets API](https://www.freedesktop.org/wiki/Specifications/secret-storage-spec/)
 
-# Build 🛠️
+# Desktop 🖥️ 
+## Build 🛠️
 Install yarn dependencies:
 ```bash
 # in the root directory
@@ -142,6 +143,25 @@ snap install --dangerous path/to/firefly-desktop-0.0.1.snap
 
 # connect the password-manager-service interface
 snap connect firefly-wallet:password-manager-service
+```
+
+# Mobile 📱 
+## Dev Mode
+
+```bash
+# in packages/mobile
+yarn
+yarn build
+yarn dev
+
+# Capacitor Live Reload setup
+# keep development server running, then in a new terminal:
+cp capacitor-sample.config.ts capacitor.config.ts 
+# modify the url field "XXX.XXX.XXX.XXX" with your local IP
+
+# update project files and open native IDE
+yarn android:update
+yarn ios:update
 ```
 
 # Tips and Tricks 💡
