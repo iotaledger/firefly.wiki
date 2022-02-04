@@ -87,7 +87,7 @@ export LIBCLANG_PATH="C:\Program Files\LLVM\bin"
 - `gnome-keyring`, `keepassxc`, or another secrets manager that implements the [freedesktop.org Secrets API](https://www.freedesktop.org/wiki/Specifications/secret-storage-spec/)
 
 # Desktop 🖥️ 
-## Build 🛠️
+## Build
 Install yarn dependencies:
 ```bash
 # in the root directory
