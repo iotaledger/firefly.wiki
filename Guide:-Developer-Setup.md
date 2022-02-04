@@ -164,5 +164,5 @@ yarn android:update
 yarn ios:update
 ```
 
-# Web Extension :electric_plug: 
+# Web Extension 🔌
 _WIP_
