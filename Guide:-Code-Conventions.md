@@ -1,1 +1,1 @@
-// TODO
+TODO: Move coding conventions from [here](https://hackmd.io/RLoGOMc4S-KcSN8p0qp7Ng) once finalized with the team.
