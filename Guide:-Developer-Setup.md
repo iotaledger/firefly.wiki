@@ -163,3 +163,6 @@ cp capacitor-sample.config.ts capacitor.config.ts
 yarn android:update
 yarn ios:update
 ```
+
+# Web Extension
+_WIP_
