@@ -1,4 +1,4 @@
-This wiki page details the coding conventions that the Firefly team adheres to. It is a continuous work-in-progress.
+:information_source: This wiki page details the coding conventions that the Firefly team adheres to. It is a continuous work-in-progress.
 
 ## ✏️ General
 ### Formatting
@@ -92,9 +92,7 @@ const anArray = [
 ]
 ```
 
-:::warning
-JSON __does NOT__ support trailing commas; __only__ ES5+ code.
-:::
+:warning: JSON __does NOT__ support trailing commas; __only__ ES5+ code.
 
 #### Semicolons
 We are choosing to __NOT__ use semicolons anywhere in the code.
@@ -168,9 +166,7 @@ They are used in the following places:
                       ^                               ^ 
     ```
 
-:::warning
-__Do NOT__ use tabs; use spaces instead.
-:::
+:warning: __Do NOT__ use tabs; use spaces instead.
 
 ### Naming
 Naming is perhaps one of the most important skills for writing clean code. Upon first read, a name __should__ indicate to developers the following things:
@@ -249,9 +245,9 @@ Naming is perhaps one of the most important skills for writing clean code. Upon 
     // good
     const isEnabled = false
     ```
-    :::info
-    This also pertains to any functions that are of `boolean` type; `isStrongholdLocked()` is more self-documenting than `strongholdLocked()`. 
-    :::
+    
+    :information_source: This also pertains to any functions that are of `boolean` type; `isStrongholdLocked()` is more self-documenting than `strongholdLocked()`. 
+
 - All booleans must use _positive_ names
     ```typescript
     // bad
