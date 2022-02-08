@@ -432,33 +432,33 @@ With clean and easy to read import statements you can quickly see the dependenci
 
 __Bad__:
 ``` typescript
-import { Injectable } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
-import { MatSelectChange } from '@angular/material/select';
-import { SessionStorageService } from 'ngx-webstorage';
-
-import { merge, Observable, BehaviorSubject } from 'rxjs';
-import { filter, tap } from 'rxjs/operators';
-import { INumberToTypeDictionary, Utils } from '@shared/classes';
-
-import { ProductUtils } from '@modules/services/products/classes';
-
-import { AdditionalServicesApi } from './additional-services-api';
+import { onMount } from 'svelte'
+import { get } from 'svelte/store'
+import { Button, Spinner, Text } from 'shared/components'
+import { Locale } from 'shared/lib/typings/i18n'
+import { Node, NodeInfo } from 'shared/lib/typings/node'
+import { closePopup } from 'shared/lib/popup'
+import { asyncGetNodeInfo, wallet } from 'shared/lib/wallet'
+import { showAppNotification } from 'shared/lib/notifications'
+import { setClipboard } from 'shared/lib/utils'
+import { cleanNodeAuth } from 'shared/lib/network'
 ```
 
 __Good__:
 ```typescript 
-import { Injectable } from '@angular/core';
-import { HttpClient } from '@angular/common/http';
-import { MatSelectChange } from '@angular/material/select';
-import { SessionStorageService } from 'ngx-webstorage';
+import { onMount } from 'svelte'
+import { get } from 'svelte/store'
 
-import { merge, Observable, BehaviorSubject } from 'rxjs';
-import { filter, tap } from 'rxjs/operators';
+import { Converter } from '@iota/client'
 
-import { INumberToTypeDictionary, Utils } from '@shared/classes';
-import { ProductUtils } from '@modules/services/products/classes';
-import { AdditionalServicesApi } from './additional-services-api';
+import { Button, Spinner, Text } from 'shared/components'
+import { cleanNodeAuth } from 'shared/lib/network'
+import { showAppNotification } from 'shared/lib/notifications'
+import { closePopup } from 'shared/lib/popup'
+import { setClipboard } from 'shared/lib/utils'
+import { asyncGetNodeInfo, wallet } from 'shared/lib/wallet'
+import { Node, NodeInfo } from 'shared/lib/typings/node'
+import { Locale } from 'shared/lib/typings/i18n'
 ```
 
 ### Styling
