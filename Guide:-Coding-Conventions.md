@@ -1,6 +1,6 @@
 This wiki page details the coding conventions that the Firefly team adheres to. It is a continuous work-in-progress.
 
-## :pencil2: General
+## ✏️ General
 ### Formatting
 #### Acronyms
 When a variable name contains an acronym, the first letter __must__ be uppercase and the rest lowercase. This convention creates more readable names particularly in the circumstances where another word follows the acronym.
@@ -416,7 +416,7 @@ import { isStrongholdLocked } from '../../../lib/stronghold/stores'
 import { isStrongholdLocked } from '@common/stronghold/stores'
 ```
 
-## :lower_left_paintbrush: Svelte UI Components
+## 🖌️ Svelte UI Components
 ### Imports
 With clean and easy to read import statements you can quickly see the dependencies of current code. Make sure you apply following good practices for import statements:
 
@@ -490,3 +490,6 @@ __Good__:
  `}
 />
 ```
+
+## 📚 TypeScript Modules
+_WIP_
