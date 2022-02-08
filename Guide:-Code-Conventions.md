@@ -1,453 +1,433 @@
-# WIP: TypeScript/Svelte coding 
+This wiki page details the coding conventions that the Firefly team adheres to. It is a continuous work-in-progress.
 
-Below are the practices the Firefly team adheres to the best of their ability. This document is still work in progress.
+## :pencil2: General
+### Formatting
+#### Acronyms
+When a variable name contains an acronym, the first letter __must__ be uppercase and the rest lowercase. This convention creates more readable names particularly in the circumstances where another word follows the acronym.
 
-## Table of contents
+E.g.
+```typescript 
+// bad
+interface UTXOInput {
+   // ... 
+}
 
-* [Typescript coding style guide](#typescript-coding-style-guide)
-  * [Naming](#naming)
-  * [Naming Conventions](#naming-conventions)
-  * [Naming Booleans](#naming-booleans)
-  * [Brackets](#brackets)
-  * [Spaces](#spaces)
-  * [Semicolons](#semicolons)
-  * [Code Comments](#code-comments)
-  * [Barrels](#barrels)
-* [Svelte coding style guide](#svelte-coding-style-guide)
-  * [Organize imports](#organize-imports)
-  * [Use typescript aliases](#use-typescript-aliases)
-  * [Place nested style and script tags in nested strings](#place-nested-style-and-script-tags-in-nested-strings)
+// good
+interface UtxoInput {
+    // ...
+}
+```
 
-## Typescript coding style guide
+#### Brackets
+We adhere to the [_one true brace style_](https://en.wikipedia.org/wiki/Indentation_style#Variant:_1TBS_(OTBS)) (OTBS) for brackets. Simply, it is referring to a coding style where the opening brace for a code block follows its corresponding statement or declaration __on the same line__.
+
+E.g.
+```typescript
+// bad
+if (get(isStrongholdLocked))
+{
+    // ...
+}
+else
+{
+    // ...
+}
+       
+function getStrongholdStatus()
+{
+    // ...
+}
+
+// good
+if (get(isStrongholdLocked)) {
+                             ^
+} else {
+       ^
+}
+       
+function getStrongholdStatus() {
+                               ^ 
+}
+```
+
+The only circumstances where curly brackets can be omitted are when...
+- __an anonymous callback or lambda function is being defined__, e.g.
+    ```typescript
+    account.messages.filter((message) => !message.unconfirmed)
+                                         ^--          
+    ```
+- __handling a (simple) `case` inside of a `switch` statement__, e.g.
+    ```typescript
+    switch (ledgerDeviceStatus) {
+        case Disconnected:
+            // do something simple
+            break
+        case AppOpen: {
+                      ^
+            // do something complex
+            break
+        }
+        ^
+    }
+    ```
+
+#### Commas
+Unless the file in question is of JSON format, we __should__ use [trailing commas](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Trailing_commas) wherever possible in the code. In short trailing commas follow the last item in a larger array, despite not having a following item. The reason for this is to make code more editable when we need to move, add, or remove data from said array.
+
+E.g.
+```typescript 
+// bad
+const anArray = [
+    "string1",
+    "string2",
+    "string3"
+]
+
+// good
+const anArray = [
+    "string1",
+    "string2",
+    "string3",
+             ^
+]
+```
+
+:::warning
+JSON __does NOT__ support trailing commas; __only__ ES5+ code.
+:::
+
+#### Semicolons
+We are choosing to __NOT__ use semicolons anywhere in the code.
+
+#### Spacing
+Spacings are another consideration to make when writing clean code. 
+
+They are used in the following places:
+- __After a comment__, e.g.
+    ``` typescript
+    //Some useful comment
+    
+    // Some useful comment...
+      ^
+    ```
+- __Before and after parentheses for `if` statements__, e.g.
+    ```typescript 
+    // bad
+    if(get(isStrongholdLocked)){
+        // ...
+    }
+
+    // good
+    if (get(isStrongholdLocked)) {
+      ^                         ^
+    }
+    ```
+- __Before and after parentheses for `for` loops__, e.g.
+    ```typescript 
+    // bad
+    for(int i = 0; i < messages.length; i++){
+        // ...
+    }
+
+    // good
+    for (int i = 0; i < messages.length; i++) {
+       ^                                     ^
+    }
+    ```
+- __Before and after parentheses for `switch` statements__, e.g.
+    ```typescript 
+    // bad
+    switch(ledgerDeviceStatus){
+        // ...
+    }
+          
+    // good
+    switch (ledgerDeviceStatus) {
+          ^                    ^ 
+    }
+    ```
+- __Inside import statements__, e.g.
+    ```typescript 
+    // bad
+    import {isStrongholdLocked,getStrongholdStatus} from '@common/stronghold'
+
+    // good
+    import { isStrongholdLocked, getStrongholdStatus } from '@common/stronghold'
+            ^                   ^                   ^
+    ```
+- __Inside object definitions__, e.g.
+    ```typescript
+    // bad
+    const myObject = {num: 1, str: 'one'}
+    
+    // good
+    const myObject = { num: 1, str: 'one' }
+                      ^                  ^ 
+    
+    const myObject = { ...anotherObject, field: 'data' }
+                      ^                               ^ 
+    ```
+
+:::warning
+__Do NOT__ use tabs; use spaces instead.
+:::
 
 ### Naming
+Naming is perhaps one of the most important skills for writing clean code. Upon first read, a name __should__ indicate to developers the following things:
+- __Why the code exists?__
+- __What is the purpose of the code?__
+- __How is the code used?__
 
-The name of a variable, function, or class, should answer all the big questions. It should tell you why it exists, what it does, and how it is used. If a name requires a comment, then the name does not reveal its intent.
+#### General
+- __They must be meaningful__, e.g.
+    ```typescript
+    // bad
+    function isBetween(a1: number, a2: number, a3: number): boolean {
+                       ^-          ^-          ^- 
+        return a2 <= a1 && a1 <= a3;
+    }
 
-**Use meaningful variable names.**
+    // good 
+    function isBetween(value: number, left: number, right: number): boolean {
+                       ^----          ^---          ^----
+        return left <= value && value <= right;
+    }
+    ```
+- __They must be pronounceable__, e.g.
+    ```typescript
+    // bad
+    export type NetworkSts = {
+        mps?: number
+        health?: number
+        healthTxt?: NetworkStsHealthTxt
+        curMilestone?: number
+        nodePlugins?: NodePlugin[]
+    }
+    
+    // good
+    export type NetworkStatus = {
+        messagesPerSecond?: number
+        health?: number
+        healthText?: NetworkStatusHealthText
+        currentMilestone?: number
+        nodePlugins?: NodePlugin[]
+    }
+    ```
+- __They must NOT be mental mappings__, e.g.
+    ```typescript 
+    // bad
+    const ns = getNetworkStatus()
+    const nht = getTextForNetworkHealth(ns)
+    
+    // good
+    const networkStatus = getNetworkStatus()
+    const networkHealthText = getTextForNetworkHealth(networkStatus)
+    ```
+- __They must NOT add unneeded context__, e.g.
+    ```typescript
+    // bad
+    type Profile {
+        profileName: string
+        profileType: ProfileType
+        profileStorageDirectory: string
+    }
+    
+    // good
+    type Profile {
+        name: string
+        type: ProfileType
+        storageDirectory: string
+    }
+    ```
 
-Distinguish names in such a way that the reader knows what the differences offer.
+#### Booleans
+- All objects, functions, stores, i.e. code components of `boolean` type must be prefixed with being verbs (e.g. "is", "are", "has", "will", "can", "should", "must")
+    ```typescript
+    // bad
+    const enabled = false
+    
+    // good
+    const isEnabled = false
+    ```
+    :::info
+    This also pertains to any functions that are of `boolean` type; `isStrongholdLocked()` is more self-documenting than `strongholdLocked()`. 
+    :::
+- All booleans must use _positive_ names
+    ```typescript
+    // bad
+    const isNotEnabled = false
+    
+    // good
+    const isEnabled = false
+    ```
 
-Bad:
+#### Constants
+- All constants __must__ be in `SCREAMING_SNAKE_CASE`
+    ```typescript 
+    // bad
+    const maxNumIotas = 2_779_530_283_277_761
 
- ``` typescript
- function isBetween(a1: number, a2: number, a3: number): boolean {
-   return a2 <= a1 && a1 <= a3;
- }
+    // good
+    const MAX_NUM_IOTAS = 2_779_530_283_277_761
+    ```
+
+#### Enumerations
+- All enum _and_ enum variant names __must__ be in `PascalCase`
+    ```typescript 
+    // bad
+    enum profileType {
+        stronghold,
+        ledger,
+    }
+    
+    // good
+    enum ProfileType {
+         ^      ^
+        Stronghold,
+        ^ 
+        Ledger,
+        ^
+    }
+    ```
+- All enum names __must__ be singular
+    ```typescript 
+    // bad
+    enum ProfileTypes {
+        Stronghold,
+        Ledger,
+    }
+    
+    // good
+    enum ProfileType {
+                    ^
+        Stronghold,
+        Ledger,
+    }
+    ```
+
+#### Functions
+- All function names __must__ be in `camelCase`
+    ```typescript
+    // bad
+    function Some_Function() {
+        // ...
+    }
+
+    // good
+    function someFunction() {
+             ^
+    }
+    ```
+
+#### Interfaces
+- All interface names __must__ be in `PascalCase`
+    ```typescript
+    // bad
+    interface strongholdApi {
+        // ...
+    }
+
+    // good
+    interface StrongholdApi {
+              ^
+    }
+    ```
+
+#### Stores
+Stores are objects that provide basic CRUD-related functionality on data. They are natively implemented and handled by Svelte.
+
+- All store names __must__ be in `camelCase`
+    ```typescript
+    const isStrongholdLocked = writable<boolean>(true)
+    ```
+
+### Comments
+In general it is preferable to avoid writing comments, especially if there is a way to __cleanly express the logic with the code itself__.
+
+We adhere to the following rules about comments:
+- __Do NOT write comments that are noisy or state the obvious__, e.g.
+    ```typescript
+    // get and check store for if Stronghold is locked
+    if (get(isStrongholdLocked)) {
+        // ...
+    }
+
+    /** The app settings. */
+    type AppSettings {
+        language: string
+        isInDarkMode: boolean
+        areDeepLinksEnabled: boolean
+    }
+    ```
+- __Do NOT write `TODO` comments__, e.g.
+    ```typescript
+    // TODO: Abstract this code and move to wallet.ts
+    ```
+- __Do NOT write embedded comments__, e.g.
+    - __Bad__:
+        ```typescript 
+        function someFunction() { // this function does nothing
+            // ...
+        }
+        ```
+    - __Good__:
+        ```typescript
+        // this function does nothing
+        function someFunction() {
+            // ...
+        }
+        ```
+- __They should be preceded by a blank _without_ a following a blank line__, e.g.
+    - __Bad__:
+        ```typescript 
+        const anArray = ["a string"]
+        // a comment about this other array
+
+        const anotherArray = ["another string"]
+        ```
+    - __Good__:
+        ```typescript 
+        const anArray = ["a string"]
+
+        // a comment about this other array
+        const anotherArray = ["another string"]
+        ```
+
+### Path Aliases
+Path aliases are useful for avoiding long relative import paths and improving the readability of our import statements. They are used throughout the application (i.e. Svelte UI components and library files).
+
+We use the following aliases:
+- `@core`
+    - __Contents__: code components used in core functionality of the app, e.g. routing, internationalization (i18n), notifications
+    - __Location__: `packages/shared/lib/core/`
+- `@common`
+    - __Contents__: code components used commonly throughout the application, e.g. functionality for sending transactions, stores for a profile
+    - __Location__: `packages/shared/lib/common/`
+- `@components`
+    - __Contents__: re-usable Svelte UI components used inside of the route components, e.g. buttons, text, popups
+    - __Location__: `packages/shared/components/`
+
+E.g.
+```typescript 
+// bad
+import { isStrongholdLocked } from '../../../lib/stronghold/stores'
+
+// good
+import { isStrongholdLocked } from '@common/stronghold/stores'
 ```
 
-Good: 
-
-``` typescript
- function isBetween(value: number, left: number, right: number): boolean {
-   return left <= value && value <= right;
- }
-```
-
-**Use pronounceable variable names**
-
-If you can't pronounce it, you can't discuss it without sounding weird.
-
-Bad:
-
-``` typescript
-class Subs {
-  public ccId: number;
-  public billingAddrId: number;
-  public shippingAddrId: number;
-}
-```
-
-Good:
-
-``` typescript
-class Subscription {
-  public creditCardId: number;
-  public billingAddressId: number;
-  public shippingAddressId: number;
-}
-```
-
-**Avoid mental mapping**
-
-Explicit is better than implicit.<br />
-*Clarity is king.*
-
-Bad:
-
-``` typescript
-const u = getUser();
-const s = getSubscription();
-const t = charge(u, s);
-```
-
-Good:
-
-``` typescript
-const user = getUser();
-const subscription = getSubscription();
-const transaction = charge(user, subscription);
-```
-
-**Don't add unneeded context**
-
-If your class/type/object name tells you something, don't repeat that in your variable name.
-
-Bad:
-
-``` typescript
-type Car = {
-  carMake: string;
-  carModel: string;
-  carColor: string;
-}
-
-function print(car: Car): void {
-  console.log(`${car.carMake} ${car.carModel} (${car.carColor})`);
-}
-```
-
-Good:
-
-``` typescript
-type Car = {
-  make: string;
-  model: string;
-  color: string;
-}
-
-function print(car: Car): void {
-  console.log(`${car.make} ${car.model} (${car.color})`);
-}
-```
-
-### Naming Conventions
-
-* Use camelCase for variable and function names
-
-Bad:
-
-``` typescript
-var FooVar;
-function BarFunc() { }
-```
-
-Good:
-
-``` typescript
-var fooVar;
-function barFunc() { }
-```
-
-* Use camelCase of class members, interface members, methods and methods parameters
-
-Bad:
-
-``` typescript
-class Foo {
-  Bar: number;
-  Baz() { }
-}
-```
-
-Good:
-
-``` typescript
-class Foo {
-  bar: number;
-  baz() { }
-}
-```
-
-* Use PascalCase for class names and interface names.
-
-Bad:
-
-``` typescript
-class foo { }
-```
-
-Good:
-
-``` typescript
-class Foo { }
-```
-
-* Use PascalCase for enums and camelCase for enum members
-
-Bad:
-
-``` typescript
-enum notificationTypes {
-  Default = 0,
-  Info = 1,
-  Success = 2,
-  Error = 3,
-  Warning = 4
-}
-```
-
-Good:
-
-``` typescript
-enum NotificationTypes {
-  default = 0,
-  info = 1,
-  success = 2,
-  error = 3,
-  warning = 4
-}
-```
-
-### Naming Booleans
-
-* Don't use negative names for boolean variables.
-
-Bad:
-
-``` typescript
-const isNotEnabled = true;
-```
-
-Good:
-
-``` typescript
-const isEnabled = false;
-```
-
-* A prefix like is, are, or has helps every developer to distinguish a boolean from another variable by just looking at it
-
-Bad:
-
-``` typescript
-const enabled = false;
-```
-
-Good:
-
-``` typescript
-const isEnabled = false;
-```
-
-### Brackets
-
-* **OTBS** (one true brace style). [Wikipedia](https://en.wikipedia.org/wiki/Indentation_style#Variant:_1TBS_(OTBS))
-
-The one true brace style is one of the most common brace styles in TypeScript, in which the opening brace of a block is placed on the same line as its corresponding statement or declaration.
-
-``` typescript
-if (foo) {
-  bar();
-}
-else {
-  baz();
-}
-```
-
-* Do not omit curly brackets
-  
-* **Always** wrap the body of the statement in curly brackets.
-
-### Spaces
-
-Use 2 spaces. Not tabs.
-
-### Semicolons
-
-Use semicolons.
-
-### Code Comments
-
-> So when you find yourself in a position where you need to write a comment, think it through  and  see  whether  there  isn't  some  way  to  turn  the  tables  and  express  yourself  in code. Every time you express yourself in code, you should pat yourself on the back. Everytime you  write  a  comment,  you  should  grimace  and  feel  the  failure  of  your  ability of expression.
-
-**Bad Comments**
-
-Most comments fall into this category. Usually they are crutches or excuses for poor code or justifications for insufficient  decisions, amounting to little more than the programmer talking to himself.
-
-**Mumbling**
-
-Plopping in a comment just because you feel you should or because the process requires it, is a hack. If you decide to write a comment, then spend the time necessary to make sure it is the best comment you can write.
-
-**Noise Comments**
-
-Sometimes you see comments that are nothing but noise. They restate the obvious and provide no new information.
-
-``` typescript
-// redirect to the Contact Details screen
-this.router.navigateByUrl(`/${ROOT}/contact`);
-```
-
-``` typescript
-// self explanatory, parse ...
-this.parseProducts(products);
-```
-
-**Scary noise**
-
-``` typescript
-/** The name. */
-private name;
-
-/** The version. */
-private version;
-
-/** The licenceName. */
-private licenceName;
-
-/** The version. */
-private info;
-```
-
-Read these comments again more carefully. Do you see the cut-paste error? If authors aren't  paying attention when comments are  written (or pasted), why should  readers be expected to profit from them?
-
-**TODO Comments**
-
-In general, TODO comments are a big risk. We may see something that we want to do later so we drop a quick **// TODO: Replace this method** thinking we'll come back to it but never do.
-
-If you're going to write a TODO comment, you should link to your external issue tracker.
-
-There are valid use cases for a TODO comment. Perhaps you're working on a big feature and you want to make a pull request that only fixes part of it. You also want to call out some refactoring that still needs to be done, but that you'll fix in another PR.
-
-``` typescript
-// TODO: Consolidate both of these classes. PURCHASE-123
-```
-
-This is actionable because it forces us to go to our issue tracker and create a ticket. That is less likely to get lost than a code comment that will potentially never be seen again. 
-
-**Comments can sometimes be useful**
-
-* When explaining why something is being implemented in a particular way.
-* When explaining complex algorithms (when all other methods for simplifying the algorithm have been tried and come up short).
-
-**Comment conventions**
-
-* Write comments in *English*.
-  
-* Do not add empty comments
-  
-* Begin single-line comments with a single space
-  
-Good:
-
-``` typescript
-// Single-line comment
-```
-
-Bad:
-
-``` typescript
-//Single-line comment
-//  Single-line comment
-```
-
-* Write single-line comments properly
-  
-  * Single-line comments should always be preceded by a single blank line.
-  * Single-line comments should never be followed by blank line(s).
-
-Good:
-
-``` typescript
-const x;
-
-// This comment is valid
-const y;
-```
-
-Bad:
-
-``` typescript
-const x;
-
-// This comment is not valid
-
-const y;
-```
-``` typescript
-const x;
-// This comment is not valid
-
-const y;
-```
-
-* Do not write embedded comments
-
-  * Do not write comments between declaration of statement and opening curly brackets.
-  * Place comments above statements, or within statement body.
-
-Good:
-
-``` typescript
-// This method does something..
-public method() {
-}
-```
-
-Bad: 
-
-``` typescript
-public method() { // This method does something..
-}
-```
-
-``` typescript
-public method() {
-// This method does something..
-}
-```
-
-### Barrels
-
-> A barrel is a way to rollup exports from several modules into a single convenience module. The barrel itself is a module file that re-exports selected exports of other modules.
-
-> **import noise** - this is an issue seen in languages where there are dependencies that need to be "imported", "required", or "included" and the first (1 - n) lines are non functional code.
-
-Example of a barrel file:
-
-``` typescript
-export * from './product-added-dialog.component';
-export * from './website-selector.component';
-export * from './product-family-selector.component';
-export * from './individual-product-selector.component';
-export * from './license-type-selector.component';
-export * from './period-and-quantity-selector.component';
-```
-
-How to use it inside components:
-
-Good:
-
-``` typescript
-import { CartsService, PaidSupportService, SettingsService } from '@modules/services';
-```
-
-Bad:
-
-``` typescript
-import { SettingsService } from './settings/settings.service';
-import { CartsService } from './carts/carts.service';
-import { PaidSupportService } from './paid-support/paid-support.service';
-```
-
-* Barrel files are named index.ts by convention
-* Do not import a barrel in the files that are already used in that barrel because this leads to circular dependency
-
-
-## Svelte coding style guide
-
-### Organize imports
-
+## :lower_left_paintbrush: Svelte UI Components
+### Imports
 With clean and easy to read import statements you can quickly see the dependencies of current code. Make sure you apply following good practices for import statements:
 
 * Unused imports should be removed.
 * Groups of imports are delineated by one blank line before and after.
 * Groups must respect following order:
-  * Svelte imports (i.e. import { HttpClient } from '@angular/common/http')
-  * 3rd party imports (i.e. import { SessionStorageService } from 'ngx-webstorage')
-  * application imports sorted by type (services, classes, interfaces, enums)
+  * Svelte imports (i.e. `import { HttpClient } from '@angular/common/http'``)
+  * 3rd party imports (i.e. `import { SessionStorageService } from 'ngx-webstorage'``)
+  * Application imports, sorted by type (services, classes, interfaces, enums)
 
-Bad:
-
+__Bad__:
 ``` typescript
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
@@ -463,9 +443,8 @@ import { ProductUtils } from '@modules/services/products/classes';
 import { AdditionalServicesApi } from './additional-services-api';
 ```
 
-Good:
-
-``` typescript
+__Good__:
+```typescript 
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { MatSelectChange } from '@angular/material/select';
@@ -478,28 +457,11 @@ import { INumberToTypeDictionary, Utils } from '@shared/classes';
 import { ProductUtils } from '@modules/services/products/classes';
 import { AdditionalServicesApi } from './additional-services-api';
 ```
-### Use typescript aliases
 
-This will avoid long relative paths when doing imports.
-
-Bad:
-
-``` typescript
-import { UserService } from '../../../services/UserService';
-```
-
-Good:
-
-``` typescript
-import { UserService } from '@services/UserService';
-```
-
-### Place nested style and script tags in nested strings
-
+### Styling
 There is a [bug](https://github.com/sveltejs/prettier-plugin-svelte/issues/70) in Prettier's Svelte Plugin that replaces nested style and script tags with base58 encoded strings of vanilla JS. Use nested strings in case nested style/script tags are required.
 
-Bad:
-
+__Bad__:
 ```svelte
 <iframe
   srcdoc={`
@@ -514,8 +476,7 @@ Bad:
 />
 ```
 
-Good:
-
+__Good__:
 ```svelte
 <iframe
   srcdoc={`
