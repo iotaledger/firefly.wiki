@@ -1,6 +1,6 @@
 This wiki page details the coding conventions that the Firefly team adheres to. It is a continuous work-in-progress.
 
-## ✏️ General Conventions
+## ✏️ General
 ### Formatting
 #### Acronyms
 When a variable name contains an acronym, the first letter __must__ be uppercase and the rest lowercase. This convention creates more readable names particularly in the circumstances where another word follows the acronym.
