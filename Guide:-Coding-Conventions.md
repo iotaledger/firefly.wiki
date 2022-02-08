@@ -417,6 +417,9 @@ import { isStrongholdLocked } from '@common/stronghold/stores'
 ```
 
 ## 🖌️ Svelte UI Components
+### Organization
+TODO: Write about how to organize a Svelte UI component (`script` -> `markup` -> `style`)
+
 ### Imports
 With clean and easy to read import statements you can quickly see the dependencies of current code. Make sure you apply following good practices for import statements:
 
