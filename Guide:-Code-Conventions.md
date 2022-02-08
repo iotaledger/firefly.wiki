@@ -16,6 +16,7 @@ Below are the practices the Firefly team adheres to the best of their ability. T
 * [Svelte coding style guide](#svelte-coding-style-guide)
   * [Organize imports](#organize-imports)
   * [Use typescript aliases](#use-typescript-aliases)
+  * [Place nested style and script tags in nested strings](#place-nested-style-and-script-tags-in-nested-strings)
 
 ## Typescript coding style guide
 
@@ -493,7 +494,7 @@ Good:
 import { UserService } from '@services/UserService';
 ```
 
-### Place Nested `<style>`/`<script>` tags in nested strings
+### Place nested style and script tags in nested strings
 
 There is a [bug](https://github.com/sveltejs/prettier-plugin-svelte/issues/70) in Prettier's Svelte Plugin that replaces nested style and script tags with base58 encoded strings of vanilla JS. Use nested strings in case nested style/script tags are required.
 
@@ -511,6 +512,7 @@ Bad:
     </head>
  `}
 />
+```
 
 Good:
 
@@ -526,4 +528,4 @@ Good:
     </head>
  `}
 />
-       
+```
