@@ -492,3 +492,38 @@ Good:
 ``` typescript
 import { UserService } from '@services/UserService';
 ```
+
+### Place Nested `<style>`/`<script>` tags in nested strings
+
+There is a [bug](https://github.com/sveltejs/prettier-plugin-svelte/issues/70) in Prettier's Svelte Plugin that replaces nested style and script tags with base58 encoded strings of vanilla JS. Use nested strings in case nested style/script tags are required.
+
+Bad:
+
+```svelte
+<iframe
+  srcdoc={`
+    <head>
+      <style type="text/css">
+        body {
+          margin: 0px;
+        }
+      </style>
+    </head>
+ `}
+/>
+
+Good:
+
+```svelte
+<iframe
+  srcdoc={`
+    <head>
+      <${'style'} type="text/css">
+        body {
+          margin: 0px;
+        }
+      </style>
+    </head>
+ `}
+/>
+       
