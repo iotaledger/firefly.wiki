@@ -1,7 +1,7 @@
 This wiki page details the coding conventions that the Firefly team adheres to. It is a continuous work-in-progress.
 
 ## ✏️ General
-### Code Formatting
+### Formatting
 #### Acronyms
 When a variable name contains an acronym, the first letter __must__ be uppercase and the rest lowercase. This convention creates more readable names particularly in the circumstances where another word follows the acronym.
 
@@ -172,7 +172,7 @@ They are used in the following places:
 __Do NOT__ use tabs; use spaces instead.
 :::
 
-### Variable Naming
+### Naming
 Naming is perhaps one of the most important skills for writing clean code. Upon first read, a name __should__ indicate to developers the following things:
 - __Why the code exists?__
 - __What is the purpose of the code?__
