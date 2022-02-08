@@ -172,7 +172,7 @@ They are used in the following places:
 __Do NOT__ use tabs; use spaces instead.
 :::
 
-### Naming
+### Variable Naming
 Naming is perhaps one of the most important skills for writing clean code. Upon first read, a name __should__ indicate to developers the following things:
 - __Why the code exists?__
 - __What is the purpose of the code?__
