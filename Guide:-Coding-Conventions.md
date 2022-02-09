@@ -420,14 +420,14 @@ TODO: Write about how to organize a Svelte UI component (`script` -> `markup` ->
 With clean and easy to read import statements you can quickly see the dependencies of the current code. Make sure you apply following good practices for import statements:
 * There are __no__ unused imports
 * Each import group __must__ be separated by a blank line
-* An import group's import statements __must__ be sorted alphabetically
-* An import statement's individual imports __must__ be sorted alphabetically
+* An import group's import statements __must__ be sorted alphabetically according to their path alias
+* An import statement's individual imports __must__ be sorted alphabetically according to their variable name
 * All import groups __must__ adhere to this order:
-  * Svelte (e.g. `import { get } from 'svelte/store'`)
-  * Third-party (e.g. `import { Converter } from '@iota/client'`)
+  * Svelte library modules (e.g. `import { get } from 'svelte/store'`)
+  * Third-party imports (e.g. `import { Converter } from '@iota/client'`)
+  * Svelte UI components (e.g. `import { Button, Text } from '@components'`)
   * TypeScript `core` modules (e.g. `import { setRoute } from @core/router`)
   * TypeScript `common` modules (e.g. `import { is_stronghold_locked } from '@common/stronghold/stores'`)
-  * Svelte UI components (e.g. `import { Button, Text } from '@components'`)
 
 __Bad__:
 ``` typescript
@@ -451,6 +451,8 @@ import { get } from 'svelte/store'
 
 import { Converter } from '@iota/client'
 
+import { Button, Spinner, Text } from '@components'
+
 import { Locale } from '@core/i18n'
 import { showAppNotification } from '@core/notifications'
 import { closePopup } from '@core/popup'
@@ -459,8 +461,6 @@ import { Node, NodeInfo } from '@common/client'
 import { cleanNodeAuth } from '@common/network'
 import { setClipboard } from '@common/utils'
 import { asyncGetNodeInfo, wallet } from '@common/wallet'
-
-import { Button, Spinner, Text } from '@components'
 ```
 
 ### Styling
