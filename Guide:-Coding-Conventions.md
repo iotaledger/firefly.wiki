@@ -2,22 +2,6 @@
 
 ## 📏 General Rules
 ### Formatting
-#### Acronyms
-When a variable name contains an acronym, the first letter __must__ be uppercase and the rest lowercase. This convention creates more readable names particularly in the circumstances where another word follows the acronym.
-
-E.g.
-```typescript 
-// bad
-interface UTXOInput {
-   // ... 
-}
-
-// good
-interface UtxoInput {
-    // ...
-}
-```
-
 #### Brackets
 We adhere to the [_one true brace style_](https://en.wikipedia.org/wiki/Indentation_style#Variant:_1TBS_(OTBS)) (OTBS) for brackets. Simply, it is referring to a coding style where the opening brace for a code block follows its corresponding statement or declaration __on the same line__.
 
@@ -248,6 +232,22 @@ Naming is perhaps one of the most important skills for writing clean code. Upon 
         storageDirectory: string
     }
     ```
+
+#### Acronyms
+When a variable name contains an acronym, the first letter __must__ be uppercase and the rest lowercase. This convention creates more readable names particularly in the circumstances where another word follows the acronym.
+
+E.g.
+```typescript 
+// bad
+interface UTXOInput {
+   // ... 
+}
+
+// good
+interface UtxoInput {
+    // ...
+}
+```
 
 #### Booleans
 - All objects, functions, stores, i.e. code components of `boolean` type must be prefixed with being verbs (e.g. "is", "are", "has", "will", "can", "should", "must")
