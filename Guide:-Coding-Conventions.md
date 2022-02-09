@@ -1,6 +1,6 @@
 :information_source: This wiki page details the coding conventions that the Firefly team adheres to. It is a continuous work-in-progress.
 
-## ✏️ General
+## 📏 General Rules
 ### Formatting
 #### Acronyms
 When a variable name contains an acronym, the first letter __must__ be uppercase and the rest lowercase. This convention creates more readable names particularly in the circumstances where another word follows the acronym.
@@ -68,6 +68,9 @@ The only circumstances where curly brackets can be omitted are when...
             break
         }
         ^
+        default:
+            // handle default case
+            break
     }
     ```
 
@@ -93,6 +96,16 @@ const anArray = [
 ```
 
 :warning: JSON __does NOT__ support trailing commas; __only__ ES5+ code.
+
+#### Quotes
+We use __single quotes__ throughout the codebase, with the exception of a few areas:
+- JSON files
+- Rust source code
+- UI Component Markup
+
+_WIP_
+
+:warning: JSON __does NOT__ support single quotes; __only__ double quotes.
 
 #### Semicolons
 We are choosing to __NOT__ use semicolons anywhere in the code.
@@ -301,6 +314,9 @@ Naming is perhaps one of the most important skills for writing clean code. Upon 
     }
     ```
 
+#### Errors
+_WIP_
+
 #### Functions
 - All function names __must__ be in `camelCase`
     ```typescript
@@ -316,15 +332,19 @@ Naming is perhaps one of the most important skills for writing clean code. Upon 
     ```
 
 #### Interfaces
-- All interface names __must__ be in `PascalCase`
+- All interface names __must__ be in `PascalCase` preceded with an `I`
     ```typescript
     // bad
     interface strongholdApi {
         // ...
     }
 
-    // good
     interface StrongholdApi {
+        // ...
+    }
+
+    // good
+    interface IStrongholdApi {
               ^
     }
     ```
@@ -374,13 +394,13 @@ We adhere to the following rules about comments:
     // TODO: Abstract this code and move to wallet.ts
     ```
 - __Do NOT write embedded comments__, e.g.
-    - __Bad__:
+    - __Bad__
         ```typescript 
         function someFunction() { // this function does nothing
             // ...
         }
         ```
-    - __Good__:
+    - __Good__
         ```typescript
         // this function does nothing
         function someFunction() {
@@ -388,14 +408,14 @@ We adhere to the following rules about comments:
         }
         ```
 - __They should be preceded by a blank _without_ a following a blank line__, e.g.
-    - __Bad__:
+    - __Bad__
         ```typescript 
         const anArray = ["a string"]
         // a comment about this other array
 
         const anotherArray = ["another string"]
         ```
-    - __Good__:
+    - __Good__
         ```typescript 
         const anArray = ["a string"]
 
@@ -443,7 +463,7 @@ With clean and easy to read import statements you can quickly see the dependenci
   * TypeScript `core` modules (e.g. `import { setRoute } from @core/router`)
   * TypeScript `common` modules (e.g. `import { is_stronghold_locked } from '@common/stronghold/stores'`)
 
-__Bad__:
+__Bad__
 ``` typescript
 import { onMount } from 'svelte'
 import { get } from 'svelte/store'
@@ -458,7 +478,7 @@ import { cleanNodeAuth } from '@common/network'
 import { Converter } from '@iota/client'
 ```
 
-__Good__:
+__Good__
 ```typescript 
 import { onMount } from 'svelte'
 import { get } from 'svelte/store'
@@ -480,7 +500,7 @@ import { asyncGetNodeInfo, wallet } from '@common/wallet'
 ### Styling
 There is a [bug](https://github.com/sveltejs/prettier-plugin-svelte/issues/70) in Prettier's Svelte Plugin that replaces nested style and script tags with base58 encoded strings of vanilla JS. Use nested strings in case nested style/script tags are required.
 
-__Bad__:
+__Bad__
 ```svelte
 <iframe
   srcdoc={`
@@ -495,7 +515,7 @@ __Bad__:
 />
 ```
 
-__Good__:
+__Good__
 ```svelte
 <iframe
   srcdoc={`
@@ -511,4 +531,197 @@ __Good__:
 ```
 
 ## 📚 TypeScript Library Modules
+[Modules](https://www.typescriptlang.org/docs/handbook/modules.html) are composable collections of code components related to a specific concept, entity, functionality, and so on. Code components live in source code files scattered throughout a module.
+
+### Organization
+Modules house various types of code components, namely:
+- `apis` - bridged and exposed relevant `wallet.rs`- _or_ platform-related API functions
+- `constants` - global, never-changing values
+- `interfaces` - module API declarations
+- `stores` - Svelte store objects
+- `tests` - module unit tests
+- `typings` - holds both type and enum definitions 
+- various smaller business-logic files 
+
+__For smaller modules, each of the above code components will likely be single files__, e.g.
+```
+- stronghold/
+    - api.ts
+    - bridge.ts
+    - constants.ts
+    - index.ts
+    - store.ts
+    - stronghold.ts
+    - test.ts
+    - typings.ts
+```
+
+__For larger modules, it is better to further separate them into more files__, e.g.
+```
+- network/
+    - api/
+        - client.api.ts
+        - node.api.ts
+    - bridge/
+        - client.bridge.ts
+        - node.bridge.ts
+    - stores/
+        - client.store.ts
+        - node.store.ts
+    - tests/
+        - client.test.ts
+        - network.test.ts
+        - node.test.ts
+    - typings/
+        - client.type.ts
+        - node.type.ts
+        - network.enums.ts
+    constants.ts
+    index.ts
+```
+
+### Structure
+#### Barrels
+A [barrel](https://basarat.gitbook.io/typescript/main-1/barrel) is an intermediary module that rolls up exports from other files and re-exports them. They are the `index.(ts|js)` files that live within modules.
+
+__The functions must be barrel-exported exported within the `index.ts` file__, e.g.
+```typescript 
+// lib/common/participation
+export * as api from './api'
+export * as constants from './constants'
+export * as stores from './stores'
+export * as types from './types'
+
+export * from './participation'
+export * from './staking'
+```
+
+__Then they can be used within a UI component or another library file__, e.g.
+```typescript 
+import {
+    getParticipationEvents,
+    getParticipationOverview,
+    isAccountPartiallyStaked,
+    isAccountStaked,
+} from '@common/participation'
+```
+
+#### Constants
+Constants are never-changing values that can be used throughout the entire application (i.e. Svelte UI components and other library files).
+
+For a variable to be a constant, __it must be evaluated at compile-time rather than runtime__. E.g.
+```typescript 
+// bad
+function getMaxNumIotas(): number {
+    return someDynamicCalculation()
+}
+
+const MAX_NUM_IOTAS = getMaxNumIotas()
+
+// good
+const MAX_NUM_IOTAS = 2_779_530_283_277_761
+```
+
+#### Enumerations
+Enumerations are objects that define one or more variants of a certain type. 
+
+__Define an enumeration__, e.g.
+```typescript 
+enum ProfileType {
+    Stronghold,
+    Ledger,
+}
+```
+
+__Handle different enum cases__, e.g.
+```typescript 
+const profileType = get(active_profile)?.type
+switch(profileType) {
+    case ProfileType.Stronghold:
+        // do one thing for Stronghold profiles
+        break
+    case ProfileType.Ledger:
+        // do another thing for Ledger profiles
+        break
+    default:
+        // handle default case last
+        break
+}
+```
+
+#### Errors
+Errors are extension objects of the underlying `Error` type that are correspond to domain-specific operations (e.g. attemping to unlock Stronghold with an invalid password, ).
+
+_WIP_
+
+#### Functions
+Functions are callable objects that perform some type of operation.
+
+_WIP_
+
+#### Interfaces
+Interfaces are objects that declare a collection of related functions. 
+
+For example, we can define an `IStrongholdApi` type that declares the API we will use to interact with Stronghold.
+```typescript
+interface IStrongholdApi {
+    lock(): Promise<void>
+        
+    setPassword(password: string): Promise<void>
+    changePassword(oldPassword: string, newPassword: string): Promise<void>
+        
+    backupTo(path: string, password: string): Promise<void>
+    restoreFrom(path: string, password: string): Promise<void>
+}
+```
+
+:x: Interfaces __should NOT__ be used to define a data type.
+
+#### Stores
+Stores are objects holding arbitrary data that allow for [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) operations. The data can be either per-session or persisted across multiple sessions.
+
+Stores are natively implemented in Svelte and can be used throughout both UI components _and_ other library files. E.g.
+```typescript 
+// in shared/lib/common/stronghold/stores
+const is_stronghold_locked = writable<boolean>(true)
+
+// in some *.ts file (library module)
+if (!get(is_stronghold_locked)) {
+    // do something...
+    is_stronghold_locked.set(true)
+}
+
+// in some *.svelte file (UI component)
+if (!$is_stronghold_locked) {
+    // do something...
+    is_stronghold_locked.set(true)
+}
+```
+
+#### Tests
+Tests are files containing one or more unit tests for functions in its corresponding source code file. The tests within a module form a test suite. It is worth noting that if the filename is `the-file.ts` then its test __should be__ named `the-file.test.ts`.
+
+See the [Testing](https://github.com/iotaledger/firefly/wiki/Guide:-Testing) wiki page for more on how to run tests.
+
+##### Writing
+Most of the test files __should__ have a structure like this:
+```typescript
+import { theFunctionToTest } from '../the-file.ts'
+
+/**
+ * Using a consistent testing structure like this one will increase output 
+ * readability and help you to fix things should they start breaking on you. 
+ */
+
+describe('File: the-file.ts', () => {
+    describe('Function: theFunctionToTest', () => {
+        it('should do something', () => {
+            const result = theFunctionToTest(...)
+            expect(result).toEqual('The correct value')
+        })
+    })
+})
+```
+
+##### Mocking
 _WIP_
