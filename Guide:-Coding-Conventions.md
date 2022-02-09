@@ -412,7 +412,7 @@ import { is_stronghold_locked } from '../../../lib/stronghold/stores'
 import { is_stronghold_locked } from '@common/stronghold/stores'
 ```
 
-## 🖌️ Svelte UI Components
+## 🎨 Svelte UI Components
 ### Organization
 TODO: Write about how to organize a Svelte UI component (`script` -> `markup` -> `style`)
 
