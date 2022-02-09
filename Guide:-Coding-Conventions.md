@@ -330,8 +330,6 @@ Naming is perhaps one of the most important skills for writing clean code. Upon 
     ```
 
 #### Stores
-Stores are objects that provide basic CRUD-related functionality on data. They are natively implemented and handled by Svelte.
-
 - All store names __must__ be in `snake_case`
     ```typescript
     const is_stronghold_locked = writable<boolean>(true)
