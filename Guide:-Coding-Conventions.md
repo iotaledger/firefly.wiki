@@ -24,7 +24,7 @@ We adhere to the [_one true brace style_](https://en.wikipedia.org/wiki/Indentat
 E.g.
 ```typescript
 // bad
-if (get(isStrongholdLocked))
+if (get(is_stronghold_locked))
 {
     // ...
 }
@@ -39,7 +39,7 @@ function getStrongholdStatus()
 }
 
 // good
-if (get(isStrongholdLocked)) {
+if (get(is_stronghold_locked)) {
                              ^
 } else {
        ^
@@ -111,12 +111,12 @@ They are used in the following places:
 - __Before and after parentheses for `if` statements__, e.g.
     ```typescript 
     // bad
-    if(get(isStrongholdLocked)){
+    if(get(is_stronghold_locked)){
         // ...
     }
 
     // good
-    if (get(isStrongholdLocked)) {
+    if (get(is_stronghold_locked)) {
       ^                         ^
     }
     ```
@@ -147,10 +147,10 @@ They are used in the following places:
 - __Inside import statements__, e.g.
     ```typescript 
     // bad
-    import {isStrongholdLocked,getStrongholdStatus} from '@common/stronghold'
+    import {is_stronghold_locked,getStrongholdStatus} from '@common/stronghold'
 
     // good
-    import { isStrongholdLocked, getStrongholdStatus } from '@common/stronghold'
+    import { is_stronghold_locked, getStrongholdStatus } from '@common/stronghold'
             ^                   ^                   ^
     ```
 - __Inside object definitions__, e.g.
@@ -332,9 +332,9 @@ Naming is perhaps one of the most important skills for writing clean code. Upon 
 #### Stores
 Stores are objects that provide basic CRUD-related functionality on data. They are natively implemented and handled by Svelte.
 
-- All store names __must__ be in `camelCase`
+- All store names __must__ be in `snake_case`
     ```typescript
-    const isStrongholdLocked = writable<boolean>(true)
+    const is_stronghold_locked = writable<boolean>(true)
     ```
 
 ### Comments
@@ -346,7 +346,7 @@ We adhere to the following rules about comments:
 - __Do NOT write comments that are noisy or state the obvious__, e.g.
     ```typescript
     // get and check store for if Stronghold is locked
-    if (get(isStrongholdLocked)) {
+    if (get(is_stronghold_locked)) {
         // ...
     }
 
@@ -408,10 +408,10 @@ We use the following aliases:
 E.g.
 ```typescript 
 // bad
-import { isStrongholdLocked } from '../../../lib/stronghold/stores'
+import { is_stronghold_locked } from '../../../lib/stronghold/stores'
 
 // good
-import { isStrongholdLocked } from '@common/stronghold/stores'
+import { is_stronghold_locked } from '@common/stronghold/stores'
 ```
 
 ## 🖌️ Svelte UI Components
