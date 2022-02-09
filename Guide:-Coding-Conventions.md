@@ -166,7 +166,7 @@ They are used in the following places:
                       ^                               ^ 
     ```
 
-:warning: __Do NOT__ use tabs; use spaces instead.
+:warning: __Do NOT__ use tabs for indentation; use spaces instead.
 
 ### Naming
 Naming is perhaps one of the most important skills for writing clean code. Upon first read, a name __should__ indicate to developers the following things:
