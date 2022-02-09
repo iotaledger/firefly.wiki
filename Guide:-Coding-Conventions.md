@@ -422,8 +422,8 @@ With clean and easy to read import statements you can quickly see the dependenci
 * Unused imports should be removed.
 * Groups of imports are delineated by one blank line before and after.
 * Groups must respect following order:
-  * Svelte imports (i.e. `import { HttpClient } from '@angular/common/http'``)
-  * 3rd party imports (i.e. `import { SessionStorageService } from 'ngx-webstorage'``)
+  * Svelte imports (i.e. `import { HttpClient } from '@angular/common/http'`)
+  * 3rd party imports (i.e. `import { SessionStorageService } from 'ngx-webstorage'`)
   * Application imports, sorted by type (services, classes, interfaces, enums)
 
 __Bad__:
