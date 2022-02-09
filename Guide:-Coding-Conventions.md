@@ -82,14 +82,25 @@ const anArray = [
 :warning: JSON __does NOT__ support trailing commas; __only__ ES5+ code.
 
 #### Quotes
-We use __single quotes__ throughout the codebase, with the exception of a few areas:
-- JSON files
-- Rust source code
-- UI Component Markup
+We use __single quotes__ throughout the codebase in nearly all places. E.g.
+```typescript 
+// bad
+enum ProfileType {
+    Strongold = "stronghold",
+    Ledger = "ledger",
+}
 
-_WIP_
+// good
+enum ProfileType {
+    Strongold = 'stronghold',
+    Ledger = 'ledger',
+}
+```
 
-:warning: JSON __does NOT__ support single quotes; __only__ double quotes.
+We use __double quotes__ only in the following places:
+- JSON metadata (__NOT__ supported)
+- Rust source code (__NOT__ syntactical)
+- HTML elements attributes (purely stylistic as single quotes _are_ supported here)
 
 #### Semicolons
 We are choosing to __NOT__ use semicolons anywhere in the code.
