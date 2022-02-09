@@ -4,7 +4,7 @@ We use [Jest](https://jestjs.io/) for testing mainly business logic* of Firefly,
 
 \* _Test coverage is low at this point, but we look to increase that soon with an emphasis on more important functionalities (i.e. transactions, migrating, etc.). Additionally we are looking at adding tests for some important Svelte components._
 
-## Running tests 💯
+## 💯 Running Tests
 As only business logic is being tested at the moment, running tests can be done quite simply:
 ```bash
 # run tests for source code in packages/shared/lib
