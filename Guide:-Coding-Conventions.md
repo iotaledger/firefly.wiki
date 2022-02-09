@@ -428,7 +428,6 @@ With clean and easy to read import statements you can quickly see the dependenci
   * Svelte UI components (e.g. `import { Button, Text } from '@components'`)
   * TypeScript `core` modules (e.g. `import { setRoute } from @core/router`)
   * TypeScript `common` modules (e.g. `import { is_stronghold_locked } from '@common/stronghold/stores'`)
-  * Application imports, sorted by type (services, classes, interfaces, enums)
 
 __Bad__:
 ``` typescript
