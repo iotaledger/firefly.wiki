@@ -1,5 +1,3 @@
-# Backlog: Epics & Milestones
-
 # Epics
 
 ## Open Epics
