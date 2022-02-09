@@ -425,9 +425,9 @@ With clean and easy to read import statements you can quickly see the dependenci
 * All import groups __must__ adhere to this order:
   * Svelte (e.g. `import { get } from 'svelte/store'`)
   * Third-party (e.g. `import { Converter } from '@iota/client'`)
-  * Svelte UI components (e.g. `import { Button, Text } from '@components'`)
   * TypeScript `core` modules (e.g. `import { setRoute } from @core/router`)
   * TypeScript `common` modules (e.g. `import { is_stronghold_locked } from '@common/stronghold/stores'`)
+  * Svelte UI components (e.g. `import { Button, Text } from '@components'`)
 
 __Bad__:
 ``` typescript
