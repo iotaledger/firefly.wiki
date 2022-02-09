@@ -451,8 +451,6 @@ import { get } from 'svelte/store'
 
 import { Converter } from '@iota/client'
 
-import { Button, Spinner, Text } from '@components'
-
 import { Locale } from '@core/i18n'
 import { showAppNotification } from '@core/notifications'
 import { closePopup } from '@core/popup'
@@ -461,6 +459,8 @@ import { Node, NodeInfo } from '@common/client'
 import { cleanNodeAuth } from '@common/network'
 import { setClipboard } from '@common/utils'
 import { asyncGetNodeInfo, wallet } from '@common/wallet'
+
+import { Button, Spinner, Text } from '@components'
 ```
 
 ### Styling
