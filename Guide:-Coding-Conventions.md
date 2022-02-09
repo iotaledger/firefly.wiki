@@ -417,13 +417,17 @@ import { is_stronghold_locked } from '@common/stronghold/stores'
 TODO: Write about how to organize a Svelte UI component (`script` -> `markup` -> `style`)
 
 ### Imports
-With clean and easy to read import statements you can quickly see the dependencies of current code. Make sure you apply following good practices for import statements:
-
-* Unused imports should be removed.
-* Groups of imports are delineated by one blank line before and after.
-* Groups must respect following order:
-  * Svelte imports (i.e. `import { HttpClient } from '@angular/common/http'`)
-  * 3rd party imports (i.e. `import { SessionStorageService } from 'ngx-webstorage'`)
+With clean and easy to read import statements you can quickly see the dependencies of the current code. Make sure you apply following good practices for import statements:
+* There are __no__ unused imports
+* Each import group __must__ be separated by a blank line
+* An import group's import statements __must__ be sorted alphabetically
+* An import statement's individual imports __must__ be sorted alphabetically
+* All import groups __must__ adhere to this order:
+  * Svelte (e.g. `import { get } from 'svelte/store'`)
+  * Third-party (e.g. `import { Converter } from '@iota/client'`)
+  * Svelte UI components (e.g. `import { Button, Text } from '@components'`)
+  * TypeScript `core` modules (e.g. `import { setRoute } from @core/router`)
+  * TypeScript `common` modules (e.g. `import { is_stronghold_locked } from '@common/stronghold/stores'`)
   * Application imports, sorted by type (services, classes, interfaces, enums)
 
 __Bad__:
