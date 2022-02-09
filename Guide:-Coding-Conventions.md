@@ -335,6 +335,20 @@ Naming is perhaps one of the most important skills for writing clean code. Upon 
     const is_stronghold_locked = writable<boolean>(true)
     ```
 
+#### Types
+- All type names __must__ be in `PascalCase`
+    ```typescript
+    // good 
+    type profile {
+        // ...
+    }
+
+    // good 
+    type Profile {
+         ^
+    }
+    ```
+
 ### Comments
 > Every time you express yourself in code, you should pat yourself on the back. Everytime you write a comment, you should grimace and feel the failure of your ability of expression.
 
