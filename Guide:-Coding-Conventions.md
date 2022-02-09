@@ -433,14 +433,15 @@ __Bad__:
 ``` typescript
 import { onMount } from 'svelte'
 import { get } from 'svelte/store'
-import { Button, Spinner, Text } from 'shared/components'
-import { Locale } from 'shared/lib/typings/i18n'
-import { Node, NodeInfo } from 'shared/lib/typings/node'
-import { closePopup } from 'shared/lib/popup'
-import { asyncGetNodeInfo, wallet } from 'shared/lib/wallet'
-import { showAppNotification } from 'shared/lib/notifications'
-import { setClipboard } from 'shared/lib/utils'
-import { cleanNodeAuth } from 'shared/lib/network'
+import { Button, Spinner, Text } from '@components'
+import { Locale } from '@core/i18n'
+import { Node, NodeInfo } from '@common/client'
+import { closePopup } from '@core/popup'
+import { asyncGetNodeInfo, wallet } from '@common/wallet'
+import { showAppNotification } from '@core/notifications'
+import { setClipboard } from '@common/utils'
+import { cleanNodeAuth } from '@common/network'
+import { Converter } from '@iota/client'
 ```
 
 __Good__:
@@ -450,14 +451,16 @@ import { get } from 'svelte/store'
 
 import { Converter } from '@iota/client'
 
-import { Button, Spinner, Text } from 'shared/components'
-import { cleanNodeAuth } from 'shared/lib/network'
-import { showAppNotification } from 'shared/lib/notifications'
-import { closePopup } from 'shared/lib/popup'
-import { setClipboard } from 'shared/lib/utils'
-import { asyncGetNodeInfo, wallet } from 'shared/lib/wallet'
-import { Node, NodeInfo } from 'shared/lib/typings/node'
-import { Locale } from 'shared/lib/typings/i18n'
+import { Button, Spinner, Text } from '@components'
+
+import { Locale } from '@core/i18n'
+import { showAppNotification } from '@core/notifications'
+import { closePopup } from '@core/popup'
+
+import { Node, NodeInfo } from '@common/client'
+import { cleanNodeAuth } from '@common/network'
+import { setClipboard } from '@common/utils'
+import { asyncGetNodeInfo, wallet } from '@common/wallet'
 ```
 
 ### Styling
