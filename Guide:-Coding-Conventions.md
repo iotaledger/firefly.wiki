@@ -82,7 +82,7 @@ const anArray = [
 :warning: JSON __does NOT__ support trailing commas; __only__ ES5+ code.
 
 #### Quotes
-We use __single quotes__ throughout the codebase in nearly all places. E.g.
+We use __single quotes__ throughout the codebase, e.g.
 ```typescript 
 // bad
 enum ProfileType {
