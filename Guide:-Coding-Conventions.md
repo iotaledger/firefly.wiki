@@ -103,7 +103,7 @@ We use __double quotes__ only in the following places:
 - HTML elements attributes (purely stylistic as single quotes _are_ supported here)
 
 #### Semicolons
-We are choosing to __NOT__ use semicolons anywhere in the code unless it is SCSS/CSS code as it is hard-requirement of the syntax.
+We are choosing to __NOT__ use semicolons anywhere in the code (unless it is SCSS/CSS code as it is hard-requirement of the syntax).
 
 #### Spacing
 Spacings are another consideration to make when writing clean code. 
