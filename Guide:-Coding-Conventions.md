@@ -188,13 +188,13 @@ Naming is perhaps one of the most important skills for writing clean code. Upon 
     // bad
     function isBetween(a1: number, a2: number, a3: number): boolean {
                        ^-          ^-          ^- 
-        return a2 <= a1 && a1 <= a3;
+        return a2 <= a1 && a1 <= a3
     }
 
     // good 
-    function isBetween(value: number, left: number, right: number): boolean {
-                       ^----          ^---          ^----
-        return left <= value && value <= right;
+    function isNumberBetween(value: number, lowerBound: number, upperBound: number): boolean {
+               ^-----        ^----          ^---------          ^---------
+        return lowerBounds <= value && value <= upperBound
     }
     ```
 - __They must be pronounceable__, e.g.
@@ -250,12 +250,12 @@ When a variable name contains an acronym, the first letter __must__ be uppercase
 E.g.
 ```typescript 
 // bad
-interface UTXOInput {
+type UTXOInput {
    // ... 
 }
 
 // good
-interface UtxoInput {
+type UtxoInput {
     // ...
 }
 ```
@@ -404,6 +404,8 @@ We adhere to the following rules about comments:
     ```typescript
     // TODO: Abstract this code and move to wallet.ts
     ```
+    
+    :information_source: If you find yourself writing `TODO` comments, instead [create a new task](https://github.com/iotaledger/firefly/issues/new?assignees=&labels=&template=create-task.yml&title=%5BTask%5D%3A+) on GitHub or add to your existing task's requirements list.
 - __Do NOT write embedded comments__, e.g.
     - __Bad__
         ```typescript 
@@ -508,7 +510,17 @@ import { setClipboard } from '@common/utils'
 import { asyncGetNodeInfo, wallet } from '@common/wallet'
 ```
 
+### Reactivity
+_WIP_
+
 ### Styling
+#### Tailwind
+_WIP_
+
+#### `style` Tag
+_WIP_
+
+### Prettier
 There is a [bug](https://github.com/sveltejs/prettier-plugin-svelte/issues/70) in Prettier's Svelte Plugin that replaces nested style and script tags with base58 encoded strings of vanilla JS. Use nested strings in case nested style/script tags are required.
 
 __Bad__
@@ -591,13 +603,15 @@ __For larger modules, it is better to further separate them into more files__, e
     index.ts
 ```
 
+:information_source: This organizational information is likely to be moved to a different wiki page once more architectural documentation is published.
+
 ### Structure
 #### Barrels
 A [barrel](https://basarat.gitbook.io/typescript/main-1/barrel) is an intermediary module that rolls up exports from other files and re-exports them. They are the `index.(ts|js)` files that live within modules.
 
 __The functions must be barrel-exported exported within the `index.ts` file__, e.g.
 ```typescript 
-// lib/common/participation
+// from lib/common/participation
 export * as api from './api'
 export * as constants from './constants'
 export * as stores from './stores'
@@ -661,7 +675,7 @@ switch(profileType) {
 ```
 
 #### Errors
-Errors are extension objects of the underlying `Error` type that are correspond to domain-specific operations (e.g. attemping to unlock Stronghold with an invalid password, ).
+Errors are extension objects of the underlying `Error` type that are correspond to domain-specific operations (e.g. attemping to unlock Stronghold with an invalid password, trying to query node information when the network is down).
 
 _WIP_
 
@@ -686,7 +700,7 @@ interface IStrongholdApi {
 }
 ```
 
-:x: Interfaces __should NOT__ be used to define a data type.
+:x: Interfaces __should NOT__ be used to define a data type; instead use the `type` keyword.
 
 #### Stores
 Stores are objects holding arbitrary data that allow for [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) operations. The data can be either per-session or persisted across multiple sessions.
