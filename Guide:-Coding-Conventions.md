@@ -380,6 +380,9 @@ _WIP_
     }
     ```
 
+### Internationalization
+_WIP_
+
 ### Comments
 > Every time you express yourself in code, you should pat yourself on the back. Everytime you write a comment, you should grimace and feel the failure of your ability of expression.
 
@@ -513,9 +516,6 @@ import { asyncGetNodeInfo, wallet } from '@common/wallet'
 :warning: It is unclear at the moment how or if this will be automatically enforced. 
 
 ### Reactivity
-_WIP_
-
-### Internationalization
 _WIP_
 
 ### Styling
