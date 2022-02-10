@@ -479,6 +479,8 @@ With clean and easy to read import statements you can quickly see the dependenci
   * TypeScript `core` modules (e.g. `import { setRoute } from @core/router`)
   * TypeScript `common` modules (e.g. `import { is_stronghold_locked } from '@common/stronghold/stores'`)
 
+:information_source: To help enforce this import strategy, we should look at something like [`eslint-plugin-import`](https://github.com/import-js/eslint-plugin-import/blob/main/docs/rules/order.md).
+
 __Bad__
 ``` typescript
 import { onMount } from 'svelte'
