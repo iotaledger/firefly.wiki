@@ -103,7 +103,7 @@ We use __double quotes__ only in the following places:
 - HTML elements attributes (purely stylistic as single quotes _are_ supported here)
 
 #### Semicolons
-We are choosing to __NOT__ use semicolons anywhere in the code.
+We are choosing to __NOT__ use semicolons anywhere in the code unless it is SCSS/CSS code as it is hard-requirement of the syntax.
 
 #### Spacing
 Spacings are another consideration to make when writing clean code. 
@@ -461,7 +461,7 @@ import { is_stronghold_locked } from '@common/stronghold/stores'
 
 ## 🎨 Svelte UI Components
 ### Organization
-TODO: Write about how to organize a Svelte UI component (`script` -> `markup` -> `style`)
+_WIP_
 
 ### Imports
 With clean and easy to read import statements you can quickly see the dependencies of the current code. Make sure you apply following good practices for import statements:
@@ -513,6 +513,9 @@ import { asyncGetNodeInfo, wallet } from '@common/wallet'
 ### Reactivity
 _WIP_
 
+### Internationalization
+_WIP_
+
 ### Styling
 #### Tailwind
 _WIP_
@@ -520,7 +523,7 @@ _WIP_
 #### `style` Tag
 _WIP_
 
-### Prettier
+#### Prettier
 There is a [bug](https://github.com/sveltejs/prettier-plugin-svelte/issues/70) in Prettier's Svelte Plugin that replaces nested style and script tags with base58 encoded strings of vanilla JS. Use nested strings in case nested style/script tags are required.
 
 __Bad__
