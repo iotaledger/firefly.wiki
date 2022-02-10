@@ -464,7 +464,28 @@ import { is_stronghold_locked } from '@common/stronghold/stores'
 
 ## 🎨 Svelte UI Components
 ### Organization
-_WIP_
+
+The organization of a Svelte component **must** start with the script, followed by the markup and the style.
+
+__Bad__
+
+```typescript
+<script></script>
+
+<style></style>
+
+<Component></Component>
+```
+
+__Good__
+
+```typescript
+<script></script>
+
+<Component></Component>
+
+<style></style>
+```
 
 ### Imports
 With clean and easy to read import statements you can quickly see the dependencies of the current code. Make sure you apply following good practices for import statements:
