@@ -510,6 +510,8 @@ import { setClipboard } from '@common/utils'
 import { asyncGetNodeInfo, wallet } from '@common/wallet'
 ```
 
+:warning: It is unclear at the moment how or if this will be automatically enforced. 
+
 ### Reactivity
 _WIP_
 
