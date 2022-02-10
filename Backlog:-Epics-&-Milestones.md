@@ -9,7 +9,7 @@
 | E3 | [User Accessibility](#E3-User-Accessibility) | ?  | Continuous Improvement | |
 | E4 | [Developer Experience](#E4-Developer-Experience) | ? | Continuous Improvement | |
 | E5 | [Regular Release](#E5-Regular-Release) | @Nicole | Continuous Releases | |
-| E6 | [Staking](#E6-Staking) | @maxwellmattryan | Ongoing Product | |
+| E6 | [Staking](#E6-Staking) | @Matt | Ongoing Product | |
 | E7 | [Governance & Voting](#E7-Governance-amp-Voting) | @Begona |  Ongoing Product | |
 | E8 | [Mobile 1.0.0](#E8-Mobile-100) | @Charlie, @Nicole | New Platform Release | |
 | E9 | [Web 1.0.0](#E9-Web-100) | @Matt | New Platform Release | |
