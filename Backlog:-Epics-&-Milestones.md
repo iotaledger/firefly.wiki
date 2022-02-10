@@ -4,7 +4,7 @@
 
 | ID | Title | Owner(s) | Type | Open Date |
 | - | - | - | - | - |
-| E1 | [Software Quality](#E1-Software-Quality) | ?  | Continuous Improvement | |
+| E1 | [Software Quality](#E1-Software-Quality) | @Tuditi  | Continuous Improvement | |
 | E2 | [Security](#E2-Security) | @Nicole | Continuous Improvement | |
 | E3 | [User Accessibility](#E3-User-Accessibility) | ?  | Continuous Improvement | |
 | E4 | [Developer Experience](#E4-Developer-Experience) | ? | Continuous Improvement | |
