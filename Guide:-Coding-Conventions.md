@@ -3,7 +3,7 @@
 ## 📏 General Rules
 ### Formatting
 #### Brackets
-We adhere to the [_one true brace style_](https://en.wikipedia.org/wiki/Indentation_style#Variant:_1TBS_(OTBS)) (OTBS) for brackets. Simply, it is referring to a coding style where the opening brace for a code block follows its corresponding statement or declaration __on the same line__.
+We adhere to the [_one true brace style_](https://en.wikipedia.org/wiki/Indentation_style#Variant:_1TBS_(OTBS)) (OTBS) for brackets. OTBS means that the opening brace for a code block follows its corresponding statement or declaration __on the same line__.
 
 E.g.
 ```typescript
