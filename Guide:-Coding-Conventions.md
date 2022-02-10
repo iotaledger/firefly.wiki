@@ -1,4 +1,4 @@
-:information_source: This wiki page details the coding conventions that the Firefly team adheres to. It is a continuous work-in-progress.
+:information_source: This wiki page details the coding conventions that the Firefly team adheres to. It is a continuous work-in-progress (see current status [here](https://github.com/iotaledger/firefly/issues/2287)).
 
 ## 📏 General Rules
 ### Formatting
