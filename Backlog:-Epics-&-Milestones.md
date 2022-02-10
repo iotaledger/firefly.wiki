@@ -6,7 +6,7 @@
 | - | - | - | - | - |
 | E1 | [Software Quality](#E1-Software-Quality) | @Tuditi, @Matt  | Continuous Improvement | |
 | E2 | [Security](#E2-Security) | @Nicole | Continuous Improvement | |
-| E3 | [User Accessibility](#E3-User-Accessibility) | Jean Ribeiro | Continuous Improvement | |
+| E3 | [User Accessibility](#E3-User-Accessibility) | @Jean | Continuous Improvement | |
 | E4 | [Developer Experience](#E4-Developer-Experience) | ? | Continuous Improvement | |
 | E5 | [Regular Release](#E5-Regular-Release) | @Nicole | Continuous Releases | |
 | E6 | [Staking](#E6-Staking) | @Matt | Ongoing Product | |
