@@ -34,11 +34,17 @@ function getStrongholdStatus() {
 }
 ```
 
-The only circumstances where curly brackets can be omitted are when...
+The only circumstances where curly brackets __may__ be omitted are when...
 - __an anonymous callback or lambda function is being defined__, e.g.
     ```typescript
-    account.messages.filter((message) => !message.unconfirmed)
-                                         ^--          
+    // bad (excessive)
+    account.messages.filter((message) => {
+        return !message.confirmed
+    })
+
+    // good (concise)
+    accounts.messages.filter((message) => !message.confirmed)
+                                          ^--
     ```
 - __handling a (simple) `case` inside of a `switch` statement__, e.g.
     ```typescript
