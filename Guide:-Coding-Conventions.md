@@ -749,6 +749,8 @@ const MAX_NUM_IOTAS = 2_779_530_283_277_761
 #### Enumerations
 Enumerations are objects that define one or more variants of a certain type. 
 
+:warning: Enums __must__ be stored within the `typings/` directory within a module.
+
 __Define an enumeration__, e.g.
 ```typescript 
 enum ProfileType {
@@ -779,9 +781,74 @@ Errors are extension objects of the underlying `Error` type that are correspond 
 _WIP_
 
 #### Functions
-Functions are callable objects that perform some type of operation.
+Functions are callable objects that perform some type of operation; they are the building blocks of our application. As such, we have different ways that we use them, which should each be defined.
 
-_WIP_
+##### Regular Functions
+These are the most common type of function that we write. They are used in Svelte components, library files, and other places in our applcation.
+
+They have the following rules:
+- All regular functions __must__ be declared with the `function` keyword
+- All regular function signatures __must__ be explicitly typed
+
+E.g.
+```typescript
+export function generateRandomInteger(lowerBound: number, upperBound: number): number {
+	return Math.floor(Math.random() * (upperBound - lowerBound) + lowerBound)
+}
+```
+
+##### Anonymous Functions
+These are small, unnamed functions that we typically use as callbacks, lambdas, etc.
+
+They have the following rules:
+- All anonymous functions __should__ be in the ES6 arrow-style syntax; __do NOT__ use the  `function` keyword*
+- Any anonymous function __may__ be explicitly typed (usually if type is a non-primitive)
+
+\* The exception to this is when you pass a regular function to a higher-order function.
+
+E.g.
+```typescript
+// bad
+let pollInterval = setInterval(async function {
+   await pollNetworkStatusInternal()
+}, DEFAULT_NETWORK_STATUS_POLL_INTERVAL)
+
+// good
+let pollInterval = setInterval(async () => pollNetworkStatusInternal(), DEFAULT_NETWORK_STATUS_POLL_INTERVAL)
+```
+
+##### Wrapper Functions
+These are the functions that internally access the `api` object, which contains the API methods for `wallet.rs`.
+
+They have the following rules:
+- All wrapper functions __must__ be declared with the `function` keyword
+- All wrapper functions __must__ be explicitly typed
+- All wrapper functions __must__ return a `Promise`-based type
+- All wrapper functions __must__ allow for optional callbacks (e.g. `onSuccess`, `onError`)
+
+E.g.
+```typescript
+async function getNodeInfo(
+	accountId: string,
+	url?: string,
+	auth?: NodeAuth
+): Promise<NodeInfo> {
+    // validate args
+		
+	return new Promise<NodeInfo>((resolve, reject) => {
+		api.getNodeInfo(accountId, url, auth, {
+			onSuccess(response: Event<NodeInfo>) {
+				resolve(response.payload)
+			},
+			onError(err: ErrorEventPayload) {
+				reject(err)
+			}
+		})
+	})
+}
+```
+
+ℹ Responses are validated in the `onMessage` callback with the `Validator` class.
 
 #### Interfaces
 Interfaces are objects that declare a collection of related functions. 
@@ -849,3 +916,8 @@ describe('File: the-file.ts', () => {
 
 ##### Mocking
 _WIP_
+
+#### Types
+Types are definitions of how some piece of data should be shaped, what is inside of it, etc. 
+
+:warning: Types __must__ be stored within the `typings/` directory within a module.
