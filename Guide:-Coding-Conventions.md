@@ -749,7 +749,7 @@ const MAX_NUM_IOTAS = 2_779_530_283_277_761
 #### Enumerations
 Enumerations are objects that define one or more variants of a certain type. 
 
-:warning: Enums __must__ be stored within the `typings/` directory within a module.
+:warning: Enums __must__ be stored within the `typings/` directory of a module.
 
 __Define an enumeration__, e.g.
 ```typescript 
@@ -920,4 +920,4 @@ _WIP_
 #### Types
 Types are definitions of how some piece of data should be shaped, what is inside of it, etc. 
 
-:warning: Types __must__ be stored within the `typings/` directory within a module.
+:warning: Types __must__ be stored within the `typings/` directory of a module.
