@@ -833,8 +833,8 @@ async function getNodeInfo(
 	url?: string,
 	auth?: NodeAuth
 ): Promise<NodeInfo> {
-    // validate args
-		
+	// validate args
+
 	return new Promise<NodeInfo>((resolve, reject) => {
 		api.getNodeInfo(accountId, url, auth, {
 			onSuccess(response: Event<NodeInfo>) {
@@ -848,7 +848,7 @@ async function getNodeInfo(
 }
 ```
 
-ℹ Responses are validated in the `onMessage` callback with the `Validator` class.
+ℹ Responses are validated in the `onMessage` callback via the `Validator` class.
 
 #### Interfaces
 Interfaces are objects that declare a collection of related functions. 
