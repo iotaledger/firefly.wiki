@@ -180,7 +180,7 @@
 | M1 | [Single account view for existing application](https://github.com/iotaledger/firefly/milestone/18) | @Begona |@Begona| @Janis | High | None |
 | M2 | Improve navigation and menus for Stardust | ? | ? | @Janis | High| M1 |
 | M3 | Initial notification system | ? | ? | @Janis | Low | M1 |
-| M4 | Modify existing send and receive flows for IOTA | ? | ? | @Janis | High | None |
+| M4 | [Modify existing send and receive flows for IOTA](https://github.com/iotaledger/firefly/milestone/22) | ? | ? | @Janis | High | None |
 | M5 | Integrate wallet.rs / DB migration | ? | ? | ? | High| wallet.rs|
 | M6 | Single address per account / balance migration | ? | ? | ? | High | M5 |
 | M7 | Shimmer, devnet and private network integration | ? | ? | ? | High | M5 |
