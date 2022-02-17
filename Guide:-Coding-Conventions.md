@@ -776,7 +776,7 @@ switch(profileType) {
 ```
 
 #### Errors
-Errors are extension objects of the underlying `Error` type that are correspond to domain-specific operations (e.g. attemping to unlock Stronghold with an invalid password, trying to query node information when the network is down).
+Errors are objects extending the `Error` type that are correspond to domain-specific operations (e.g. attemping to unlock Stronghold with an invalid password, trying to query node information when the network is down).
 
 _WIP_
 
@@ -919,9 +919,30 @@ describe('File: the-file.ts', () => {
 ```
 
 ##### Mocking
-_WIP_
+Mocks are files that imitate objects or functionality for the sake of testing something. There may be different requirements per whatever it is that is being mocked or will be using the mock, so they may not necessarily all look the same.
+
+To use a mock, simply import it at the beginning of a test file. E.g.
+```typescript
+import './mocks/i18n'
+import './mocks/matchMedia'
+
+describe('File: ...', () => {
+	// ...
+})
+```
 
 #### Types
-Types are definitions of how some piece of data should be shaped, what is inside of it, etc. 
+Types are definitions of how some piece of data should be shaped, what is inside of it, e.g.
+```typescript
+type Node {
+	url: string  
+	auth?: NodeAuth  
+	network?: Network  
+	isPrimary?: boolean  
+	isDisabled?: boolean
+}
+```
+
+It is good practice to explicitly define types for data even if it is simply a `number` or `string`, particularly if it is something within our domain. The largest benefit is that if the type were to change at a later point it would be much easier to implement as it only be wherever the type definition is.
 
 :warning: Types __must__ be stored within the `typings/` directory of a module.
