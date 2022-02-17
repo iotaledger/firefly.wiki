@@ -457,7 +457,7 @@ Although these four usages cover our needs well, there are a few more available 
 ### Comments
 > Every time you express yourself in code, you should pat yourself on the back. Everytime you write a comment, you should grimace and feel the failure of your ability of expression.
 
-In general it is preferable to avoid writing comments, especially if there is a way to __cleanly express the logic with the code itself__.
+In general it is preferable to avoid writing comments, especially if there is a way to __cleanly express the logic with the code itself__ (aka [_self-documenting code_](https://en.wikipedia.org/wiki/Self-documenting_code)).
 
 We adhere to the following rules about comments:
 - __Do NOT write comments that are noisy or state the obvious__, e.g.
