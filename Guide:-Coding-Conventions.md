@@ -797,7 +797,7 @@ They have the following rules:
 E.g.
 ```typescript
 export function generateRandomInteger(lowerBound: number, upperBound: number): number {
-	return Math.floor(Math.random() * (upperBound - lowerBound) + lowerBound)
+    return Math.floor(Math.random() * (upperBound - lowerBound) + lowerBound)
 }
 ```
 
@@ -814,7 +814,7 @@ E.g.
 ```typescript
 // bad
 let pollInterval = setInterval(async function {
-   await pollNetworkStatusInternal()
+    await pollNetworkStatusInternal()
 }, DEFAULT_NETWORK_STATUS_POLL_INTERVAL)
 
 // good
@@ -833,22 +833,22 @@ They have the following rules:
 E.g.
 ```typescript
 async function getNodeInfo(
-	accountId: string,
-	url?: string,
-	auth?: NodeAuth
+    accountId: string,
+    url?: string,
+    auth?: NodeAuth
 ): Promise<NodeInfo> {
-	// validate args
-
-	return new Promise<NodeInfo>((resolve, reject) => {
-		api.getNodeInfo(accountId, url, auth, {
-			onSuccess(response: Event<NodeInfo>) {
-				resolve(response.payload)
-			},
-			onError(err: ErrorEventPayload) {
-				reject(err)
-			}
-		})
-	})
+    // validate args
+    
+    return new Promise<NodeInfo>((resolve, reject) => {
+        api.getNodeInfo(accountId, url, auth, {
+            onSuccess(response: Event<NodeInfo>) {
+                resolve(response.payload)
+            },
+            onError(err: ErrorEventPayload) {
+                reject(err)
+            }
+        })
+    })
 }
 ```
 
@@ -935,11 +935,11 @@ describe('File: ...', () => {
 Types are definitions of how some piece of data should be shaped, what is inside of it, e.g.
 ```typescript
 type Node {
-	url: string  
-	auth?: NodeAuth  
-	network?: Network  
-	isPrimary?: boolean  
-	isDisabled?: boolean
+    url: string  
+    auth?: NodeAuth  
+    network?: Network  
+    isPrimary?: boolean  
+    isDisabled?: boolean
 }
 ```
 
