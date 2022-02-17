@@ -781,7 +781,11 @@ Errors are extension objects of the underlying `Error` type that are correspond 
 _WIP_
 
 #### Functions
-Functions are callable objects that perform some type of operation; they are the building blocks of our application. As such, we have different ways that we use them, which should each be defined.
+Functions are callable objects that perform some type of operation; they are the building blocks of our application. As such, we have different ways that we use them.
+
+There are some general considerations we should all keep in mind when writing functions:
+- __They should be small and contained__. When functions have lots of code that is doing many different things, it is hard to navigate and reason about, ultimately making it hard to debug problems or add new features. It is most likely best that the function be refactored into multiple smaller functions within a larger one.
+- __They should contain little-to-no [side-effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science))__. These also make code difficult to debug, extend or test, simply because you cannot be sure that a function did __only__ what it said it was going to do. We should apply a more functional-style of programming, the idea being mainly that functions simply (and _deterministically_) return outputs as a result of some input (i.e. [_pure functions_](https://en.wikipedia.org/wiki/Pure_function)).
 
 ##### Regular Functions
 These are the most common type of function that we write. They are used in Svelte components, library files, and other places in our applcation.
