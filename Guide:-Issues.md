@@ -72,6 +72,9 @@ Labels for each of the platforms we build an application for:
 
 ### Context Labels
 Labels for each of the contexts of the application:
+* `context:onboarding`: Onboarding
+* `context:navigation`: Navigation
+* `context:settings`: Settings
 * `context:wallet`: Wallet tab
 * `context:staking`: Staking tab
 * `context:voting`: Voting tab
