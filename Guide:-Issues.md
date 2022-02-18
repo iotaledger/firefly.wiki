@@ -70,6 +70,12 @@ Labels for each of the platforms we build an application for:
 * `platform:mobile`: Mobile application
 * `platform:web`: Web application
 
+### Context Labels
+Labels for each of the contexts of the application:
+* `context:wallet`: Wallet tab
+* `context:staking`: Staking tab
+* `context:voting`: Voting tab
+
 ### Priority Labels
 Priority labels describe the immediacy of attention required for issues and PRs:
 * `priority:1`: Priority level 1
