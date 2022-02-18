@@ -49,20 +49,20 @@ Use the below matrix to help you determine the priority level of an issue:
 ## Issue Labels
 Please ensure all issues have a _**type**_ label, additional labels can be added where deemed appropriate.
 
-### Task Labels
+### Type Labels
 Type labels describe the type of work in the issue or PR:
-* `task:chore`: Housekeeping-like tasks such as modifying dependencies
-* `task:documentation`: Add or update documentation
-* `task:enhancement`: Enhancement of an existing feature
-* `task:feature`: Adding a new feature or functionality
-* `task:fix`: Fix for a bug
-* `task:hotfix`: Hotfix for a bug
-* `task:refactor`: Refactoring existing code
-* `task:tests`: Add or modify tests
-* `task:ux:concept`: To design concepts as part of discovery
-* `task:ux:design`: To design part of the product
-* `task:ux:support`: To support developer implementing a design
-* `task:ux:validation`: To validate previous designs
+* `type:chore`: Housekeeping-like tasks such as modifying dependencies
+* `type:documentation`: Add or update documentation
+* `type:enhancement`: Enhancement of an existing feature
+* `type:feature`: Adding a new feature or functionality
+* `type:fix`: Fix for a bug
+* `type:hotfix`: Hotfix for a bug
+* `type:refactor`: Refactoring existing code
+* `type:tests`: Add or modify tests
+* `type:ux:concept`: To design concepts as part of discovery
+* `type:ux:design`: To design part of the product
+* `type:ux:support`: To support developer implementing a design
+* `type:ux:validation`: To validate previous designs
 
 ### Platform Labels
 Labels for each of the platforms we build an application for:
@@ -89,7 +89,7 @@ Status labels help to describe the decision state of the issue or pull request:
 * `status:wontfix`: This issue will not be worked on
 
 ### Package Labels
-We can label the scope of the issue or PR:
+We can label the package the of the issue or PR has changes in:
 * `package:backend`: Affects shared package
 * `package:core`: Affects shared package
 * `package:common`: Affects shared package
@@ -106,12 +106,13 @@ Labels for each of the operating systems we support can be used to add further c
 * `os:windows`: Affects windows
 
 ### Scope
+Additional scope labels
 * `scope:ci`: Affects CI tasks
 * `scope:dependencies`: Affects dependencies
 * `scope:ledger`: Affects ledger
 * `scope:security`: Affects security
 
-## Auxiliary Labels
+### Auxiliary Labels
 Other labels not related to development tasks:
 * `bug report`: Something isn't working as intended and needs investigating or fixing
 * `support request`: Support request from user
