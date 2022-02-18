@@ -82,6 +82,7 @@
 | - | - | - | - | - | :-: | - |
 | M1 | [Continuously improve developer experience](https://github.com/iotaledger/firefly/milestone/6) ||| N/A | Continuous | N/A |
 | M2 | [Improve developer onboarding](https://github.com/iotaledger/firefly/milestone/7) ||| N/A | Low | N/A |
+| M3 | [Incorporate UX into Firefly methodology](https://github.com/iotaledger/firefly/milestone/24) | @Nicole ||| @Janis | High | |
 
 <details>
 <summary>Closed milestones</summary>
