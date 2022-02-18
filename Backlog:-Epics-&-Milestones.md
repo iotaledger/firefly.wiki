@@ -11,7 +11,7 @@
 | E5 | [Regular Release](#E5-Regular-Release) | @Nicole | Continuous Releases | |
 | E6 | [Staking](#E6-Staking) | @Matt | Ongoing Product | |
 | E7 | [Governance & Voting](#E7-Governance-amp-Voting) | @Begona |  Ongoing Product | |
-| E8 | [Mobile 1.0.0](#E8-Mobile-100) | @Charlie, @Nicole | New Platform Release | |
+| E8 | [Mobile 1.0.0](#E8-Mobile-100) | @Nicole | New Platform Release | |
 | E9 | [Web 1.0.0](#E9-Web-100) | @Matt | New Platform Release | |
 | E10 | [Stardust](#E10-Stardust) | @Charlie, @Nicole| Major Upgrade | |
 
