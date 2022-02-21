@@ -51,13 +51,13 @@ As a prerequisite to the release process, both the branching strategy and PR man
 ## 1. PR freeze & release branch
 When the regular release process is initiated, the first step is to issue a PR freeze (on the develop branch) to all the maintainers. This will be a simple reminder to tell them that no more PRs will be merged into develop after a given time, until the release branch has been created.
 
-*This includes all scopes in the same repository, as the code is closely linked for all platforms.*
+*This includes all PR regardless of specific target platform, as the code is closely linked for all platforms.*
 
 > Usually the release branch will be created in a short time afterwards. But, if it is deemed necessary, it can be decided on a release basis that we will postpone the creation of a release branch until an important PR is merged into develop. The PR freeze will remain for non-important PRs, and they can be marked with the `donotmerge` label as a reminder.
 
 We will then create the release branch with the following branch naming convention `release/<platform>-<version>`; and the PR freeze will be lifted.
 
-Then we will increment the version number in the `package.json` file.
+Then we will increment the minor version number in the `package.json` file.
 
 ## 2. Internal testing
 Once the release branch has been created, as a team we can all build the release branch locally, and test all the core functionality of the application. Testing of additional functionality will be based, on what features have be added or changed in this version. 
@@ -89,7 +89,9 @@ If fixes are needed berfore a release, they can be created as PRs targeting the 
 
 ## 6. Merge & production release
 After sufficient beta testing and fixes have been merged into the release branch. We may then release the application as production ready. This involves:
-* Merging the release branch into both `main` and `develop` branch (do not use squash and merge at this point as we will loose the commit history used for the changelog)
+* Merging the release branch into both `main` and `develop` branch 
+    * Do **not** use squash and merge at this point as we will loose the commit history used for the changelog
+    * Do **not** delete the release branch, as it will be used as the base for hotfixes in the future
 * Creating a tag on the main branch with following naming convention `<platform>-<version>` and pushing to the GH repo
 * Production build automatically starts using GH action when the tag is pushed
 * Once the production build is finished a draft release is generated in GH
