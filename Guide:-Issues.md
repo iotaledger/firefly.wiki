@@ -50,7 +50,7 @@ Use the below matrix to help you determine the priority level of an issue:
 Please ensure all issues have a _**type**_ label, additional labels can be added where deemed appropriate.
 
 ### Type Labels
-Type labels describe the type of work in the issue or PR:
+Type labels describe the kind of workbeing done in the issue or PR:
 * `type:chore`: Housekeeping-like tasks such as modifying dependencies
 * `type:documentation`: Add or update documentation
 * `type:enhancement`: Enhancement of an existing feature
@@ -65,13 +65,13 @@ Type labels describe the type of work in the issue or PR:
 * `type:ux:validation`: To validate previous designs
 
 ### Platform Labels
-Labels for each of the platforms we build an application for:
+Platform labels indicate if this issue or PR is for a specific platform:
 * `platform:desktop`: Desktop application
 * `platform:mobile`: Mobile application
 * `platform:web`: Web application
 
 ### Context Labels
-Labels for each of the contexts of the application:
+Context labels indicate which part of the application this issue or PR is about:
 * `context:onboarding`: Onboarding
 * `context:navigation`: Navigation
 * `context:settings`: Settings
@@ -98,7 +98,7 @@ Status labels help to describe the decision state of the issue or pull request:
 * `status:wontfix`: This issue will not be worked on
 
 ### Package Labels
-We can label the package the of the issue or PR has changes in:
+Package labels can be used if you want to indicate which areas of the code base have been affected; useful for refactoring tasks:
 * `package:backend`: Affects shared package
 * `package:core`: Affects shared package
 * `package:common`: Affects shared package
@@ -107,7 +107,7 @@ We can label the package the of the issue or PR has changes in:
 * `package:shared`: Affects shared package
 
 ### OS Labels
-Labels for each of the operating systems we support can be used to add further context:
+Labels for each of the OS we support can be used to add further context; specifically if a bug is only affecting some operating systems:
 * `os:android`: Affects Android
 * `os:ios`: Affects
 * `os:linux`: Affects Linux
@@ -115,7 +115,7 @@ Labels for each of the operating systems we support can be used to add further c
 * `os:windows`: Affects windows
 
 ### Scope
-Additional scope labels
+Additional scope labels:
 * `scope:ci`: Affects CI tasks
 * `scope:dependencies`: Affects dependencies
 * `scope:ledger`: Affects ledger
@@ -140,12 +140,12 @@ Close an issue and guide author to correct place; if:
 * The issue is a feature requests, feedback, or general discussions
 * The issue is a disclosure of a security vulnerability
 
-Close an issue labeled feat, enhancement, refactor or chore; if:
+Close a task issue labeled feat, enhancement, refactor or chore etc.; if:
 * The task has been completed and associated PR has been merged
 * The task will no longer be completed and deemed unnecessary
 * The task is a duplicate of an existing issue
 
-Close an issue labeled bug; if:
+Close an issue labeled bug report; if:
 * The bug has been fixed and associated PR has been merged
 * The bug will not be fixed
 * The investigation is complete and bug is deemed not repeatable
