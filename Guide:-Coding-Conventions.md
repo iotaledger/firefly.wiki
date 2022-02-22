@@ -610,7 +610,32 @@ import { asyncGetNodeInfo, wallet } from '@common/wallet'
 :warning: It is unclear at the moment how or if this will be automatically enforced. 
 
 ### Reactivity
-_WIP_
+
+At the heart of Svelte is a powerful system of reactivity for keeping the DOM in sync with your application state — for example, in response to an event. This section describes our approach to reactive stores throughout the codebase. We use a cool feature where we can assign a store value (app state) to a local variable, and thanks to Svelte reactivity all our markup and reactive dependencies are updated in **Svelte Components**. 
+
+We don't enforce it, since store variables are handled differently in regular typescript files. But we will show the approach we prefer in Svelte components. Feel free to test the code on the [Svelte Playground](https://svelte.dev/tutorial/auto-subscriptions)!
+
+```typescript
+<script>
+    import { writable } from 'svelte/store'
+
+    const count = writable(0)
+    
+    $: double = $count * 2
+
+    function increment() {
+        $count += 1
+    }
+</script>
+
+<h1>
+    The count is {$count}
+    The double is {double}
+</h1>
+<button on:click={increment}>
+    Click to update count!
+</button>
+```
 
 ### Styling
 #### Tailwind
