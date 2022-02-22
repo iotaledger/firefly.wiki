@@ -31,29 +31,7 @@ All members of the core firefly team are responsible for managing issues. If an 
 The bug management process is to be followed when an issue is raised on GitHub that has the label `type:bug` or an existing issue has been given the label `type:bug`.
 
 ## High Level Overview
-```mermaid
-  graph LR;
-      A(New bug report);
-      B[Assess];
-      C[Triage];
-      D[Categorise];
-      E[Prioritise];
-      F[Assign];
-      G[Fix];
-      H(Close);
-      
-      A-->B-->C-->D-->E-->F-->G-->H;
-      B-->H;
-      C-->H;
-```
-
-```mermaid
-  graph TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
-```
+![Bug Triage Process - HLD](https://user-images.githubusercontent.com/89913787/137463340-8bd8b95c-7dd6-4d36-96f1-8fd4af17643b.png)
 
 The above diagram details the high level overview of the bug management processes:
 1. Asses whether the issue issue is a valid.
