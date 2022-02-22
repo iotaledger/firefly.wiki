@@ -611,9 +611,9 @@ import { asyncGetNodeInfo, wallet } from '@common/wallet'
 
 ### Reactivity
 
-At the heart of Svelte is a powerful system of reactivity for keeping the DOM in sync with your application state — for example, in response to an event. This section describes our approach to reactive stores throughout the codebase. We use a cool feature where we can assign a store value (app state) to a local variable, and thanks to Svelte reactivity all our markup and reactive dependencies are updated in **Svelte Components**. 
+At the heart of Svelte is a powerful system of reactivity for keeping the DOM in sync with the application state — for example, in response to an event. This section describes our approach to  throughout the codebase. Reactive stores (a language feature) assign a store value (app state) to a local variable, and thanks to Svelte reactivity all the markup and reactive dependencies are updated in **Svelte Components**. 
 
-We don't enforce it, since store variables are handled differently in regular typescript files. But we will show the approach we prefer in Svelte components. Feel free to test the code on the [Svelte Playground](https://svelte.dev/tutorial/auto-subscriptions)!
+It's not enforced, since store variables are handled differently in regular typescript files. However, the following approach is preferred in Svelte components. Feel free to test the code on the [Svelte Playground](https://svelte.dev/tutorial/auto-subscriptions)!
 
 ```typescript
 <script>
