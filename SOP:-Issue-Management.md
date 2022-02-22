@@ -31,6 +31,18 @@ All members of the core firefly team are responsible for managing issues. If an 
 The bug management process is to be followed when an issue is raised on GitHub that has the label `type:bug` or an existing issue has been given the label `type:bug`.
 
 ## High Level Overview
+```flow
+st=>start: Start
+e=>end: End
+op=>operation: My Operation
+op2=>operation: lalala
+cond=>condition: Yes or No?
+
+st->op->op2->cond
+cond(yes)->e
+cond(no)->op2
+```
+
 ![Bug Triage Process - HLD](https://user-images.githubusercontent.com/89913787/137463340-8bd8b95c-7dd6-4d36-96f1-8fd4af17643b.png)
 
 The above diagram details the high level overview of the bug management processes:
