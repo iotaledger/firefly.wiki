@@ -166,3 +166,8 @@ yarn ios:update
 
 # Web Extension 🔌
 _WIP_
+
+# Ledger Simulator :bank:
+_WIP_
+
+The IOTA Foundation created a simulator to test out development with ledger easily. More information can be found [here](https://github.com/iotaledger/ledger-iota-app).
