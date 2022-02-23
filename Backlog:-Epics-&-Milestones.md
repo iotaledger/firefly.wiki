@@ -6,7 +6,7 @@
 | - | - | - | - | - |
 | E1 | [Software Quality](#E1-Software-Quality) | @Tuditi, @Matt  | Continuous Improvement | |
 | E2 | [Security](#E2-Security) | @Nicole | Continuous Improvement | |
-| E3 | [User Accessibility](#E3-User-Accessibility) | @Jean | Continuous Improvement | |
+| E3 | [User Experience](#E3-User-Experience) | | Continuous Improvement | |
 | E4 | [Developer Experience](#E4-Developer-Experience) | ? | Continuous Improvement | |
 | E5 | [Regular Release](#E5-Regular-Release) | @Nicole | Continuous Releases | |
 | E6 | [Staking](#E6-Staking) | @Matt | Ongoing Product | |
@@ -61,11 +61,12 @@
 
 </details>
 
-## E3. User Accessibility
+## E3. User Experience
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Continuously improve user accessibility](https://github.com/iotaledger/firefly/milestone/14) ||| N/A | Continuous | N/A |
+| M1 | [Continuously improve user experience](https://github.com/iotaledger/firefly/milestone/25) | | | | Continuous | N/A
+| M2 | [Continuously improve user accessibility](https://github.com/iotaledger/firefly/milestone/14) | Jean || N/A | Continuous | N/A |
 
 <details>
 <summary>Closed milestones</summary>
