@@ -1,13 +1,16 @@
 :information_source: This wiki page details the coding conventions that the Firefly team adheres to. It is a continuous work-in-progress (see current status [here](https://github.com/iotaledger/firefly/issues/2287)).
 
 ## 📏 General Rules
+
 ### Formatting
+
 #### Brackets
+
 We adhere to the [_one true brace style_](https://en.wikipedia.org/wiki/Indentation_style#Variant:_1TBS_(OTBS)) (OTBS) for brackets. OTBS means that the opening brace for a code block follows its corresponding statement or declaration __on the same line__.
 
-E.g.
+__Bad__
+
 ```typescript
-// bad
 if (get(is_stronghold_locked))
 {
     // ...
@@ -21,8 +24,11 @@ function getStrongholdStatus()
 {
     // ...
 }
+```
 
-// good
+__Good__
+
+```typescript
 if (get(is_stronghold_locked)) {
                              ^
 } else {
@@ -36,13 +42,16 @@ function getStrongholdStatus() {
 
 The only circumstances where curly brackets __may__ be omitted are when...
 - __an anonymous callback or lambda function is being defined__, e.g.
+
+    __Bad__ (excessive)
     ```typescript
-    // bad (excessive)
     account.messages.filter((message) => {
         return !message.confirmed
     })
+    ```
 
-    // good (concise)
+    __Good__ (concise)
+    ```typescript
     accounts.messages.filter((message) => !message.confirmed)
                                           ^--
     ```
@@ -67,16 +76,19 @@ The only circumstances where curly brackets __may__ be omitted are when...
 #### Commas
 Unless the file in question is of JSON format, we __should__ use [trailing commas](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Trailing_commas) wherever possible in the code. In short trailing commas follow the last item in a larger array, despite not having a following item. The reason for this is to make code more editable when we need to move, add, or remove data from said array.
 
-E.g.
+__Bad__
+
 ```typescript 
-// bad
 const anArray = [
     "string1",
     "string2",
     "string3"
 ]
+```
 
-// good
+__Good__
+
+```typescript
 const anArray = [
     "string1",
     "string2",
@@ -89,14 +101,19 @@ const anArray = [
 
 #### Quotes
 We use __single quotes__ throughout the codebase, e.g.
+
+__Bad__
+
 ```typescript 
-// bad
 enum ProfileType {
     Strongold = "stronghold",
     Ledger = "ledger",
 }
+```
 
-// good
+__Good__
+
+```typescript 
 enum ProfileType {
     Strongold = 'stronghold',
     Ledger = 'ledger',
@@ -109,70 +126,106 @@ We use __double quotes__ only in the following places:
 - HTML elements attributes (purely stylistic as single quotes _are_ supported here)
 
 #### Semicolons
+
 We are choosing to __NOT__ use semicolons anywhere in the code (unless it is SCSS/CSS code as it is hard-requirement of the syntax).
 
 #### Spacing
+
 Spacings are another consideration to make when writing clean code. 
 
 They are used in the following places:
 - __After a comment__, e.g.
+
+    __Bad__
+
     ``` typescript
     //Some useful comment
+    ```
     
+    __Good__
+
+    ```typescript
     // Some useful comment...
       ^
     ```
+
 - __Before and after parentheses for `if` statements__, e.g.
+
+    __Bad__
+
     ```typescript 
-    // bad
     if(get(is_stronghold_locked)){
         // ...
     }
+    ```
 
-    // good
+    __Good__
+
+    ```typescript 
     if (get(is_stronghold_locked)) {
       ^                         ^
     }
     ```
+
 - __Before and after parentheses for `for` loops__, e.g.
+
+    __Bad__
+
     ```typescript 
-    // bad
     for(int i = 0; i < messages.length; i++){
         // ...
     }
+    ```
 
-    // good
+    __Good__
+
+    ```typescript
     for (int i = 0; i < messages.length; i++) {
        ^                                     ^
     }
     ```
+
 - __Before and after parentheses for `switch` statements__, e.g.
+    
+    __Bad__
+
     ```typescript 
-    // bad
     switch(ledgerDeviceStatus){
         // ...
     }
+    ```
           
-    // good
+    __Good__
+    ```typescript 
     switch (ledgerDeviceStatus) {
           ^                    ^ 
     }
     ```
 - __Inside import statements__, e.g.
-    ```typescript 
-    // bad
-    import {is_stronghold_locked,getStrongholdStatus} from '@common/stronghold'
 
-    // good
+    __Bad__
+
+    ```typescript 
+    import {is_stronghold_locked,getStrongholdStatus} from '@common/stronghold'
+    ```
+
+    __Good__
+
+    ```typescript
     import { is_stronghold_locked, getStrongholdStatus } from '@common/stronghold'
             ^                   ^                   ^
     ```
+
 - __Inside object definitions__, e.g.
-    ```typescript
-    // bad
-    const myObject = {num: 1, str: 'one'}
     
-    // good
+    __Bad__
+
+    ```typescript
+    const myObject = {num: 1, str: 'one'}
+    ```
+
+    __Good__
+    ```typescript
     const myObject = { num: 1, str: 'one' }
                       ^                  ^ 
     
@@ -183,29 +236,39 @@ They are used in the following places:
 :warning: __Do NOT__ use tabs for indentation; use spaces instead.
 
 ### Naming
+
 Naming is perhaps one of the most important skills for writing clean code. Upon first read, a name __should__ indicate to developers the following things:
 - __Why the code exists?__
 - __What is the purpose of the code?__
 - __How is the code used?__
 
 #### General
+
 - __They must be meaningful__, e.g.
+
+    __Bad__
+
     ```typescript
-    // bad
     function isBetween(a1: number, a2: number, a3: number): boolean {
                        ^-          ^-          ^- 
         return a2 <= a1 && a1 <= a3
     }
+    ```
 
-    // good 
+    __Good__
+
+    ```typescript
     function isNumberBetween(value: number, lowerBound: number, upperBound: number): boolean {
                ^-----        ^----          ^---------          ^---------
         return lowerBounds <= value && value <= upperBound
     }
     ```
+
 - __They must be pronounceable__, e.g.
+
+    __Bad__
+
     ```typescript
-    // bad
     export type NetworkSts = {
         mps?: number
         health?: number
@@ -213,8 +276,11 @@ Naming is perhaps one of the most important skills for writing clean code. Upon 
         curMilestone?: number
         nodePlugins?: NodePlugin[]
     }
+    ```
     
-    // good
+    __Good__
+
+    ```typescript
     export type NetworkStatus = {
         messagesPerSecond?: number
         health?: number
@@ -224,25 +290,36 @@ Naming is perhaps one of the most important skills for writing clean code. Upon 
     }
     ```
 - __They must NOT be mental mappings__, e.g.
+
+    __Bad__
+
     ```typescript 
-    // bad
     const ns = getNetworkStatus()
     const nht = getTextForNetworkHealth(ns)
-    
-    // good
+    ```
+
+    __Good__
+
+    ```typescript
     const networkStatus = getNetworkStatus()
     const networkHealthText = getTextForNetworkHealth(networkStatus)
     ```
+
 - __They must NOT add unneeded context__, e.g.
+    
+    __Bad__
+
     ```typescript
-    // bad
     type Profile {
         profileName: string
         profileType: ProfileType
         profileStorageDirectory: string
     }
-    
-    // good
+    ```
+
+    __Good__
+
+    ```typescript
     type Profile {
         name: string
         type: ProfileType
@@ -251,39 +328,53 @@ Naming is perhaps one of the most important skills for writing clean code. Upon 
     ```
 
 #### Acronyms
+
 When a variable name contains an acronym, the first letter __must__ be uppercase and the rest lowercase. This convention creates more readable names particularly in the circumstances where another word follows the acronym.
 
-E.g.
+__Bad__
+
 ```typescript 
-// bad
 type UTXOInput {
    // ... 
 }
+```
 
-// good
+__Good__
+
+```typescript
 type UtxoInput {
     // ...
 }
 ```
 
 #### Booleans
+
 - All objects, functions, stores, i.e. code components of `boolean` type must be prefixed with being verbs (e.g. "is", "are", "has", "will", "can", "should", "must")
+
+    __Bad__
+
     ```typescript
-    // bad
     const enabled = false
-    
-    // good
+    ```
+
+    __Good__
+    ```typescript
     const isEnabled = false
     ```
     
     :information_source: This also pertains to any functions that are of `boolean` type; `isStrongholdLocked()` is more self-documenting than `strongholdLocked()`. 
 
 - All booleans must use _positive_ names
+
+    __Bad__
+
     ```typescript
-    // bad
     const isNotEnabled = false
-    
-    // good
+    ```
+
+    __Good__
+
+    ```typescript
     const isEnabled = false
     ```
 
@@ -524,12 +615,13 @@ We use the following aliases:
     - __Contents__: re-usable Svelte UI components used inside of the route components, e.g. buttons, text, popups
     - __Location__: `packages/shared/components/`
 
-E.g.
+__Bad__
 ```typescript 
-// bad
 import { is_stronghold_locked } from '../../../lib/stronghold/stores'
+```
 
-// good
+__Good__
+```typescript 
 import { is_stronghold_locked } from '@common/stronghold/stores'
 ```
 
