@@ -7,7 +7,7 @@
 | E1 | [Software Quality](#E1-Software-Quality) | @Tuditi, @Matt  | Continuous Improvement | |
 | E2 | [Security](#E2-Security) | @Nicole | Continuous Improvement | |
 | E3 | [User Experience](#E3-User-Experience) | | Continuous Improvement | |
-| E4 | [Developer Experience](#E4-Developer-Experience) | ? | Continuous Improvement | |
+| E4 | [Developer Experience](#E4-Developer-Experience) | @Matt | Continuous Improvement | |
 | E5 | [Regular Release](#E5-Regular-Release) | @Nicole | Continuous Releases | |
 | E6 | [Staking](#E6-Staking) | @Matt | Ongoing Product | |
 | E7 | [Governance & Voting](#E7-Governance-amp-Voting) | @Begona |  Ongoing Product | |
