@@ -764,6 +764,8 @@ At the heart of Svelte is a powerful system of reactivity for keeping the DOM in
 
 It's not enforced, since regular typescript handles store variables differently. However, the following approach is preferred in Svelte components. Feel free to test the code on the [Svelte Playground](https://svelte.dev/tutorial/auto-subscriptions)!
 
+__Preferred__
+
 ```typescript
 <script>
     import { writable } from 'svelte/store'
@@ -786,8 +788,44 @@ It's not enforced, since regular typescript handles store variables differently.
 </button>
 ```
 
-__WIP:
+The same code can be written without using Svelte language features. The following code does the same, albeit being a bit more verbose. This is how store interactions are written in pure typescript. It is accepted, but preference is given to the style described above.
+
+__Alternative__
+
+```typescript
+<script>
+	  import { onDestroy } from 'svelte'
+    import { get, writable } from 'svelte/store'
+
+    const count = writable(0)
+		let double = 0
+
+    function increment() {
+        count.update(n => n + 1)
+    }
+	
+	  const unsubscribe = count.subscribe(() => {
+			double = get(count) * 2
+		})
+		
+		onDestroy(() => {
+			unsubscribe()
+		})
+</script>
+
+<h1>
+    The count is {$count}
+    The double is {double}
+</h1>
+<button on:click={increment}>
+    Click to update count!
+</button>
+```
+
+__WIP__:
  - document subscribe
+ - explain usage `get()` in reactive assignments
+
  
 ### Styling
 
