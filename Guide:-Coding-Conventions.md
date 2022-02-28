@@ -788,7 +788,7 @@ __Preferred__
 </button>
 ```
 
-The same code can be written without using Svelte language features. The following code does the same, albeit being a bit more verbose. This is how store interactions are written in pure typescript. It is accepted, but preference is given to the style described above.
+The same code can be written without using Svelte language features. The following code does the same, albeit being a bit more verbose. This is how store interactions are written in pure typescript. It is accepted, but for **Svelte components** preference is given to the style described above.
 
 __Alternative__
 
