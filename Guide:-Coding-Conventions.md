@@ -886,15 +886,21 @@ import {
 Constants are never-changing values that can be used throughout the entire application (i.e. Svelte UI components and other library files).
 
 For a variable to be a constant, __it must be evaluated at compile-time rather than runtime__. E.g.
+
+__Bad__
+
 ```typescript 
-// bad
 function getMaxNumIotas(): number {
     return someDynamicCalculation()
 }
 
 const MAX_NUM_IOTAS = getMaxNumIotas()
+```
 
-// good
+
+__Good__
+
+```typescript
 const MAX_NUM_IOTAS = 2_779_530_283_277_761
 ```
 
@@ -904,6 +910,7 @@ Enumerations are objects that define one or more variants of a certain type.
 :warning: Enums __must__ be stored within the `typings/` directory of a module.
 
 __Define an enumeration__, e.g.
+
 ```typescript 
 enum ProfileType {
     Stronghold,
@@ -912,6 +919,7 @@ enum ProfileType {
 ```
 
 __Handle different enum cases__, e.g.
+
 ```typescript 
 const profileType = get(active_profile)?.type
 switch(profileType) {
@@ -928,11 +936,13 @@ switch(profileType) {
 ```
 
 #### Errors
+
 Errors are objects extending the `Error` type that are correspond to domain-specific operations (e.g. attemping to unlock Stronghold with an invalid password, trying to query node information when the network is down).
 
 _WIP_
 
 #### Functions
+
 Functions are callable objects that perform some type of operation; they are the building blocks of our application. As such, we have different ways that we use them.
 
 There are some general considerations we should all keep in mind when writing functions:
@@ -940,6 +950,7 @@ There are some general considerations we should all keep in mind when writing fu
 - __They should contain little-to-no [side-effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science))__. These also make code difficult to debug, extend or test, simply because you cannot be sure that a function did __only__ what it said it was going to do. We should apply a more functional-style of programming, the idea being mainly that functions simply (and _deterministically_) return outputs as a result of some input (i.e. [_pure functions_](https://en.wikipedia.org/wiki/Pure_function)).
 
 ##### Regular Functions
+
 These are the most common type of function that we write. They are used in Svelte components, library files, and other places in our applcation.
 
 They have the following rules:
@@ -947,6 +958,7 @@ They have the following rules:
 - All regular function signatures __must__ be explicitly typed
 
 E.g.
+
 ```typescript
 export function generateRandomInteger(lowerBound: number, upperBound: number): number {
     return Math.floor(Math.random() * (upperBound - lowerBound) + lowerBound)
@@ -954,6 +966,7 @@ export function generateRandomInteger(lowerBound: number, upperBound: number): n
 ```
 
 ##### Anonymous Functions
+
 These are small, unnamed functions that we typically use as callbacks, lambdas, etc.
 
 They have the following rules:
@@ -962,18 +975,22 @@ They have the following rules:
 
 \* The exception to this is when you pass a regular function to a higher-order function.
 
-E.g.
+__Bad__
+
 ```typescript
-// bad
 let pollInterval = setInterval(async function {
     await pollNetworkStatusInternal()
 }, DEFAULT_NETWORK_STATUS_POLL_INTERVAL)
+```
 
-// good
+__Good__
+
+```typescript
 let pollInterval = setInterval(async () => pollNetworkStatusInternal(), DEFAULT_NETWORK_STATUS_POLL_INTERVAL)
 ```
 
 ##### Wrapper Functions
+
 These are the functions that internally access the `api` object, which contains the API methods for `wallet.rs`.
 
 They have the following rules:
@@ -983,6 +1000,7 @@ They have the following rules:
 - All wrapper functions __must__ allow for optional callbacks (e.g. `onSuccess`, `onError`)
 
 E.g.
+
 ```typescript
 async function getNodeInfo(
     accountId: string,
@@ -1007,9 +1025,11 @@ async function getNodeInfo(
 ℹ Responses are validated in the `onMessage` callback via the `Validator` class.
 
 #### Interfaces
+
 Interfaces are objects that declare a collection of related functions. 
 
 For example, we can define an `IStrongholdApi` type that declares the API we will use to interact with Stronghold.
+
 ```typescript
 interface IStrongholdApi {
     lock(): Promise<void>
@@ -1025,9 +1045,11 @@ interface IStrongholdApi {
 :x: Interfaces __should NOT__ be used to define a data type; instead use the `type` keyword.
 
 #### Stores
+
 Stores are objects holding arbitrary data that allow for [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) operations. The data can be either per-session or persisted across multiple sessions.
 
 Stores are natively implemented in Svelte and can be used throughout both UI components _and_ other library files. E.g.
+
 ```typescript 
 // in shared/lib/common/stronghold/stores
 const is_stronghold_locked = writable<boolean>(true)
@@ -1046,12 +1068,15 @@ if (!$is_stronghold_locked) {
 ```
 
 #### Tests
+
 Tests are files containing one or more unit tests for functions in its corresponding source code file. The tests within a module form a test suite. It is worth noting that if the filename is `the-file.ts` then its test __should be__ named `the-file.test.ts`.
 
 See the [Testing](https://github.com/iotaledger/firefly/wiki/Guide:-Testing) wiki page for more on how to run tests.
 
 ##### Writing
+
 Most of the test files __should__ have a structure like this:
+
 ```typescript
 import { theFunctionToTest } from '../the-file.ts'
 
@@ -1071,9 +1096,11 @@ describe('File: the-file.ts', () => {
 ```
 
 ##### Mocking
+
 Mocks are files that imitate objects or functionality for the sake of testing something. There may be different requirements per whatever it is that is being mocked or will be using the mock, so they may not necessarily all look the same.
 
 To use a mock, simply import it at the beginning of a test file. E.g.
+
 ```typescript
 import './mocks/i18n'
 import './mocks/matchMedia'
@@ -1084,7 +1111,9 @@ describe('File: ...', () => {
 ```
 
 #### Types
+
 Types are definitions of how some piece of data should be shaped, what is inside of it, e.g.
+
 ```typescript
 type Node {
     url: string  
