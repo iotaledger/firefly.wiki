@@ -794,23 +794,23 @@ __Alternative__
 
 ```typescript
 <script>
-	  import { onDestroy } from 'svelte'
+    import { onDestroy } from 'svelte'
     import { get, writable } from 'svelte/store'
 
     const count = writable(0)
-		let double = 0
+    let double = 0
 
     function increment() {
         count.update(n => n + 1)
     }
 	
-	  const unsubscribe = count.subscribe(() => {
-			double = get(count) * 2
-		})
+    const unsubscribe = count.subscribe(() => {
+	double = get(count) * 2
+    })
 		
-		onDestroy(() => {
-			unsubscribe()
-		})
+    onDestroy(() => {
+	unsubscribe()
+    })
 </script>
 
 <h1>
