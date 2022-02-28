@@ -500,30 +500,39 @@ _WIP_
 
 #### Types
 - All type names __must__ be in `PascalCase`
+
+    __Bad__
+
     ```typescript
-    // good 
     type profile {
         // ...
     }
+    ```
 
-    // good 
+    __Good__
+
+    ```typescript
     type Profile {
          ^
     }
     ```
 
 ### Internationalization
+
 _Internationalization_ refers to designing a product in such a way that it can easily be localized (i.e. _localization_) into a target language. We currently use the [`svelte-i18n`](https://github.com/kaisermann/svelte-i18n) library to handle this functionality. 
 
 :warning: Localization __should__ be used only when dealing with user-facing text; if the user is not intended to see a message or error, then it __does NOT__ need to be localized. 
 
 #### Usage
+
 It is quite easy to use `svelte-i18n` once it has been configured and initialized. We simply import the `localize(...)` function, which allows us to create any localization as long as there is an entry for it in a corresponding `{language}.json` file. 
 
 If the provided path for the locale data __does NOT__ exist, the text will default to English. In the case that the English also __does NOT__ exist, an `undefined` value will be returned.
 
 #### ICU Format
+
 As is the norm for internationalization functionality, we adhere to the widely used [ICU](https://unicode-org.github.io/icu/userguide/icu/i18n.html) (International Components for Unicode) message format for creating better adapted localizations. With it, we can...
+
 - create translations with no dynamic data, e.g.
     ```typescript
     // in en.json
@@ -536,6 +545,7 @@ As is the norm for internationalization functionality, we adhere to the widely u
     // in code
     const text = localize('general.anApple') // "I ate an apple."
     ```
+
 - create translations with simple dynamic data, e.g.
     ```typescript
     // in en.json
@@ -549,6 +559,7 @@ As is the norm for internationalization functionality, we adhere to the widely u
     const text = localize('general.ateDinnerWith', { values: { person: 'Wallet Jesus' }}) // "I ate dinner with Wallet Jesus."
     ```
 - create translations with dynamic amounts, e.g.
+
     ```typescript
     // in en.json
     {
@@ -560,7 +571,9 @@ As is the norm for internationalization functionality, we adhere to the widely u
     // in code
     const text = localize('general.ateAppleCount', { values: { numApples: 100 }}) // "I ate 100 apples."
     ```
+
 - create translations with multiple conditions, e.g.
+
     ```typescript
     // in en.json
     {
@@ -581,11 +594,13 @@ Although these four usages cover our needs well, there are a few more available 
 :warning: Punctuation __may or may NOT__ be used in a locale entry; if relevant, see similar texts to determine if you should use punctuation (e.g. setting description text __does NOT__ use punctuation).
 
 ### Comments
-> Every time you express yourself in code, you should pat yourself on the back. Everytime you write a comment, you should grimace and feel the failure of your ability of expression.
+
+> Every time you express yourself in code, you should pat yourself on the back. Every time you write a comment, you should grimace and feel the failure of your ability of expression.
 
 In general it is preferable to avoid writing comments, especially if there is a way to __cleanly express the logic with the code itself__ (aka [_self-documenting code_](https://en.wikipedia.org/wiki/Self-documenting_code)).
 
 We adhere to the following rules about comments:
+
 - __Do NOT write comments that are noisy or state the obvious__, e.g.
     ```typescript
     // get and check store for if Stronghold is locked
@@ -600,26 +615,30 @@ We adhere to the following rules about comments:
         areDeepLinksEnabled: boolean
     }
     ```
+
 - __Do NOT write `TODO` comments__, e.g.
     ```typescript
     // TODO: Abstract this code and move to wallet.ts
     ```
     
     :information_source: If you find yourself writing `TODO` comments, instead [create a new task](https://github.com/iotaledger/firefly/issues/new?assignees=&labels=&template=create-task.yml&title=%5BTask%5D%3A+) on GitHub or add to your existing task's requirements list.
+
 - __Do NOT write embedded comments__, e.g.
-    - __Bad__
-        ```typescript 
-        function someFunction() { // this function does nothing
-            // ...
-        }
-        ```
-    - __Good__
-        ```typescript
-        // this function does nothing
-        function someFunction() {
-            // ...
-        }
-        ```
+    __Bad__
+    ```typescript 
+    function someFunction() { // this function does nothing
+        // ...
+    }
+    ```
+
+    __Good__
+    ```typescript
+    // this function does nothing
+    function someFunction() {
+       // ...
+    }
+    ```
+
 - __They should be preceded by a blank _without_ a following a blank line__, e.g.
     - __Bad__
         ```typescript 
@@ -637,9 +656,11 @@ We adhere to the following rules about comments:
         ```
 
 ### Path Aliases
+
 Path aliases are useful for avoiding long relative import paths and improving the readability of our import statements. They are used throughout the application (i.e. Svelte UI components and library files).
 
 We use the following aliases:
+
 - `@core`
     - __Contents__: code components used in core functionality of the app, e.g. routing, internationalization (i18n), notifications
     - __Location__: `packages/shared/lib/core/`
@@ -651,16 +672,19 @@ We use the following aliases:
     - __Location__: `packages/shared/components/`
 
 __Bad__
+
 ```typescript 
 import { is_stronghold_locked } from '../../../lib/stronghold/stores'
 ```
 
 __Good__
+
 ```typescript 
 import { is_stronghold_locked } from '@common/stronghold/stores'
 ```
 
 ## 🎨 Svelte UI Components
+
 ### Organization
 
 The organization of a Svelte component **must** start with the script, followed by the markup and the style.
@@ -686,6 +710,7 @@ __Good__
 ```
 
 ### Imports
+
 With clean and easy to read import statements you can quickly see the dependencies of the current code. Make sure you apply following good practices for import statements:
 * There are __no__ unused imports
 * Each import group __must__ be separated by a blank line
@@ -701,6 +726,7 @@ With clean and easy to read import statements you can quickly see the dependenci
 :information_source: To help enforce this import strategy, we should look at something like [`eslint-plugin-import`](https://github.com/import-js/eslint-plugin-import/blob/main/docs/rules/order.md).
 
 __Bad__
+
 ``` typescript
 import { onMount } from 'svelte'
 import { get } from 'svelte/store'
@@ -716,6 +742,7 @@ import { Converter } from '@iota/client'
 ```
 
 __Good__
+
 ```typescript 
 import { onMount } from 'svelte'
 import { get } from 'svelte/store'
@@ -765,16 +792,21 @@ It's not enforced, since regular typescript handles store variables differently.
 ```
 
 ### Styling
+
 #### Tailwind
+
 _WIP_
 
 #### `style` Tag
+
 _WIP_
 
 #### Prettier
+
 There is a [bug](https://github.com/sveltejs/prettier-plugin-svelte/issues/70) in Prettier's Svelte Plugin that replaces nested style and script tags with base58 encoded strings of vanilla JS. Use nested strings in case nested style/script tags are required.
 
 __Bad__
+
 ```svelte
 <iframe
   srcdoc={`
@@ -790,6 +822,7 @@ __Bad__
 ```
 
 __Good__
+
 ```svelte
 <iframe
   srcdoc={`
@@ -805,9 +838,11 @@ __Good__
 ```
 
 ## 📚 TypeScript Library Modules
+
 [Modules](https://www.typescriptlang.org/docs/handbook/modules.html) are composable collections of code components related to a specific concept, entity, functionality, and so on. Code components live in source code files scattered throughout a module.
 
 ### Organization
+
 Modules house various types of code components, namely:
 - `apis` - bridged and exposed relevant `wallet.rs`- _or_ platform-related API functions
 - `constants` - global, never-changing values
@@ -818,6 +853,7 @@ Modules house various types of code components, namely:
 - various smaller business-logic files 
 
 __For smaller modules, each of the above code components will likely be single files__, e.g.
+
 ```
 - stronghold/
     - api.ts
@@ -831,6 +867,7 @@ __For smaller modules, each of the above code components will likely be single f
 ```
 
 __For larger modules, it is better to further separate them into more files__, e.g.
+
 ```
 - network/
     - api/
@@ -857,10 +894,13 @@ __For larger modules, it is better to further separate them into more files__, e
 :information_source: This organizational information is likely to be moved to a different wiki page once more architectural documentation is published.
 
 ### Structure
+
 #### Barrels
+
 A [barrel](https://basarat.gitbook.io/typescript/main-1/barrel) is an intermediary module that rolls up exports from other files and re-exports them. They are the `index.(ts|js)` files that live within modules.
 
 __The functions must be barrel-exported exported within the `index.ts` file__, e.g.
+
 ```typescript 
 // from lib/common/participation
 export * as api from './api'
@@ -873,6 +913,7 @@ export * from './staking'
 ```
 
 __Then they can be used within a UI component or another library file__, e.g.
+
 ```typescript 
 import {
     getParticipationEvents,
@@ -883,6 +924,7 @@ import {
 ```
 
 #### Constants
+
 Constants are never-changing values that can be used throughout the entire application (i.e. Svelte UI components and other library files).
 
 For a variable to be a constant, __it must be evaluated at compile-time rather than runtime__. E.g.
@@ -905,6 +947,7 @@ const MAX_NUM_IOTAS = 2_779_530_283_277_761
 ```
 
 #### Enumerations
+
 Enumerations are objects that define one or more variants of a certain type. 
 
 :warning: Enums __must__ be stored within the `typings/` directory of a module.
