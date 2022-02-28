@@ -379,25 +379,37 @@ type UtxoInput {
     ```
 
 #### Constants
-- All constants __must__ be in `SCREAMING_SNAKE_CASE`
-    ```typescript 
-    // bad
-    const maxNumIotas = 2_779_530_283_277_761
 
-    // good
+- All constants __must__ be in `SCREAMING_SNAKE_CASE`
+
+    __Bad__
+
+    ```typescript 
+    const maxNumIotas = 2_779_530_283_277_761
+    ```
+
+    __Good__
+
+    ```typescript
     const MAX_NUM_IOTAS = 2_779_530_283_277_761
     ```
 
 #### Enumerations
+
 - All enum _and_ enum variant names __must__ be in `PascalCase`
+
+    __Bad__
+
     ```typescript 
-    // bad
     enum profileType {
         stronghold,
         ledger,
     }
-    
-    // good
+    ```
+
+
+    __Good__
+    ```typescript
     enum ProfileType {
          ^      ^
         Stronghold,
@@ -406,15 +418,20 @@ type UtxoInput {
         ^
     }
     ```
+
 - All enum names __must__ be singular
+
+    __Bad__
     ```typescript 
-    // bad
     enum ProfileTypes {
         Stronghold,
         Ledger,
     }
-    
-    // good
+    ```
+
+    __Good__
+
+    ```typescript
     enum ProfileType {
                     ^
         Stronghold,
@@ -423,41 +440,59 @@ type UtxoInput {
     ```
 
 #### Errors
+
 _WIP_
 
 #### Functions
+
 - All function names __must__ be in `camelCase`
+
+    __Bad__
+
     ```typescript
-    // bad
     function Some_Function() {
         // ...
     }
+    ```
 
-    // good
+    __Good__
+
+    ```typescript
     function someFunction() {
              ^
     }
     ```
 
 #### Interfaces
+
 - All interface names __must__ be in `PascalCase` preceded with an `I`
+
+    __Bad__
+
     ```typescript
-    // bad
     interface strongholdApi {
         // ...
     }
+    ```
 
+    __Bad__
+
+    ```typescript
     interface StrongholdApi {
         // ...
     }
+    ```
 
-    // good
+    __Good__
+    
+    ```typescript
     interface IStrongholdApi {
               ^
     }
     ```
 
 #### Stores
+
 - All store names __must__ be in `snake_case`
     ```typescript
     const is_stronghold_locked = writable<boolean>(true)
