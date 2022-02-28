@@ -11,7 +11,7 @@ We adhere to the [_one true brace style_](https://en.wikipedia.org/wiki/Indentat
 __Bad__
 
 ```typescript
-if (get(is_stronghold_locked))
+if (get(isStrongholdLocked))
 {
     // ...
 }
@@ -29,7 +29,7 @@ function getStrongholdStatus()
 __Good__
 
 ```typescript
-if (get(is_stronghold_locked)) {
+if (get(isStrongholdLocked)) {
                              ^
 } else {
        ^
@@ -154,7 +154,7 @@ They are used in the following places:
     __Bad__
 
     ```typescript 
-    if(get(is_stronghold_locked)){
+    if(get(isStrongholdLocked)){
         // ...
     }
     ```
@@ -162,7 +162,7 @@ They are used in the following places:
     __Good__
 
     ```typescript 
-    if (get(is_stronghold_locked)) {
+    if (get(isStrongholdLocked)) {
       ^                         ^
     }
     ```
@@ -206,13 +206,13 @@ They are used in the following places:
     __Bad__
 
     ```typescript 
-    import {is_stronghold_locked,getStrongholdStatus} from '@common/stronghold'
+    import {isStrongholdLocked,getStrongholdStatus} from '@common/stronghold'
     ```
 
     __Good__
 
     ```typescript
-    import { is_stronghold_locked, getStrongholdStatus } from '@common/stronghold'
+    import { isStrongholdLocked, getStrongholdStatus } from '@common/stronghold'
             ^                   ^                   ^
     ```
 
@@ -491,14 +491,8 @@ _WIP_
     }
     ```
 
-#### Stores
-
-- All store names __must__ be in `snake_case`
-    ```typescript
-    const is_stronghold_locked = writable<boolean>(true)
-    ```
-
 #### Types
+
 - All type names __must__ be in `PascalCase`
 
     __Bad__
@@ -602,9 +596,10 @@ In general it is preferable to avoid writing comments, especially if there is a 
 We adhere to the following rules about comments:
 
 - __Do NOT write comments that are noisy or state the obvious__, e.g.
+
     ```typescript
     // get and check store for if Stronghold is locked
-    if (get(is_stronghold_locked)) {
+    if (get(isStrongholdLocked)) {
         // ...
     }
 
@@ -674,13 +669,13 @@ We use the following aliases:
 __Bad__
 
 ```typescript 
-import { is_stronghold_locked } from '../../../lib/stronghold/stores'
+import { isStrongholdLocked } from '../../../lib/stronghold/stores'
 ```
 
 __Good__
 
 ```typescript 
-import { is_stronghold_locked } from '@common/stronghold/stores'
+import { isStrongholdLocked } from '@common/stronghold/stores'
 ```
 
 ## 🎨 Svelte UI Components
@@ -721,7 +716,7 @@ With clean and easy to read import statements you can quickly see the dependenci
   * Third-party imports (e.g. `import { Converter } from '@iota/client'`)
   * Svelte UI components (e.g. `import { Button, Text } from '@components'`)
   * TypeScript `core` modules (e.g. `import { setRoute } from @core/router`)
-  * TypeScript `common` modules (e.g. `import { is_stronghold_locked } from '@common/stronghold/stores'`)
+  * TypeScript `common` modules (e.g. `import { isStrongholdLocked } from '@common/stronghold/stores'`)
 
 :information_source: To help enforce this import strategy, we should look at something like [`eslint-plugin-import`](https://github.com/import-js/eslint-plugin-import/blob/main/docs/rules/order.md).
 
@@ -791,6 +786,9 @@ It's not enforced, since regular typescript handles store variables differently.
 </button>
 ```
 
+__WIP:
+ - document subscribe
+ 
 ### Styling
 
 #### Tailwind
@@ -1086,29 +1084,6 @@ interface IStrongholdApi {
 ```
 
 :x: Interfaces __should NOT__ be used to define a data type; instead use the `type` keyword.
-
-#### Stores
-
-Stores are objects holding arbitrary data that allow for [CRUD](https://en.wikipedia.org/wiki/Create,_read,_update_and_delete) operations. The data can be either per-session or persisted across multiple sessions.
-
-Stores are natively implemented in Svelte and can be used throughout both UI components _and_ other library files. E.g.
-
-```typescript 
-// in shared/lib/common/stronghold/stores
-const is_stronghold_locked = writable<boolean>(true)
-
-// in some *.ts file (library module)
-if (!get(is_stronghold_locked)) {
-    // do something...
-    is_stronghold_locked.set(true)
-}
-
-// in some *.svelte file (UI component)
-if (!$is_stronghold_locked) {
-    // do something...
-    is_stronghold_locked.set(true)
-}
-```
 
 #### Tests
 
