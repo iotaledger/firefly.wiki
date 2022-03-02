@@ -11,9 +11,9 @@
 | E5 | [Release Management](#E5-Release-Management) | @Nicole | Continuous Releases | |
 | E6 | [Staking](#E6-Staking) | @Matt | Ongoing Product | |
 | E7 | [Governance & Voting](#E7-Governance-amp-Voting) | @Begona |  Ongoing Product | |
-| E8 | [Mobile 1.0.0](#E8-Mobile-100) | @Nicole | New Platform Release | |
+| E8 | [Mobile 1.0.0](#E8-Mobile-100) | @Charlie | New Platform Release | |
 | E9 | [Web 1.0.0](#E9-Web-100) | @Matt | New Platform Release | |
-| E10 | [Stardust](#E10-Stardust) | @Charlie, @Nicole| Major Upgrade | |
+| E10 | [Stardust](#E10-Stardust) | @Nicole| Major Upgrade | |
 
 
 ## Closed Epics
@@ -146,7 +146,7 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Mobile 1.0.0-alpha](https://github.com/iotaledger/firefly/milestone/2) | @Nicole | @Amadeo, @Nicole | ? | High | None
+| M1 | [Mobile 1.0.0-alpha](https://github.com/iotaledger/firefly/milestone/2) | @Charlie | @Amadeo, @Nicole, @Charlie | ? | High | None
 | M2 | [Mobile 1.0.0-beta](https://github.com/iotaledger/firefly/milestone/21) | @Charlie | @Amadeo | ? | High | M1
 | M3 | Mobile 1.0.0 release | ? | @Amadeo |? | High | M2
 
