@@ -32,7 +32,7 @@
 | - | - | - | - | - | :-: | - |
 | M1 | [Continuously improve software quality](https://github.com/iotaledger/firefly/milestone/1) | | All | N/a | Continuous | N/a |
 | M4 | [Refactor shared library (phase 2)](https://github.com/iotaledger/firefly/milestone/20) | @Matt | @Matt, @Tuditi  | N/a | Low | M3|
-| M5 | Add unit tests to all libraries ||| N/a | Medium | M3, M4
+| M5 | [Increase test coverage](https://github.com/iotaledger/firefly/milestone/28) | @Matt || N/a | Medium | M3, M4
 
 <details>
 <summary>Closed milestones</summary>
