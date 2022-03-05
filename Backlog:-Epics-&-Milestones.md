@@ -82,7 +82,7 @@
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
 | M1 | [Incorporate UX into Firefly methodology](https://github.com/iotaledger/firefly/milestone/24) | @Nicole || @Janis | High |
-| M2 | [Create Firefly handbook](https://github.com/iotaledger/firefly/milestone/26) | @Matt | @Matt | N/a | High | N/a |
+| M2 | [Create Firefly handbook](https://github.com/iotaledger/firefly/milestone/26) | @maxwellmattryan | @Matt | N/a | High | N/a |
 | M3 | [Continuously improve documentation](https://github.com/iotaledger/firefly/milestone/6) | @Matt || N/a | Continuous | N/a |
 | M4 | [Continuously improve developer environment](https://github.com/iotaledger/firefly/milestone/27) | @Matt || N/a | Continuous | N/a |
 
