@@ -31,7 +31,7 @@
 | ID | Title | Lead | Devs | UX | Priority | Dep'
 | - | - | - | - | - | :-: | - |
 | M1 | [Continuously improve software quality](https://github.com/iotaledger/firefly/milestone/1) | | All | N/a | Continuous | N/a |
-| M2 | [Gather error data automatically](https://github.com/iotaledger/firefly/milestone/13) | @Matt | @Matt @Rajiv | N/a | High | None |
+| M2 | [Gather error data automatically](https://github.com/iotaledger/firefly/milestone/13) | @Matt | @Matt, @Rajiv | N/a | High | None |
 | M3 | [Refactor shared library (phase 1)](https://github.com/iotaledger/firefly/milestone/19) | @Matt | @Matt, @Tuditi | N/a | High | None |
 | M4 | [Refactor shared library (phase 2)](https://github.com/iotaledger/firefly/milestone/20) | @Matt | @Matt, @Tuditi  | N/a | Low | M3|
 | M5 | Add unit tests to all libraries ||| N/a | Medium | M3, M4
@@ -99,7 +99,7 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Standardise regular release process](https://github.com/iotaledger/firefly/milestone/9) | @Nicole | @Nicole @Rajiv | N/a | High | N/A
+| M1 | [Standardise regular release process](https://github.com/iotaledger/firefly/milestone/9) | @Nicole | @Nicole, @Rajiv | N/a | High | N/A
 | M2 | [General improvements for 1.4.0](https://github.com/iotaledger/firefly/milestone/11) | @Nicole |||| None|
 | M3 | General improvements for 1.5.0 ||||| None|
 
@@ -131,8 +131,8 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Initial treasury proposal vote MVP](https://github.com/iotaledger/firefly/milestone/8) | @Begona | @Begona, @David, @Jean |@Valarie | High | EX.M1
-| M2 | Community voting MVP | @Begona |  | @Valerie | Medium | M1 |
+| M1 | [Initial treasury proposal vote MVP](https://github.com/iotaledger/firefly/milestone/8) | @Begona | @Begona, @David, @Jean | @Valarie | High | EX.M1
+| M2 | Community voting MVP | @Begona || @Valerie | Medium | M1 |
 
 <details>
 <summary>Closed milestones</summary>
@@ -164,7 +164,7 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Web 1.0.0-alpha](https://github.com/iotaledger/firefly/milestone/3) | @Matt | @Matt @Jason | ? | Medium | None
+| M1 | [Web 1.0.0-alpha](https://github.com/iotaledger/firefly/milestone/3) | @Matt | @Matt, @Jason | ? | Medium | None
 
 
 <details>
@@ -180,7 +180,7 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' | Phase |
 | - | - | - | - | - | :-: | - | - |
-| M1 | [Single account view for existing application](https://github.com/iotaledger/firefly/milestone/18) | @Begona |@Begona| @Janis | High | None | Development |
+| M1 | [Single account view for existing application](https://github.com/iotaledger/firefly/milestone/18) | @Begona | @Begona | @Janis | High | None | Development |
 | M2 | Improve navigation and menus for Stardust | ? | ? | @Janis | High| M1 | Discovery |
 | M3 | Initial notification system | ? | ? | @Janis | Low | M1 | Discovery |
 | M4 | [Modify existing send and receive flows for IOTA](https://github.com/iotaledger/firefly/milestone/22) | ? | ? | @Janis | High | None |
