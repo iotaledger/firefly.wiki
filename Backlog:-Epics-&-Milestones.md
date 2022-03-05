@@ -164,8 +164,9 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Web 1.0.0-alpha](https://github.com/iotaledger/firefly/milestone/3) | @Matt | @Jason, @Matt | ? | Medium | None
-
+| M1 | [Improve web3 domain knowledge](https://github.com/iotaledger/firefly/milestone/29) || @Jason, @Matt || Medium | N/a |
+| M2 | [Web 1.0.0-alpha](https://github.com/iotaledger/firefly/milestone/3) | @Matt | @Jason, @Matt | @Janis | Low | N/a |
+| M3 | [Web 1.0.0-beta](https://github.com/iotaledger/firefly/milestone/30) | @Matt | @Jason, @Matt | @Janis | Low | M2 |
 
 <details>
 <summary>Closed milestones</summary>
