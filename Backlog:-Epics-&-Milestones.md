@@ -30,11 +30,11 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep'
 | - | - | - | - | - | :-: | - |
-| M1 | [Continuously improve software quality](https://github.com/iotaledger/firefly/milestone/1) | | All | N/A | Continuous | N/A |
-| M2 | [Gather error data automatically](https://github.com/iotaledger/firefly/milestone/13) | @Matt | @Matt @Rajiv | N/A | High | None |
-| M3 | [Refactor shared library (phase 1)](https://github.com/iotaledger/firefly/milestone/19) | @Matt | @Matt @Tuditi | N/A | High | None |
-| M4 | [Refactor shared library (phase 2)](https://github.com/iotaledger/firefly/milestone/20) | @Matt |  | N/A | Low | M3|
-| M5 | Add unit tests to all libraries ||| N/A | Medium | M3, M4
+| M1 | [Continuously improve software quality](https://github.com/iotaledger/firefly/milestone/1) | | All | N/a | Continuous | N/a |
+| M2 | [Gather error data automatically](https://github.com/iotaledger/firefly/milestone/13) | @Matt | @Matt @Rajiv | N/a | High | None |
+| M3 | [Refactor shared library (phase 1)](https://github.com/iotaledger/firefly/milestone/19) | @Matt | @Matt @Tuditi | N/a | High | None |
+| M4 | [Refactor shared library (phase 2)](https://github.com/iotaledger/firefly/milestone/20) | @Matt |  | N/a | Low | M3|
+| M5 | Add unit tests to all libraries ||| N/a | Medium | M3, M4
 
 <details>
 <summary>Closed milestones</summary>
@@ -50,7 +50,7 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Continuously improve security](https://github.com/iotaledger/firefly/milestone/5) | @Nicole || N/A | Continuous | N/A |
+| M1 | [Continuously improve security](https://github.com/iotaledger/firefly/milestone/5) | @Nicole || N/a | Continuous | N/a |
 
 <details>
 <summary>Closed milestones</summary>
@@ -65,8 +65,8 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Continuously improve user experience](https://github.com/iotaledger/firefly/milestone/25) | | | | Continuous | N/A
-| M2 | [Continuously improve user accessibility](https://github.com/iotaledger/firefly/milestone/14) | Jean || N/A | Continuous | N/A |
+| M1 | [Continuously improve user experience](https://github.com/iotaledger/firefly/milestone/25) | | | | Continuous | N/a
+| M2 | [Continuously improve user accessibility](https://github.com/iotaledger/firefly/milestone/14) | Jean || N/a | Continuous | N/a |
 
 <details>
 <summary>Closed milestones</summary>
@@ -81,9 +81,10 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Continuously improve developer experience](https://github.com/iotaledger/firefly/milestone/6) ||| N/A | Continuous | N/A |
-| M2 | [Improve developer onboarding](https://github.com/iotaledger/firefly/milestone/7) ||| N/A | Low | N/A |
+| M1 | [Continuously improve developer experience](https://github.com/iotaledger/firefly/milestone/6) ||| N/a | Continuous | N/a |
+| M2 | [Improve developer onboarding](https://github.com/iotaledger/firefly/milestone/7) ||| N/a | Low | N/a |
 | M3 | [Incorporate UX into Firefly methodology](https://github.com/iotaledger/firefly/milestone/24) | @Nicole || @Janis | High |
+| M4 | [Create Firefly handbook](https://github.com/iotaledger/firefly/milestone/26) | @Matt || N/a Med |
 
 <details>
 <summary>Closed milestones</summary>
@@ -98,7 +99,7 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Standardise regular release process](https://github.com/iotaledger/firefly/milestone/9) | @Nicole | @Nicole @Rajiv | N/A | High | N/A
+| M1 | [Standardise regular release process](https://github.com/iotaledger/firefly/milestone/9) | @Nicole | @Nicole @Rajiv | N/a | High | N/A
 | M2 | [General improvements for 1.4.0](https://github.com/iotaledger/firefly/milestone/11) | @Nicole |||| None|
 | M3 | General improvements for 1.5.0 ||||| None|
 
