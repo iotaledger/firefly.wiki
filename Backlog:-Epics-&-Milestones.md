@@ -4,7 +4,7 @@
 
 | ID | Title | Owner(s) | Type | Open Date |
 | - | - | - | - | - |
-| E1 | [Software Quality](#E1-Software-Quality) | @Tuditi, @Matt  | Continuous Improvement | |
+| E1 | [Software Quality](#E1-Software-Quality) | @Matt, @Tuditi  | Continuous Improvement | |
 | E2 | [Security](#E2-Security) | @Nicole | Continuous Improvement | |
 | E3 | [User Experience](#E3-User-Experience) | @Nicole | Continuous Improvement | |
 | E4 | [Developer Experience](#E4-Developer-Experience) | @Matt | Continuous Improvement | |
@@ -31,7 +31,7 @@
 | ID | Title | Lead | Devs | UX | Priority | Dep'
 | - | - | - | - | - | :-: | - |
 | M1 | [Continuously improve software quality](https://github.com/iotaledger/firefly/milestone/1) | | All | N/a | Continuous | N/a |
-| M2 | [Gather error data automatically](https://github.com/iotaledger/firefly/milestone/13) | @Matt | @Matt, @Rajiv | N/a | High | None |
+| M2 | [Gather error data automatically](https://github.com/iotaledger/firefly/milestone/13) | @Matt | @Amadeo, @Matt, @Rajiv | N/a | High | None |
 | M4 | [Refactor shared library (phase 2)](https://github.com/iotaledger/firefly/milestone/20) | @Matt | @Matt, @Tuditi  | N/a | Low | M3|
 | M5 | Add unit tests to all libraries ||| N/a | Medium | M3, M4
 
@@ -147,7 +147,7 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Mobile 1.0.0-alpha](https://github.com/iotaledger/firefly/milestone/2) | @Charlie | @Amadeo, @Nicole, @Charlie | ? | High | None
+| M1 | [Mobile 1.0.0-alpha](https://github.com/iotaledger/firefly/milestone/2) | @Charlie | @Amadeo, @Charlie, @Nicole | ? | High | None
 | M2 | [Mobile 1.0.0-beta](https://github.com/iotaledger/firefly/milestone/21) | @Charlie | @Amadeo | ? | High | M1
 | M3 | Mobile 1.0.0 release | ? | @Amadeo |? | High | M2
 
@@ -164,7 +164,7 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Web 1.0.0-alpha](https://github.com/iotaledger/firefly/milestone/3) | @Matt | @Matt, @Jason | ? | Medium | None
+| M1 | [Web 1.0.0-alpha](https://github.com/iotaledger/firefly/milestone/3) | @Matt | @Jason, @Matt | ? | Medium | None
 
 
 <details>
