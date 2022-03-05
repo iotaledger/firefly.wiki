@@ -32,8 +32,8 @@
 | - | - | - | - | - | :-: | - |
 | M1 | [Continuously improve software quality](https://github.com/iotaledger/firefly/milestone/1) | | All | N/a | Continuous | N/a |
 | M2 | [Gather error data automatically](https://github.com/iotaledger/firefly/milestone/13) | @Matt | @Matt @Rajiv | N/a | High | None |
-| M3 | [Refactor shared library (phase 1)](https://github.com/iotaledger/firefly/milestone/19) | @Matt | @Matt @Tuditi | N/a | High | None |
-| M4 | [Refactor shared library (phase 2)](https://github.com/iotaledger/firefly/milestone/20) | @Matt |  | N/a | Low | M3|
+| M3 | [Refactor shared library (phase 1)](https://github.com/iotaledger/firefly/milestone/19) | @Matt | @Matt, @Tuditi | N/a | High | None |
+| M4 | [Refactor shared library (phase 2)](https://github.com/iotaledger/firefly/milestone/20) | @Matt | @Matt, @Tuditi  | N/a | Low | M3|
 | M5 | Add unit tests to all libraries ||| N/a | Medium | M3, M4
 
 <details>
