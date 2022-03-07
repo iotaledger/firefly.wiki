@@ -185,14 +185,14 @@
 | M2 | [Improve navigation and menus for Stardust](https://github.com/iotaledger/firefly/milestone/4) | ? | ? | @Janis | High| M1 | Discovery |
 | M3 | [Initial notification system](https://github.com/iotaledger/firefly/milestone/31) | ? | ? | @Janis | Low | M1 | Discovery |
 | M4 | [Modify existing send and receive flows for IOTA](https://github.com/iotaledger/firefly/milestone/22) | ? | ? | @Janis | High | None | Design |
-| M5 | Integrate wallet.rs / DB migration | ? | ? | ? | High| wallet.rs|
-| M6 | Single address per account / balance migration | ? | ? | ? | High | M5 |
-| M7 | Shimmer, devnet and private network integration | ? | ? | ? | High | M5 |
-| M8 | [Support feature blocks / storage deposit](https://github.com/iotaledger/firefly/milestone/23) | ? | ? | @Janis | High | M4, M5 |
-| M9 | Support native tokens | ? | ? | ? | High | M8 |
-| M10 | Support native NFTs | ? | ? | ? | High | M8 |
-| M11 | Support smart tokens | ? | ? | ? | Medium | ? |
-| M12 | Support smart NFTs | ? | ? | ? | Medium | ? |
+| M5 | Integrate wallet.rs / DB migration | ? | ? | ? | High| wallet.rs | Discovery
+| M6 | Single address per account / balance migration | ? | ? | ? | High | M5 | Design
+| M7 | Shimmer, devnet and private network integration | ? | ? | ? | High | M5 | Discovery
+| M8 | [Support feature blocks / storage deposit](https://github.com/iotaledger/firefly/milestone/23) | ? | ? | @Janis | High | M4, M5 | Design
+| M9 | [Support native tokens](https://github.com/iotaledger/firefly/milestones) | ? | ? | ? | High | M8 | Discovery
+| M10 | Support native NFTs | ? | ? | ? | High | M8 | Discovery
+| M11 | Support smart tokens | ? | ? | ? | Medium | ? | Discovery
+| M12 | Support smart NFTs | ? | ? | ? | Medium | ? | Discovery
 
 <details>
 <summary>Closed milestones</summary>
