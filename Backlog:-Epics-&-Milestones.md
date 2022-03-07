@@ -187,7 +187,7 @@
 | M4 | [Modify existing send and receive flows for IOTA](https://github.com/iotaledger/firefly/milestone/22) | ? | ? | @Janis | High | None | Design |
 | M5 | Integrate wallet.rs / DB migration | ? | ? | ? | High| wallet.rs | Discovery
 | M6 | Single address per account / balance migration | ? | ? | ? | High | M5 | Design
-| M7 | Shimmer, devnet and private network integration | ? | ? | ? | High | M5 | Discovery
+| M7 | [Shimmer, devnet and private network integration](https://github.com/iotaledger/firefly/milestone/32) | ? | ? | ? | High | M5 | Discovery
 | M8 | [Support feature blocks / storage deposit](https://github.com/iotaledger/firefly/milestone/23) | ? | ? | @Janis | High | M4, M5 | Design
 | M9 | [Support native tokens](https://github.com/iotaledger/firefly/milestones) | ? | ? | ? | High | M8 | Discovery
 | M10 | Support native NFTs | ? | ? | ? | High | M8 | Discovery
