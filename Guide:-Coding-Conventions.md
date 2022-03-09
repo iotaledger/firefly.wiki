@@ -20,7 +20,7 @@ else
     // ...
 }
        
-function getStrongholdStatus()
+function getStrongholdStatus(): StrongholdStatus
 {
     // ...
 }
@@ -35,7 +35,7 @@ if (get(isStrongholdLocked)) {
        ^
 }
        
-function getStrongholdStatus() {
+function getStrongholdStatus(): StrongholdStatus {
                                ^ 
 }
 ```
@@ -468,7 +468,7 @@ _WIP_
     __Good__
 
     ```typescript
-    function someFunction() {
+    function someFunction(): void {
              ^
     }
     ```
@@ -631,7 +631,7 @@ We adhere to the following rules about comments:
 - __Do NOT write embedded comments__, e.g.
     __Bad__
     ```typescript 
-    function someFunction() { // this function does nothing
+    function someFunction(): void { // this function does nothing
         // ...
     }
     ```
@@ -639,7 +639,7 @@ We adhere to the following rules about comments:
     __Good__
     ```typescript
     // this function does nothing
-    function someFunction() {
+    function someFunction(): void {
        // ...
     }
     ```
@@ -784,7 +784,7 @@ __Preferred__
     
     $: double = $count * 2
 
-    function increment() {
+    function increment(): void {
         $count += 1
     }
 </script>
@@ -810,7 +810,7 @@ __Alternative__
     const count = writable(0)
     let double = 0
 
-    function increment() {
+    function increment(): void {
         count.update(n => n + 1)
     }
 	
