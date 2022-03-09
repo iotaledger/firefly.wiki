@@ -446,11 +446,21 @@ _WIP_
 #### Functions
 
 - All function names __must__ be in `camelCase`
+- All functions must be regular functions, instead of arrow functions
+- An exception to the rule above are one-line functions.
 
     __Bad__
 
     ```typescript
-    function Some_Function() {
+    function Some_Function(): void {
+        // ...
+    }
+    ```
+
+    __Bad__
+
+    ```typescript
+    const Some_Function() = (): void => {
         // ...
     }
     ```
