@@ -28,7 +28,7 @@ Please ensure all PRs have a _**type**_ label, additional labels can be added wh
 * `enhancement`: Enhancement of an existing feature
 * `refactor`: Improvements made to existing code
 * `chore`: Modifies documentation, cleaning dependencies, or other housekeeping-like tasks
-* `bug`: Failure that has been fixed
+* `fix`: Bug, error, or failure that has been fixed
 
 ### Status Labels
 * `do not merge`: Do not merge into any working branches
