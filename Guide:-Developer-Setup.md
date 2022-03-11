@@ -171,3 +171,10 @@ _WIP_
 _WIP_
 
 The IOTA Foundation created a simulator to test out development with ledger easily. More information can be found [here](https://github.com/iotaledger/ledger-iota-app).
+
+# Migration Testing
+
+The following drive folders contain migration seeds from the pre-chrysalis network.
+
+Drive with SW seeds: https://drive.google.com/drive/folders/1rti3LqizsYAW73O4f9fk1-cQ8Iq_w5Lb
+Drive with Ledger seeds
