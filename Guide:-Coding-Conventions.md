@@ -589,6 +589,40 @@ Although these four usages cover our needs well, there are a few more available 
 
 ### Comments
 
+#### TSDoc
+
+We are using [TSDoc](https://tsdoc.org/) for annotating our shared TypeScript library as to generate easy-to-read library specifications.
+
+:warning: TSDoc comments __should__ be used any time code is exported from a module. Internally used code that's contained within the module __should NOT__ have a TSDoc comment.
+
+All TSDoc comments __must__ be concise yet descriptive. It can be challenging to write properly useful information that's not just redundant, repeating what's visible by looking at the code; we want to either provide contextual or insightful information. Additionally, any functions must include extra information for annotating the method name (`@method`), parameter types (`@params`), and return type (`@returns`). 
+
+__Bad__
+
+```typescript
+/**
+ * Get official nodes.
+ */
+export const getOfficialNodes = (type: NetworkType): Node[]
+```
+
+__Good__
+
+```typescript
+/**
+ * Retrieves a list of the official IOTA nodes for a given network.
+ *
+ * @method getOfficialNodes
+ *
+ * @param {NetworkType} type
+ *
+ * @returns {Node[]}
+ */
+export const getOfficialNodes = (type: NetworkType): Node[]
+```
+
+#### Regular
+
 > Every time you express yourself in code, you should pat yourself on the back. Every time you write a comment, you should grimace and feel the failure of your ability of expression.
 
 In general it is preferable to avoid writing comments, especially if there is a way to __cleanly express the logic with the code itself__ (aka [_self-documenting code_](https://en.wikipedia.org/wiki/Self-documenting_code)).
