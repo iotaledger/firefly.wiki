@@ -174,6 +174,11 @@ The IOTA Foundation created a simulator to test out development with ledger easi
 
 # Migration Testing
 
+To test the migrations you need to connect to the migration test network and have some available seeds with balances on it. If too much seeds have been used, contact Dev Ops to reset the migration network. You should connect to the following endpoints to test migrations:
+
+- chrysalis-api-endpoint: https://api.lb-0.h.potonet.if4testing.rocks
+- legacy-api-endpoint: https://api-legacy.lb-0.h.potonet.if4testing.rocks
+
 The following drive folders contain migration seeds from the pre-chrysalis network.
 
 - Drive with SW seeds: https://drive.google.com/drive/folders/1rti3LqizsYAW73O4f9fk1-cQ8Iq_w5Lb
