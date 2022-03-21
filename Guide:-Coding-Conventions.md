@@ -106,7 +106,7 @@ __Bad__
 
 ```typescript 
 enum ProfileType {
-    Strongold = "stronghold",
+    Stronghold = "stronghold",
     Ledger = "ledger",
 }
 ```
@@ -115,7 +115,7 @@ __Good__
 
 ```typescript 
 enum ProfileType {
-    Strongold = 'stronghold',
+    Stronghold = 'stronghold',
     Ledger = 'ledger',
 }
 ```
