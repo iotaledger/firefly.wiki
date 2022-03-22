@@ -1,0 +1,1 @@
+Please refer to the [Environment Setup](https://iotaledger.github.io/firefly/guides/environment-setup/) guide of the Firefly handbook to get started on development!
