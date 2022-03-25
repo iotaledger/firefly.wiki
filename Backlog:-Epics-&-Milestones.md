@@ -100,7 +100,6 @@
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
 | M1 | [Standardise regular release process](https://github.com/iotaledger/firefly/milestone/9) | @Nicole | @Nicole, @Rajiv | N/a | High | N/A
-| M2 | [General improvements for 1.4.0](https://github.com/iotaledger/firefly/milestone/11) | @Nicole |||| None|
 | M3 | General improvements for 1.5.0 ||||| None|
 
 <details>
@@ -109,6 +108,8 @@
     
 | ID | Title | Lead | Devs | UX | Priority | Dep'|
 | - | - | - | - | - | :-: | - |
+| M2 | [General improvements for 1.4.0](https://github.com/iotaledger/firefly/milestone/11) | @Nicole |||| None|
+
 
 </details>
 
@@ -116,7 +117,7 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M2 | Assembly staking only
+| M2 | [Continued staking IOTA for ASMB](https://github.com/iotaledger/firefly/milestone/24)
 
 <details>
 <summary>Closed milestones</summary>
