@@ -4,15 +4,15 @@
 
 | ID | Title | Owner(s) | Type | Open Date |
 | - | - | - | - | - |
-| E1 | [Software Quality](#E1-Software-Quality) | @Matt, @Tuditi  | Continuous Improvement | |
-| E2 | [Security](#E2-Security) | @Nicole | Continuous Improvement | |
-| E3 | [User Experience](#E3-User-Experience) | @Nicole | Continuous Improvement | |
-| E4 | [Developer Experience](#E4-Developer-Experience) | @Matt | Continuous Improvement | |
-| E5 | [Release Management](#E5-Release-Management) | @Nicole | Continuous Releases | |
-| E6 | [Staking](#E6-Staking) | @Matt | Ongoing Product | |
-| E7 | [Governance & Voting](#E7-Governance-amp-Voting) | @Begona |  Ongoing Product | |
-| E8 | [Mobile 1.0.0](#E8-Mobile-100) | @Charlie | New Platform Release | |
-| E9 | [Web 1.0.0](#E9-Web-100) | @Matt | New Platform Release | |
+| E01 | [Software Quality](#E1-Software-Quality) | @Matt, @Tuditi  | Continuous Improvement | |
+| E02 | [Security](#E2-Security) | @Nicole | Continuous Improvement | |
+| E03 | [User Experience](#E3-User-Experience) | @Nicole | Continuous Improvement | |
+| E04 | [Developer Experience](#E4-Developer-Experience) | @Matt | Continuous Improvement | |
+| E05 | [Release Management](#E5-Release-Management) | @Nicole | Continuous Releases | |
+| E06 | [Staking](#E6-Staking) | @Matt | Ongoing Product | |
+| E07 | [Governance & Voting](#E7-Governance-amp-Voting) | @Begona |  Ongoing Product | |
+| E08 | [Mobile 1.0.0](#E8-Mobile-100) | @Charlie | New Platform Release | |
+| E09 | [Web 1.0.0](#E9-Web-100) | @Matt | New Platform Release | |
 | E10 | [Stardust](#E10-Stardust) | @Nicole| Major Upgrade | |
 
 
@@ -26,7 +26,7 @@
 
 # Milestones
 
-## E1. Software Quality
+## E01. Software Quality
 
 | ID | Title | Lead | Devs | UX | Priority | Dep'
 | - | - | - | - | - | :-: | - |
@@ -46,7 +46,7 @@
 </details>
 
 
-## E2. Security
+## E02. Security
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
@@ -61,7 +61,7 @@
 
 </details>
 
-## E3. User Experience
+## E03. User Experience
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
@@ -77,7 +77,7 @@
 
 </details>
 
-## E4. Developer Experience
+## E04. Developer Experience
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
@@ -95,7 +95,7 @@
 
 </details>
 
-## E5. Release Management
+## E05. Release Management
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
@@ -113,7 +113,7 @@
 
 </details>
 
-## E6. Staking
+## E06. Staking
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
@@ -128,7 +128,7 @@
 | M1 | Initial staking release | @Matt
 </details>
 
-## E7. Governance & Voting
+## E07. Governance & Voting
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
@@ -144,7 +144,7 @@
 
 </details>
 
-## E8. Mobile 1.0.0
+## E08. Mobile 1.0.0
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
@@ -161,7 +161,7 @@
 
 </details>
 
-## E9. Web 1.0.0
+## E09. Web 1.0.0
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
