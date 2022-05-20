@@ -5,7 +5,7 @@
 | ID | Title | Owner(s) | Type | Open Date |
 | - | - | - | - | - |
 | E01 | [Software Quality](#E1-Software-Quality) | @Matt, @Tuditi  | Continuous Improvement | |
-| E02 | [Security](#E2-Security) | @Nicole | Continuous Improvement | |
+| E02 | [Security](#E2-Security) | @Rajiv | Continuous Improvement | |
 | E03 | [User Experience](#E3-User-Experience) | @Nicole | Continuous Improvement | |
 | E04 | [Developer Experience](#E4-Developer-Experience) | @Matt | Continuous Improvement | |
 | E05 | [Release Management](#E5-Release-Management) | @Nicole | Continuous Releases | |
