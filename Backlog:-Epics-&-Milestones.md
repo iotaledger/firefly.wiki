@@ -11,7 +11,7 @@
 | E05 | [Release Management](#E5-Release-Management) | @Nicole | Continuous Releases | |
 | E06 | [Staking](#E6-Staking) | @Matt | Ongoing Product | |
 | E07 | [Governance & Voting](#E7-Governance-amp-Voting) | @Begona |  Ongoing Product | |
-| E08 | [Mobile 1.0.0](#E8-Mobile-100) | @Charlie | New Platform Release | |
+| E08 | [Mobile 1.0.0](#E8-Mobile-100) | @Amadeo | New Platform Release | |
 | E09 | [Web 1.0.0](#E9-Web-100) | @Matt | New Platform Release | |
 | E10 | [Stardust](#E10-Stardust) | @Nicole| Major Upgrade | |
 
@@ -50,7 +50,7 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Continuously improve security](https://github.com/iotaledger/firefly/milestone/5) | @Nicole || N/a | Continuous | N/a |
+| M1 | [Continuously improve security](https://github.com/iotaledger/firefly/milestone/5) | @Rajiv || N/a | Continuous | N/a |
 
 <details>
 <summary>Closed milestones</summary>
@@ -117,7 +117,6 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M2 | [Continued staking IOTA for ASMB](https://github.com/iotaledger/firefly/milestone/24)
 
 <details>
 <summary>Closed milestones</summary>
@@ -126,14 +125,14 @@
 | ID | Title | Lead | Devs | UX | Priority | Dep'|
 | - | - | - | - | - | :-: | - |
 | M1 | Initial staking release | @Matt
+| M2 | [Continued staking IOTA for ASMB](https://github.com/iotaledger/firefly/milestone/24) | @Nicole | @Matt, @Nicole | 
 </details>
 
 ## E07. Governance & Voting
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Initial treasury proposal vote MVP](https://github.com/iotaledger/firefly/milestone/8) | @Begona | @Begona, @David, @Jean | @Valarie | High | EX.M1
-| M2 | Community voting MVP | @Begona || @Valerie | Medium | M1 |
+| M2 | [Undefined vote](https://github.com/iotaledger/firefly/milestone/41) | @Begona | @Begona | @Valerie | Medium | M1 |
 
 <details>
 <summary>Closed milestones</summary>
@@ -141,6 +140,7 @@
     
 | ID | Title | Lead | Devs | UX | Priority | Dep'|
 | - | - | - | - | - | :-: | - |
+| M1 | [Initial treasury proposal vote MVP](https://github.com/iotaledger/firefly/milestone/8) | @Begona | @Begona, @David, @Jean | @Valarie | High | E10.M1
 
 </details>
 
@@ -148,9 +148,8 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Mobile 1.0.0-alpha](https://github.com/iotaledger/firefly/milestone/2) | @Charlie | @Amadeo, @Charlie, @Nicole | ? | High | None
-| M2 | [Mobile 1.0.0-beta](https://github.com/iotaledger/firefly/milestone/21) | @Charlie | @Amadeo | ? | High | M1
-| M3 | Mobile 1.0.0 release | ? | @Amadeo |? | High | M2
+| M2 | [Mobile 1.0.0-beta](https://github.com/iotaledger/firefly/milestone/21) | @Amadeo | @Amadeo, @Begona, @Paul | @Valerie | High | M1
+| M3 | [Mobile 1.0.0](https://) | @Amadeo | @Amadeo, @Paul | @Valerie | High | M2
 
 <details>
 <summary>Closed milestones</summary>
@@ -158,6 +157,7 @@
     
 | ID | Title | Lead | Devs | UX | Priority | Dep'|
 | - | - | - | - | - | :-: | - |
+| M1 | [Mobile 1.0.0-alpha](https://github.com/iotaledger/firefly/milestone/2) | @Charlie | @Amadeo, @Charlie, @Paul | ? | High | None
 
 </details>
 
@@ -180,20 +180,20 @@
 
 ## E10. Stardust
 
-| ID | Title | Lead | Devs | UX | Priority | Dep' | Phase |
-| - | - | - | - | - | :-: | - | - |
-| M1 | [Single account view for existing application](https://github.com/iotaledger/firefly/milestone/18) | @Begona | @Begona | @Janis | High | None | Development |
-| M2 | [Improve navigation and menus for Stardust](https://github.com/iotaledger/firefly/milestone/4) | ? | ? | @Janis | High| M1 | Discovery |
-| M3 | [Initial notification system](https://github.com/iotaledger/firefly/milestone/31) | ? | ? | @Janis | Low | M1 | Discovery |
-| M4 | [Modify existing send and receive flows for IOTA](https://github.com/iotaledger/firefly/milestone/22) | ? | ? | @Janis | High | None | Design |
-| M5 | Integrate wallet.rs / DB migration | ? | ? | ? | High| wallet.rs | Discovery
-| M6 | Single address per account / balance migration | ? | ? | ? | High | M5 | Design
-| M7 | [Shimmer, devnet and private network integration](https://github.com/iotaledger/firefly/milestone/32) | ? | ? | ? | High | M5 | Discovery
-| M8 | [Support feature blocks / storage deposit](https://github.com/iotaledger/firefly/milestone/23) | ? | ? | @Janis | High | M4, M5 | Design
-| M9 | [Support native tokens](https://github.com/iotaledger/firefly/milestones) | ? | ? | ? | High | M8 | Discovery
-| M10 | Support native NFTs | ? | ? | ? | High | M8 | Discovery
-| M11 | Support smart tokens | ? | ? | ? | Medium | ? | Discovery
-| M12 | Support smart NFTs | ? | ? | ? | Medium | ? | Discovery
+| ID | Title | Lead | Devs | UX | Priority | Dep' |
+| - | - | - | - | - | :-: | - |
+| M2 | [Shimmer profiles with single address](https://github.com/iotaledger/firefly/milestone/32) | @Nicole | ? | @Janis | High| M1 |
+| M2b | [Claim Shimmer rewards](https://github.com/iotaledger/firefly/milestone/37) | @Matt | ? | @Janis | High| M2 |
+| M3 | [Support feature blocks and storage deposit](https://github.com/iotaledger/firefly/milestone/23) | @Nicole | ? | @Janis | High | M2 |
+| M4 | [Support ledger profiles](https://github.com/iotaledger/firefly/milestone/22) | @Umair | ? | @Janis | High | M3 |
+| M5 | [Support native tokens](https://github.com/iotaledger/firefly/milestone/33) | @Nicole | ? | @Janis | High| M3 | 
+| M6 | [Support native NFTs](https://github.com/iotaledger/firefly/milestone/34) | @Begona | ? | @Valerie | High | M2 |
+| M7 | Support smart contracts | ? | ? | ? | Medium | M5 |
+| M8 | Support smart tokens | ? | ? | @Janis | Medium | M5 |
+| M9 | Support smart NFTs | ? | ? | @Valerie | Medium | M6 | 
+| M10 | Support IOTA profiles | ? | ? | ? | Low | Stardust on Mainnet |
+| MX | [Stardust Backlog](https://github.com/iotaledger/firefly/milestone/40) | @Nicole | ? | ? | Medium | ? |
+
 
 <details>
 <summary>Closed milestones</summary>
@@ -201,6 +201,7 @@
     
 | ID | Title | Lead | Devs | UX | Priority | Dep'|
 | - | - | - | - | - | :-: | - |
+| M1 | [Single account view for existing application](https://github.com/iotaledger/firefly/milestone/18) | @Begona | @Begona | @Janis | High | None |
 
 </details>
 
