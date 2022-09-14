@@ -194,7 +194,6 @@
 | M10 | Support IOTA profiles | ? | ? | ? | Low | Stardust on Mainnet |
 | MX | [Stardust Backlog](https://github.com/iotaledger/firefly/milestone/40) | @Nicole | ? | ? | Medium | ? |
 
-
 <details>
 <summary>Closed milestones</summary>
 <br/>
@@ -203,6 +202,25 @@
 | - | - | - | - | - | :-: | - |
 | M1 | [Single account view for existing application](https://github.com/iotaledger/firefly/milestone/18) | @Begona | @Begona | @Janis | High | None |
 
+</details>
+
+## E11. Initial Stardust Compatible Mobile App
+
+| ID | Title | Lead | Devs | UX | Priority | Dep' |
+| - | - | - | - | - | :-: | - |
+| M1 | Resolve wallet.rs bindings for Stardust Mobile
+| M2 | Onboarding Context for Stardust Mobile
+| M3 | Settings Context for Stardust Mobile
+| M4 | Wallet Context for Stardust Mobile
+| M5 | Repository Refactor
+| R1 | First Stardust Mobile release
+
+<details>
+<summary>Closed milestones</summary>
+<br/>
+    
+| ID | Title | Lead | Devs | UX | Priority | Dep'|
+| - | - | - | - | - | :-: | - |
 </details>
 
 ## EX. Orphan Milestones
