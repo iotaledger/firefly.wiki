@@ -209,7 +209,7 @@
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
 | M1 | Resolve wallet.rs bindings for Stardust Mobile
-| M2 | Onboarding Context for Stardust Mobile
+| M2 | [Onboarding Context for Stardust Mobile](https://github.com/iotaledger/firefly/milestone/47) | @Paul | ? | @Valerie | High | M1 |
 | M3 | Settings Context for Stardust Mobile
 | M4 | Wallet Context for Stardust Mobile
 | M5 | Repository Refactor
