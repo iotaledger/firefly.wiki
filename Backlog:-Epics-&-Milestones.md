@@ -210,8 +210,8 @@
 | - | - | - | - | - | :-: | - |
 | M1 | Resolve wallet.rs bindings for Stardust Mobile
 | M2 | [Onboarding Context for Stardust Mobile](https://github.com/iotaledger/firefly/milestone/47) | @Paul | ? | @Valerie | High | M1 |
-| M3 | Settings Context for Stardust Mobile
-| M4 | Wallet Context for Stardust Mobile
+| M3 | [Wallet Context for Stardust Mobile](https://github.com/iotaledger/firefly/milestone/48)
+| M4 | [Settings Context for Stardust Mobile](https://github.com/iotaledger/firefly/milestone/49)
 | M5 | Repository Refactor
 | R1 | First Stardust Mobile release
 
