@@ -208,7 +208,7 @@
 
 | ID | Title | Lead | Devs | UX | Priority | Dep' |
 | - | - | - | - | - | :-: | - |
-| M1 | [Resolve wallet.rs bindings for Stardust Mobile](https://github.com/iotaledger/firefly/milestone/55) | @amadeu2 | ? | ? | High | M1 |
+| M1 | [Resolve wallet.rs bindings for Stardust Mobile](https://github.com/iotaledger/firefly/milestone/55) | @Amadeo | ? | ? | High | M1 |
 | M2 | [Onboarding Context for Stardust Mobile](https://github.com/iotaledger/firefly/milestone/47) | @Paul | ? | @Valerie | High | M1 |
 | M3 | [Wallet Context for Stardust Mobile](https://github.com/iotaledger/firefly/milestone/48)
 | M4 | [Settings Context for Stardust Mobile](https://github.com/iotaledger/firefly/milestone/49)
