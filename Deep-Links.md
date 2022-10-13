@@ -41,15 +41,17 @@ firefly://
 
 :warning: This deep link scheme is **NOT** compatible with Firefly V1, as that version of the application is in maintenance mode.
 
-# Wallet
+# Operations
 
-## 1. Send Form
+## Wallet
+
+### 1. Send Form
 
 This operation brings the user to the send form popup:
 
 <img src="https://user-images.githubusercontent.com/44885822/195667081-9c51b4c9-cce1-4d74-868b-cb05fed26910.png" alt="Send form popup" width="420"/>
 
-### Structure
+#### Structure
 
 The deep link structure is as follows:
 
@@ -71,7 +73,7 @@ The following parameters are **optional**:
 - `metadata` - a string of text to embed as metadata in the transaction
 - `tag` - a string to tag the transaction for indexing purposes
 
-### Example
+#### Example
 
 [!button Click me!](firefly://wallet/sendForm?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi)
 
@@ -81,11 +83,13 @@ Source:
 firefly://wallet/sendForm?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi
 ```
 
-## 2. Send Confirmation
+### 2. Send Confirmation
 
 This operation brings the user to the send confirmation popup:
 
 <img src="https://user-images.githubusercontent.com/44885822/195667119-f1693a4c-7ff9-4cab-bc65-ba62aee27ddc.png" alt="Send confirmation popup" width="420"/>
+
+#### Structure
 
 The deep link structure is as follows:
 
@@ -111,7 +115,7 @@ The following parameters are **optional**:
 - `disableChangeExpiration` - prevents the user from being able to change the expiration time of the transaction
 - `surplus` - send additional amounts of the base token when transferring native tokens
 
-Example:
+#### Example
 
 [!button Click me!](firefly://wallet/sendForm?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi&giftStorageDeposit=true&surplus=1&metadata=Take%20my%20money)
 
@@ -121,17 +125,19 @@ Source:
 firefly://wallet/sendConfirmation?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi&giftStorageDeposit=true&disableToggleGift=true&surplus=1&metadata=Take%20my%20money
 ```
 
-### Collectibles
+## Collectibles
 
 Coming :soon:
 
-### Governance
+## Governance
 
-#### Register Proposal
+### 1. Register Proposal
 
 This operation brings the user to the register proposal popup:
 
 <img src="https://user-images.githubusercontent.com/44885822/195667172-bb4e0d09-e71a-4699-8c30-1047f9e9c25f.png" alt="Register proposal popup" width="420"/>
+
+#### Structure
 
 The deep link structure is as follows:
 
@@ -150,7 +156,7 @@ The following parameter(s) are **optional**:
 :information_source: If your node requires authentication (e.g. username / password, JWT), it will require the user
 to manually enter the information. 
 
-Example:
+#### Example
 
 [!button Click me!](firefly://governance/registerProposal?eventId=TODO&nodeUrl=TODO)
 
@@ -160,6 +166,6 @@ Source:
 firefly://governance/registerProposal?eventId=TODO&nodeUrl=TODO
 ```
 
-#### Vote
+#### 2. Vote
 
 Coming :soon:
