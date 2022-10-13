@@ -49,7 +49,7 @@ firefly://
 
 This operation brings the user to the send form popup:
 
-![send-form-popup](https://user-images.githubusercontent.com/44885822/195667081-9c51b4c9-cce1-4d74-868b-cb05fed26910.png)
+<img src="https://user-images.githubusercontent.com/44885822/195667081-9c51b4c9-cce1-4d74-868b-cb05fed26910.png" alt="Send form popup" width="420"/>
 
 The deep link structure is as follows:
 
@@ -85,7 +85,7 @@ firefly://wallet/sendForm?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx
 
 This operation brings the user to the send confirmation popup:
 
-![send-confirmation-popup](https://user-images.githubusercontent.com/44885822/195667119-f1693a4c-7ff9-4cab-bc65-ba62aee27ddc.png)
+<img src="https://user-images.githubusercontent.com/44885822/195667119-f1693a4c-7ff9-4cab-bc65-ba62aee27ddc.png" alt="Send confirmation popup" width="420"/>
 
 The deep link structure is as follows:
 
@@ -131,7 +131,7 @@ Coming :soon:
 
 This operation brings the user to the register proposal popup:
 
-![register-proposal-popup](https://user-images.githubusercontent.com/44885822/195667172-bb4e0d09-e71a-4699-8c30-1047f9e9c25f.png)
+<img src="https://user-images.githubusercontent.com/44885822/195667172-bb4e0d09-e71a-4699-8c30-1047f9e9c25f.png" alt="Register proposal popup" width="420"/>
 
 The deep link structure is as follows:
 
