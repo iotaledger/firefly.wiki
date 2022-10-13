@@ -1,13 +1,13 @@
 Deep links are special URLs that, when navigated to, open
-applications rather than a website in a browser.
-They are useful for a number of things, however in our case
-we are interested in the user experiences that they enable
+applications rather than a website.
+In our case we are interested in the user experiences that they enable
 between websites, applications, platforms, etc. by providing more interoperability.
 
 Firefly has its own deep link scheme, exposing (limited) functionality that is required in 
-some type of user flow. A trivial example would be a user is buying native tokens on Soonaverse and must make a payment transaction
-in order to execute the buy order. Clicking on a deep link embedded inside the Soonaverse platform will trigger Firefly to 
-open and auto-fill the transaction data as necessary, making it simple confirm and click job for the user. 
+some type of user flow. A trivial example would be a user who buys native tokens on Soonaverse and 
+must make a payment transaction to execute the buy order. Clicking on a deep link embedded inside the 
+Soonaverse platform triggers Firefly to open and auto-fill the transaction data as necessary, making it 
+a simple confirm and click job for the user. 
 
 :warning: Firefly **will NEVER** automatically execute actions initiated by a deep link; they should **ALWAYS** require manual 
 confirmation on behalf of the user.
@@ -41,15 +41,15 @@ firefly://
 
 :warning: This deep link scheme is **NOT** compatible with Firefly V1, as that version of the application is in maintenance mode.
 
-# Contexts
+# Wallet
 
-## Wallet
-
-### Send Form
+## 1. Send Form
 
 This operation brings the user to the send form popup:
 
 <img src="https://user-images.githubusercontent.com/44885822/195667081-9c51b4c9-cce1-4d74-868b-cb05fed26910.png" alt="Send form popup" width="420"/>
+
+### Structure
 
 The deep link structure is as follows:
 
@@ -71,9 +71,9 @@ The following parameters are **optional**:
 - `metadata` - a string of text to embed as metadata in the transaction
 - `tag` - a string to tag the transaction for indexing purposes
 
-Example:
+### Example
 
-[Click me!](firefly://wallet/sendForm?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi)
+[!button Click me!](firefly://wallet/sendForm?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi)
 
 Source:
 
@@ -81,7 +81,7 @@ Source:
 firefly://wallet/sendForm?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi
 ```
 
-### Send Confirmation
+## 2. Send Confirmation
 
 This operation brings the user to the send confirmation popup:
 
@@ -113,7 +113,7 @@ The following parameters are **optional**:
 
 Example:
 
-[Click me!](firefly://wallet/sendForm?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi&giftStorageDeposit=true&surplus=1&metadata=Take%20my%20money)
+[!button Click me!](firefly://wallet/sendForm?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi&giftStorageDeposit=true&surplus=1&metadata=Take%20my%20money)
 
 Source:
 
@@ -121,13 +121,13 @@ Source:
 firefly://wallet/sendConfirmation?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi&giftStorageDeposit=true&disableToggleGift=true&surplus=1&metadata=Take%20my%20money
 ```
 
-## Collectibles
+### Collectibles
 
 Coming :soon:
 
-## Governance
+### Governance
 
-### Register Proposal
+#### Register Proposal
 
 This operation brings the user to the register proposal popup:
 
@@ -152,7 +152,7 @@ to manually enter the information.
 
 Example:
 
-TODO
+[!button Click me!](firefly://governance/registerProposal?eventId=TODO&nodeUrl=TODO)
 
 Source:
 
@@ -160,6 +160,6 @@ Source:
 firefly://governance/registerProposal?eventId=TODO&nodeUrl=TODO
 ```
 
-### Vote
+#### Vote
 
 Coming :soon:
