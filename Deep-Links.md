@@ -45,7 +45,7 @@ firefly://
 
 ## Wallet
 
-### 1. Send Form
+### Send Form
 
 This operation brings the user to the send form popup:
 
@@ -75,7 +75,7 @@ The following parameters are **optional**:
 
 #### Example
 
-[!button Click me!](firefly://wallet/sendForm?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi)
+[Click me!](firefly://wallet/sendForm?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi)
 
 Source:
 
@@ -83,7 +83,7 @@ Source:
 firefly://wallet/sendForm?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi
 ```
 
-### 2. Send Confirmation
+### Send Confirmation
 
 This operation brings the user to the send confirmation popup:
 
@@ -117,7 +117,7 @@ The following parameters are **optional**:
 
 #### Example
 
-[!button Click me!](firefly://wallet/sendForm?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi&giftStorageDeposit=true&surplus=1&metadata=Take%20my%20money)
+[Click me!](firefly://wallet/sendForm?address=iota1qrhacyfwlcnzkvzteumekfkrrwks98mpdm37cj4xx3drvmjvnep6xqgyzyx&amount=10&unit=Gi&giftStorageDeposit=true&surplus=1&metadata=Take%20my%20money)
 
 Source:
 
@@ -131,7 +131,7 @@ Coming :soon:
 
 ## Governance
 
-### 1. Register Proposal
+### Register Proposal
 
 This operation brings the user to the register proposal popup:
 
@@ -158,7 +158,7 @@ to manually enter the information.
 
 #### Example
 
-[!button Click me!](firefly://governance/registerProposal?eventId=TODO&nodeUrl=TODO)
+[Click me!](firefly://governance/registerProposal?eventId=TODO&nodeUrl=TODO)
 
 Source:
 
