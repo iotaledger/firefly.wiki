@@ -166,6 +166,6 @@ Source:
 firefly://governance/registerProposal?eventId=TODO&nodeUrl=TODO
 ```
 
-#### 2. Vote
+#### Vote
 
 Coming :soon:
