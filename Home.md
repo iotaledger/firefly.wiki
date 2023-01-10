@@ -1,7 +1,4 @@
-<h1 align="center">
-  <br>
-  <a href=""><img src="header.png"></a>
-</h1>
+![header](https://user-images.githubusercontent.com/44885822/211606383-3b51d21b-a18f-48ed-825b-fbfdcb3f9dd5.png)
 
 <h2 align="center">Firefly Shimmer</h2>
 
