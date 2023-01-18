@@ -213,7 +213,7 @@
 | M3 | [Wallet Context for Stardust Mobile](https://github.com/iotaledger/firefly/milestone/48)
 | M4 | [Settings Context for Stardust Mobile](https://github.com/iotaledger/firefly/milestone/49)
 | M5 | Repository Refactor
-| R1 | First Stardust Mobile release
+| R1 | [First Stardust Mobile release](https://github.com/iotaledger/firefly/milestone/61)
 
 <details>
 <summary>Closed milestones</summary>
